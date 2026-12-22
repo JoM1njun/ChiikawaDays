@@ -8,33 +8,28 @@
   A Godot 4–powered 3D Chiikawa Village Life Simulation Fan Game
 </p>
 
-<p align="center">
-  <a href="https://jom1njun.itch.io/chiikawadays">
-    <img src="https://img.shields.io/badge/Play%20Web%20on-itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Play Web on itch.io" />
-  </a>
-  <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">
-    <img src="https://img.shields.io/badge/Download%20App-GitHub%20Releases-181717?style=for-the-badge&logo=github&logoColor=white" alt="Download App from GitHub Releases" />
-  </a>
-</p>
-
-> [!NOTE]
-> **Copyright & Fan-Made Notice**
-> This project is a non-commercial fan-made game. All copyrights to the original work, characters, and related intellectual property belong to Nagano (ナガノ), the original creator of *Chiikawa* (ちいかわ), and the respective rights holders.
-
----
-
-## About the Project
-
-**ChiikawaDays** is a cozy 3D village life simulation fan game built with **Godot 4**. Stroll freely through a pastel-toned 3D village, spend time with friends, grow crops in the garden, earn your Weeding License, and decorate your own village.
-
-### Key Features
-
-- **Chapter & Quest Notebook**: Track story chapters, active quest objectives, and claim rewards at a glance.
-- **Friends List**: Chat with residents, give gifts, invite friends to hang out with you around town, and track friendships and unlock status.
-- **Inventory, Weeding License & Village Decoration**: Manage collected items and gear, take Weeding License exams from Grade 5 up to Grade 1, and freely rearrange buildings, paths, fences, and decorations across the village.
-- **4-Stage Crop Growth & Maturity-Based Harvest Grace Period**: Plant seeds and water crops through 4 distinct growth stages. The harvest grace period starts counting only once a crop reaches full maturity, giving you comfortable time to harvest before it wilts.
-- **Multilingual Shopping District Signs**: Storefront signboards and markers in the northern shopping district dynamically display in your selected language.
-- **Real-Time 4-Language Switching**: Switch seamlessly between **Korean, Japanese, English, and Chinese** at any time during gameplay.
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://jom1njun.itch.io/chiikawadays">
+        <img src="docs/badges/play_web_en.svg" alt="Play Web on itch.io" width="320" />
+      </a>
+      <br />
+      <a href="https://jom1njun.itch.io/chiikawadays"><b>🌐 Play Instantly on Web (itch.io) →</b></a>
+      <br />
+      <sub>PC Browser · iOS supported (No install required)</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">
+        <img src="docs/badges/download_app_en.svg" alt="Download App from GitHub Releases" width="320" />
+      </a>
+      <br />
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest"><b>📱 Download App (APK / PC) from GitHub Releases →</b></a>
+      <br />
+      <sub>Android APK recommended · Windows build available</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -44,7 +39,7 @@
 | :--- | :--- | :--- |
 | **iOS** | Web (itch.io) only | Playable via Web (itch.io) only. For a smoother experience, playing on a **laptop or desktop PC** is recommended over a mobile browser. |
 | **Android** | Web (itch.io) / App (APK) | Playable via both Web and App, though **installing the APK from GitHub Releases is recommended** for better performance and more comfortable controls. |
-| **PC (Windows / macOS / Linux)** | Web (itch.io) | Play directly in any modern desktop browser. |
+| **PC (Windows / macOS / Linux)** | Web (itch.io) / Windows App | Play directly in any modern desktop browser or download the Windows build from GitHub Releases. |
 
 ---
 
@@ -134,7 +129,20 @@
 
 ---
 
-## Copyright & Fan-Made Notice
+## About & Key Features
 
-This project is a non-commercial fan-made game. All copyrights to the original work, characters, and related intellectual property belong to Nagano (ナガノ), the original creator of *Chiikawa* (ちいかわ), and the respective rights holders.
-If requested by the rights holders, distribution will be halted and appropriate action will be taken immediately.
+**ChiikawaDays** is a cozy 3D village life simulation fan game built with **Godot 4**. Stroll freely through a pastel-toned 3D village, spend time with friends, grow crops in the garden, earn your Weeding License, and decorate your own village.
+
+- **Chapter & Quest Notebook**: Track story chapters, active quest objectives, and claim rewards at a glance.
+- **Friends List**: Chat with residents, give gifts, invite friends to hang out with you around town, and track friendships and unlock status.
+- **Inventory, Weeding License & Village Decoration**: Manage collected items and gear, take Weeding License exams from Grade 5 up to Grade 1, and freely rearrange buildings, paths, fences, and decorations across the village.
+- **4-Stage Crop Growth & Maturity-Based Harvest Grace Period**: Plant seeds and water crops through 4 distinct growth stages. The harvest grace period starts counting only once a crop reaches full maturity, giving you comfortable time to harvest before it wilts.
+- **Multilingual Shopping District Signs**: Storefront signboards and markers in the northern shopping district dynamically display in your selected language.
+- **Real-Time 4-Language Switching**: Switch seamlessly between **Korean, Japanese, English, and Chinese** at any time during gameplay.
+
+---
+
+> [!IMPORTANT]
+> **Copyright & Fan-Made Notice**
+> This project is a non-commercial fan-made game. All copyrights to the original work, characters, and related intellectual property belong to Nagano (ナガノ), the original creator of *Chiikawa* (ちいかわ), and the respective rights holders.
+> If requested by the rights holders, distribution will be halted and appropriate action will be taken immediately.

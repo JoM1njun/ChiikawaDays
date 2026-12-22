@@ -8,33 +8,28 @@
   Godot 4 기반 3D 치이카와 마을 생활 시뮬레이션 팬게임
 </p>
 
-<p align="center">
-  <a href="https://jom1njun.itch.io/chiikawadays">
-    <img src="https://img.shields.io/badge/Play%20Web%20on-itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Play Web on itch.io" />
-  </a>
-  <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">
-    <img src="https://img.shields.io/badge/Download%20App-GitHub%20Releases-181717?style=for-the-badge&logo=github&logoColor=white" alt="Download App from GitHub Releases" />
-  </a>
-</p>
-
-> [!NOTE]
-> **저작권 및 팬메이드 고지**
-> 본 프로젝트는 비영리 팬메이드 게임이며, 원작 및 캐릭터 등 모든 저작권은 『먼작귀(ちいかわ)』의 원작자 나가노(ナガノ) 작가 및 권리자에게 있습니다.
-
----
-
-## 프로젝트 소개
-
-**ChiikawaDays**는 **Godot 4**로 제작된 3D 마을 생활 시뮬레이션 팬게임입니다. 파스텔 톤의 아기자기한 3D 마을을 자유롭게 돌아다니며 친구들과 어울리고, 작물을 키우고, 제초 자격증에 도전하며 자신만의 마을을 꾸며 나갈 수 있습니다.
-
-### 주요 기능
-
-- **챕터 · 퀘스트 수첩**: 에피소드별 스토리 진행 상황과 현재 퀘스트 목표를 한눈에 확인하고 보상을 받을 수 있습니다.
-- **친구 목록**: 마을 주민들과 대화하고 선물을 나누며 함께 돌아다니고, 호감도와 해금 상태를 관리할 수 있습니다.
-- **인벤토리 · 제초 자격증 · 마을 꾸미기**: 획득한 아이템과 장비를 관리하고, 5급부터 1급까지 제초 자격증 시험에 도전하며, 마을의 건물·길·울타리·조경을 원하는 대로 배치할 수 있습니다.
-- **4단계 작물 성장 & 완숙 시점 기산 수확 여유 기간**: 씨앗을 심고 물을 주면 작물이 4단계에 걸쳐 성장하며, 최종 완숙 단계에 도달한 시점부터 수확 여유 기간이 계산되어 시들기 전에 여유롭게 수확할 수 있습니다.
-- **상점가 다국어 표지판**: 북쪽 상점가의 각 상점 간판과 안내 표지판이 선택한 언어에 맞춰 자동으로 표시됩니다.
-- **4개국어 실시간 전환**: 게임 플레이 중에도 **한국어 · 일본어 · 영어 · 중국어**를 즉시 전환할 수 있습니다.
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://jom1njun.itch.io/chiikawadays">
+        <img src="docs/badges/play_web_ko.svg" alt="웹에서 바로 플레이 (itch.io)" width="320" />
+      </a>
+      <br />
+      <a href="https://jom1njun.itch.io/chiikawadays"><b>🌐 웹(itch.io)에서 바로 플레이하기 →</b></a>
+      <br />
+      <sub>PC 브라우저 · iOS 이용 가능 (별도 설치 없음)</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">
+        <img src="docs/badges/download_app_ko.svg" alt="앱 다운로드 (GitHub Releases)" width="320" />
+      </a>
+      <br />
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest"><b>📱 GitHub Releases에서 앱(APK) 다운로드 →</b></a>
+      <br />
+      <sub>Android APK 설치 권장 · 데스크톱 빌드 제공</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -44,7 +39,7 @@
 | :--- | :--- | :--- |
 | **iOS** | 웹 (itch.io) 전용 | 웹(itch.io)으로만 플레이할 수 있으며, 원활한 플레이를 위해 모바일 브라우저보다는 **노트북이나 PC 등 데스크톱 환경**을 추천합니다. |
 | **Android** | 웹 (itch.io) / 앱 (APK) | 웹과 앱 모든 방식으로 플레이할 수 있지만, 쾌적한 성능과 조작을 위해 **GitHub Releases에서 APK를 설치해 플레이하는 것을 권장**합니다. |
-| **PC (Windows / macOS / Linux)** | 웹 (itch.io) | 최신 데스크톱 브라우저에서 바로 플레이할 수 있습니다. |
+| **PC (Windows / macOS / Linux)** | 웹 (itch.io) / Windows 앱 | 최신 데스크톱 브라우저에서 바로 플레이하거나 GitHub Releases에서 Windows 빌드를 다운로드해 즐길 수 있습니다. |
 
 ---
 
@@ -134,7 +129,20 @@
 
 ---
 
-## 저작권 및 팬메이드 고지
+## 프로젝트 소개 및 주요 기능
 
-본 프로젝트는 비영리 팬메이드 게임이며, 원작 및 캐릭터 등 모든 저작권은 『먼작귀(ちいかわ)』의 원작자 나가노(ナガノ) 작가 및 권리자에게 있습니다.
-원작 권리자의 요청이 있을 경우 즉시 배포 중단 및 관련 조치를 취하겠습니다.
+**ChiikawaDays**는 **Godot 4**로 제작된 3D 마을 생활 시뮬레이션 팬게임입니다. 파스텔 톤의 아기자기한 3D 마을을 자유롭게 돌아다니며 친구들과 어울리고, 작물을 키우고, 제초 자격증에 도전하며 자신만의 마을을 꾸며 나갈 수 있습니다.
+
+- **챕터 · 퀘스트 수첩**: 에피소드별 스토리 진행 상황과 현재 퀘스트 목표를 한눈에 확인하고 보상을 받을 수 있습니다.
+- **친구 목록**: 마을 주민들과 대화하고 선물을 나누며 함께 돌아다니고, 호감도와 해금 상태를 관리할 수 있습니다.
+- **인벤토리 · 제초 자격증 · 마을 꾸미기**: 획득한 아이템과 장비를 관리하고, 5급부터 1급까지 제초 자격증 시험에 도전하며, 마을의 건물·길·울타리·조경을 원하는 대로 배치할 수 있습니다.
+- **4단계 작물 성장 & 완숙 시점 기산 수확 여유 기간**: 씨앗을 심고 물을 주면 작물이 4단계에 걸쳐 성장하며, 최종 완숙 단계에 도달한 시점부터 수확 여유 기간이 계산되어 시들기 전에 여유롭게 수확할 수 있습니다.
+- **상점가 다국어 표지판**: 북쪽 상점가의 각 상점 간판과 안내 표지판이 선택한 언어에 맞춰 자동으로 표시됩니다.
+- **4개국어 실시간 전환**: 게임 플레이 중에도 **한국어 · 일본어 · 영어 · 중국어**를 즉시 전환할 수 있습니다.
+
+---
+
+> [!IMPORTANT]
+> **저작권 및 팬메이드 고지**
+> 본 프로젝트는 비영리 팬메이드 게임이며, 원작 및 캐릭터 등 모든 저작권은 『먼작귀(ちいかわ)』의 원작자 나가노(ナガノ) 작가 및 권리자에게 있습니다.
+> 원작 권리자의 요청이 있을 경우 즉시 배포 중단 및 관련 조치를 취하겠습니다.

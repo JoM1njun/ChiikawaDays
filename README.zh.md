@@ -8,33 +8,28 @@
   基于 Godot 4 制作的 3D 吉伊卡哇村庄生活模拟同人游戏
 </p>
 
-<p align="center">
-  <a href="https://jom1njun.itch.io/chiikawadays">
-    <img src="https://img.shields.io/badge/Play%20Web%20on-itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Play Web on itch.io" />
-  </a>
-  <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">
-    <img src="https://img.shields.io/badge/Download%20App-GitHub%20Releases-181717?style=for-the-badge&logo=github&logoColor=white" alt="Download App from GitHub Releases" />
-  </a>
-</p>
-
-> [!NOTE]
-> **版权及同人作品声明**
-> 本项目为非营利同人自制游戏，原作及角色等所有版权均归《吉伊卡哇（ちいかわ）》原作者 Nagano（ナガノ）及相关版权方所有。
-
----
-
-## 项目简介
-
-**ChiikawaDays** 是一款使用 **Godot 4** 开发的 3D 村庄生活模拟同人游戏。你可以在柔和粉彩风格的 3D 村庄中自由漫步，与小伙伴们交流互动、在菜园种植作物、挑战除草检定，并按自己的喜好装扮村庄。
-
-### 主要功能
-
-- **章节与任务手账**：一目了然地查看各章节剧情进度与当前任务目标，并领取奖励。
-- **好友列表**：与村里的伙伴聊天、赠送礼物、结伴同行，并查看好感度与解锁状态。
-- **背包 · 除草资格证 · 村庄装扮**：管理收集到的道具与装备，挑战 5 级至 1 级除草资格证考试，还可自由摆放建筑、道路、围栏与景观装饰。
-- **4 阶段作物生长与成熟后起算收获宽限期**：播种浇水后作物会经历 4 个生长阶段；收获宽限期从作物完全成熟时才开始计算，让你在枯萎前能够从容采收。
-- **商业街多语言招牌**：北部商业街的各店铺招牌与指示牌会根据当前所选语言自动切换显示。
-- **4 种语言实时切换**：游玩过程中可随时实时切换 **韩语 · 日语 · 英语 · 中文**。
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://jom1njun.itch.io/chiikawadays">
+        <img src="docs/badges/play_web_zh.svg" alt="网页版立即游玩 (itch.io)" width="320" />
+      </a>
+      <br />
+      <a href="https://jom1njun.itch.io/chiikawadays"><b>🌐 在网页版（itch.io）立即游玩 →</b></a>
+      <br />
+      <sub>支持 PC 浏览器 · iOS（无需安装）</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">
+        <img src="docs/badges/download_app_zh.svg" alt="从 GitHub Releases 下载客户端" width="320" />
+      </a>
+      <br />
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest"><b>📱 从 GitHub Releases 下载应用（APK / PC）→</b></a>
+      <br />
+      <sub>推荐 Android APK 安装 · 提供 Windows 版本</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -44,7 +39,7 @@
 | :--- | :--- | :--- |
 | **iOS** | 仅支持网页版 (itch.io) | 仅可通过网页版（itch.io）游玩；为了获得更流畅的体验，建议优先使用 **笔记本电脑或台式 PC 等桌面设备**，而非手机浏览器。 |
 | **Android** | 网页版 (itch.io) / 应用 (APK) | 同时支持网页版与应用端游玩，但为获得更佳的性能与操作体验，**推荐从 GitHub Releases 下载并安装 APK 游玩**。 |
-| **PC (Windows / macOS / Linux)** | 网页版 (itch.io) | 可在主流桌面浏览器中直接畅玩。 |
+| **PC (Windows / macOS / Linux)** | 网页版 (itch.io) / Windows 应用 | 可在主流桌面浏览器中直接畅玩，也可从 GitHub Releases 下载 Windows 版本体验。 |
 
 ---
 
@@ -134,7 +129,20 @@
 
 ---
 
-## 版权及同人作品声明
+## 项目简介与主要功能
 
-本项目为非营利同人自制游戏，原作及角色等所有版权均归《吉伊卡哇（ちいかわ）》原作者 Nagano（ナガノ）及相关版权方所有。
-如版权方提出要求，将立即停止发布并配合处理。
+**ChiikawaDays** 是一款使用 **Godot 4** 开发的 3D 村庄生活模拟同人游戏。你可以在柔和粉彩风格的 3D 村庄中自由漫步，与小伙伴们交流互动、在菜园种植作物、挑战除草检定，并按自己的喜好装扮村庄。
+
+- **章节与任务手账**：一目了然地查看各章节剧情进度与当前任务目标，并领取奖励。
+- **好友列表**：与村里的伙伴聊天、赠送礼物、结伴同行，并查看好感度与解锁状态。
+- **背包 · 除草资格证 · 村庄装扮**：管理收集到的道具与装备，挑战 5 级至 1 级除草资格证考试，还可自由摆放建筑、道路、围栏与景观装饰。
+- **4 阶段作物生长与成熟后起算收获宽限期**：播种浇水后作物会经历 4 个生长阶段；收获宽限期从作物完全成熟时才开始计算，让你在枯萎前能够从容采收。
+- **商业街多语言招牌**：北部商业街的各店铺招牌与指示牌会根据当前所选语言自动切换显示。
+- **4 种语言实时切换**：游玩过程中可随时实时切换 **韩语 · 日语 · 英语 · 中文**。
+
+---
+
+> [!IMPORTANT]
+> **版权及同人作品声明**
+> 本项目为非营利同人自制游戏，原作及角色等所有版权均归《吉伊卡哇（ちいかわ）》原作者 Nagano（ナガノ）及相关版权方所有。
+> 如版权方提出要求，将立即停止发布并配合处理。
