@@ -10,26 +10,39 @@
 
 <table>
   <tr>
-    <td align="center" width="50%">
+    <td align="center" width="33%">
       <a href="https://jom1njun.itch.io/chiikawadays">
-        <img src="docs/badges/play_web_en.svg" alt="Play Web on itch.io" width="320" />
+        <img src="docs/badges/play_web_en.svg" alt="Play on Web (itch.io)" width="270" />
       </a>
       <br />
-      <a href="https://jom1njun.itch.io/chiikawadays"><b>🌐 Play Instantly on Web (itch.io) →</b></a>
+      <a href="https://jom1njun.itch.io/chiikawadays"><b>🌐 Play on Web (itch.io) →</b></a>
       <br />
-      <sub>PC Browser · iOS supported (No install required)</sub>
+      <sub>PC Browser · iOS (No install needed)</sub>
     </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">
-        <img src="docs/badges/download_app_en.svg" alt="Download App from GitHub Releases" width="320" />
+    <td align="center" width="33%">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.0-android.apk">
+        <img src="docs/badges/download_android_en.svg" alt="Download Android APK" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest"><b>📱 Download App (APK / PC) from GitHub Releases →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.0-android.apk"><b>📱 Download Android APK →</b></a>
       <br />
-      <sub>Android APK recommended · Windows build available</sub>
+      <sub>Recommended for Android phones &amp; tablets</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.0-windows-x64.zip">
+        <img src="docs/badges/download_windows_en.svg" alt="Download Windows PC Build" width="270" />
+      </a>
+      <br />
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.0-windows-x64.zip"><b>💻 Download Windows PC (.zip) →</b></a>
+      <br />
+      <sub>Extract &amp; run ChiikawaDays.exe</sub>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <sub>📋 Release notes &amp; SHA-256 checksums: <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">GitHub Releases (v1.0.0)</a></sub>
+</p>
 
 ---
 

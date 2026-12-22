@@ -10,26 +10,39 @@
 
 <table>
   <tr>
-    <td align="center" width="50%">
+    <td align="center" width="33%">
       <a href="https://jom1njun.itch.io/chiikawadays">
-        <img src="docs/badges/play_web_zh.svg" alt="网页版立即游玩 (itch.io)" width="320" />
+        <img src="docs/badges/play_web_zh.svg" alt="网页版游玩 (itch.io)" width="270" />
       </a>
       <br />
       <a href="https://jom1njun.itch.io/chiikawadays"><b>🌐 在网页版（itch.io）立即游玩 →</b></a>
       <br />
-      <sub>支持 PC 浏览器 · iOS（无需安装）</sub>
+      <sub>PC 浏览器 · iOS（无需安装）</sub>
     </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">
-        <img src="docs/badges/download_app_zh.svg" alt="从 GitHub Releases 下载客户端" width="320" />
+    <td align="center" width="33%">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.0-android.apk">
+        <img src="docs/badges/download_android_zh.svg" alt="下载 Android APK" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest"><b>📱 从 GitHub Releases 下载应用（APK / PC）→</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.0-android.apk"><b>📱 直接下载 Android APK →</b></a>
       <br />
-      <sub>推荐 Android APK 安装 · 提供 Windows 版本</sub>
+      <sub>推荐 Android 手机 · 平板安装</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.0-windows-x64.zip">
+        <img src="docs/badges/download_windows_zh.svg" alt="下载 Windows 电脑版" width="270" />
+      </a>
+      <br />
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.0-windows-x64.zip"><b>💻 直接下载 Windows 电脑版 →</b></a>
+      <br />
+      <sub>解压后运行 ChiikawaDays.exe</sub>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <sub>📋 查看完整发布说明与 SHA-256 校验值：<a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">GitHub Releases (v1.0.0)</a></sub>
+</p>
 
 ---
 

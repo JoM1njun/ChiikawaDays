@@ -10,26 +10,39 @@
 
 <table>
   <tr>
-    <td align="center" width="50%">
+    <td align="center" width="33%">
       <a href="https://jom1njun.itch.io/chiikawadays">
-        <img src="docs/badges/play_web_ko.svg" alt="웹에서 바로 플레이 (itch.io)" width="320" />
+        <img src="docs/badges/play_web_ko.svg" alt="웹 바로 플레이 (itch.io)" width="270" />
       </a>
       <br />
-      <a href="https://jom1njun.itch.io/chiikawadays"><b>🌐 웹(itch.io)에서 바로 플레이하기 →</b></a>
+      <a href="https://jom1njun.itch.io/chiikawadays"><b>🌐 웹에서 바로 플레이 →</b></a>
       <br />
-      <sub>PC 브라우저 · iOS 이용 가능 (별도 설치 없음)</sub>
+      <sub>PC 브라우저 · iOS (설치 불필요)</sub>
     </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">
-        <img src="docs/badges/download_app_ko.svg" alt="앱 다운로드 (GitHub Releases)" width="320" />
+    <td align="center" width="33%">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.0-android.apk">
+        <img src="docs/badges/download_android_ko.svg" alt="Android APK 다운로드" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest"><b>📱 GitHub Releases에서 앱(APK) 다운로드 →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.0-android.apk"><b>📱 안드로이드 APK 바로 받기 →</b></a>
       <br />
-      <sub>Android APK 설치 권장 · 데스크톱 빌드 제공</sub>
+      <sub>안드로이드 스마트폰 · 태블릿 권장</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.0-windows-x64.zip">
+        <img src="docs/badges/download_windows_ko.svg" alt="Windows PC 다운로드" width="270" />
+      </a>
+      <br />
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.0-windows-x64.zip"><b>💻 윈도우 PC용 바로 받기 →</b></a>
+      <br />
+      <sub>압축 해제 후 ChiikawaDays.exe 실행</sub>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <sub>📋 전체 릴리스 목록 및 SHA-256 체크섬 확인: <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">GitHub Releases (v1.0.0)</a></sub>
+</p>
 
 ---
 

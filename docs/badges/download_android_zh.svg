@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="68" viewBox="0 0 270 68" role="img" aria-label="Android 应用">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <filter id="shadow" x="-4%" y="-8%" width="108%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="266" height="64" rx="14" ry="14" fill="url(#bg)" stroke="#6EE7B7" stroke-width="1.5" filter="url(#shadow)"/>
+  <g transform="translate(18, 18)">
+    <circle cx="16" cy="16" r="15" fill="#FFFFFF" fill-opacity="0.18"/>
+    <rect x="10.5" y="7" width="11" height="18" rx="2.2" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+    <line x1="14.5" y1="22" x2="17.5" y2="22" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="62" y="32" fill="#FFFFFF" font-family="Segoe UI, Apple SD Gothic Neo, Malgun Gothic, Hiragino Sans, Microsoft YaHei, sans-serif" font-size="16" font-weight="800" letter-spacing="0.2">Android 应用</text>
+  <text x="62" y="51" fill="#FFFFFF" fill-opacity="0.92" font-family="Segoe UI, Apple SD Gothic Neo, Malgun Gothic, Hiragino Sans, Microsoft YaHei, sans-serif" font-size="11.5" font-weight="600">下载安装包 (.apk)</text>
+</svg>

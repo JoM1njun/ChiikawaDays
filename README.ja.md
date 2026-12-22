@@ -10,26 +10,39 @@
 
 <table>
   <tr>
-    <td align="center" width="50%">
+    <td align="center" width="33%">
       <a href="https://jom1njun.itch.io/chiikawadays">
-        <img src="docs/badges/play_web_ja.svg" alt="Webで今すぐプレイ (itch.io)" width="320" />
+        <img src="docs/badges/play_web_ja.svg" alt="Webでプレイ (itch.io)" width="270" />
       </a>
       <br />
       <a href="https://jom1njun.itch.io/chiikawadays"><b>🌐 Web（itch.io）で今すぐプレイ →</b></a>
       <br />
-      <sub>PCブラウザ・iOS対応（インストール不要）</sub>
+      <sub>PCブラウザ・iOS（インストール不要）</sub>
     </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">
-        <img src="docs/badges/download_app_ja.svg" alt="GitHub Releasesからアプリをダウンロード" width="320" />
+    <td align="center" width="33%">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.0-android.apk">
+        <img src="docs/badges/download_android_ja.svg" alt="Android APK をダウンロード" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest"><b>📱 GitHub Releases からアプリ（APK）をダウンロード →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.0-android.apk"><b>📱 Android APK を直接ダウンロード →</b></a>
       <br />
-      <sub>Android APK 推奨・Windows版ビルド提供</sub>
+      <sub>Android スマホ・タブレット推奨</sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.0-windows-x64.zip">
+        <img src="docs/badges/download_windows_ja.svg" alt="Windows PC版をダウンロード" width="270" />
+      </a>
+      <br />
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.0-windows-x64.zip"><b>💻 Windows PC版を直接ダウンロード →</b></a>
+      <br />
+      <sub>解凍して ChiikawaDays.exe を実行</sub>
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <sub>📋 リリースノート・SHA-256 チェックサム一覧: <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">GitHub Releases (v1.0.0)</a></sub>
+</p>
 
 ---
 
