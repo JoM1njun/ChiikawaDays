@@ -1,0 +1,140 @@
+<p align="center">
+  <a href="./README.md">한국어</a> · <a href="./README.en.md">English</a> · <b>日本語</b> · <a href="./README.zh.md">中文</a>
+</p>
+
+<h1 align="center">ChiikawaDays</h1>
+
+<p align="center">
+  Godot 4 ベースの 3D ちいかわ村スローライフシミュレーション・ファンゲーム
+</p>
+
+<p align="center">
+  <a href="https://jom1njun.itch.io/chiikawadays">
+    <img src="https://img.shields.io/badge/Play%20Web%20on-itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Play Web on itch.io" />
+  </a>
+  <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">
+    <img src="https://img.shields.io/badge/Download%20App-GitHub%20Releases-181717?style=for-the-badge&logo=github&logoColor=white" alt="Download App from GitHub Releases" />
+  </a>
+</p>
+
+> [!NOTE]
+> **著作権およびファンメイド作品に関するお知らせ**
+> 本プロジェクトは非営利のファンメイドゲームであり、原作およびキャラクターなどすべての著作権は『ちいかわ』の原作者ナガノ氏および関係権利者に帰属します。
+
+---
+
+## プロジェクト紹介
+
+**ChiikawaDays** は **Godot 4** で制作された 3D 村生活シミュレーション・ファンゲームです。パステル調のやさしい 3D の村をのんびり歩き回りながら、仲間たちと交流したり、畑で作物を育てたり、草むしり検定に挑戦したりして、自分だけの村づくりを楽しめます。
+
+### 主な機能
+
+- **チャプター・クエスト手帳**: エピソードごとのストーリー進行状況や現在のクエスト目標をひと目で確認し、報酬を受け取れます。
+- **友達リスト**: 村の住民とおしゃべりしたりプレゼントを贈ったりして一緒に行動でき、好感度や解放状況を確認できます。
+- **インベントリ・草むしり検定・村のデコレーション**: 入手したアイテムや装備を管理し、5級から1級までの草むしり検定に挑戦できるほか、建物・道・柵・オブジェクトを自由に配置して村を飾れます。
+- **4段階の作物成長＆完熟時点から起算される収穫猶予期間**: 種をまいて水やりをすると作物が4段階で成長し、完熟段階に到達した時点から収穫猶予期間がカウントされるため、枯れる前にゆとりを持って収穫できます。
+- **商店街の多言語看板**: 北の商店街にある各店舗の看板や案内表示が、選択中の言語に合わせて自動で切り替わります。
+- **4言語リアルタイム切り替え**: プレイ中でも **韓国語・日本語・英語・中国語** をリアルタイムで切り替えられます。
+
+---
+
+## プラットフォーム別 推奨環境
+
+| プラットフォーム | 対応形式 | 推奨案内 |
+| :--- | :--- | :--- |
+| **iOS** | Web (itch.io) のみ | Web（itch.io）でのみプレイ可能です。より快適に遊ぶため、モバイルブラウザよりも **ノートPCやデスクトップPC環境** でのプレイをおすすめします。 |
+| **Android** | Web (itch.io) / アプリ (APK) | Web・アプリの両方でプレイ可能ですが、快適な動作と操作性のために **GitHub Releases から APK をインストールしてプレイすることを推奨** します。 |
+| **PC (Windows / macOS / Linux)** | Web (itch.io) | 最新のデスクトップブラウザからそのままプレイできます。 |
+
+---
+
+## スクリーンショットギャラリー
+
+> 各画像をクリックすると元のサイズで表示されます。
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/chiikawa_home.png">
+        <img src="docs/screenshots/chiikawa_home.png" alt="ちいかわの家" width="100%" />
+      </a>
+      <br />
+      <sub>ちいかわの家</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/lobby.png">
+        <img src="docs/screenshots/lobby.png" alt="中央広場" width="100%" />
+      </a>
+      <br />
+      <sub>中央広場</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/village1.png">
+        <img src="docs/screenshots/village1.png" alt="村の池＆商店街" width="100%" />
+      </a>
+      <br />
+      <sub>村の池＆商店街</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/village2.png">
+        <img src="docs/screenshots/village2.png" alt="村の散策 / フリーカメラ" width="100%" />
+      </a>
+      <br />
+      <sub>村の散策 / フリーカメラ</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/garden.png">
+        <img src="docs/screenshots/garden.png" alt="畑での作物栽培" width="100%" />
+      </a>
+      <br />
+      <sub>畑での作物栽培</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/with_friend.png">
+        <img src="docs/screenshots/with_friend.png" alt="友達とひと休み / 洞窟前" width="100%" />
+      </a>
+      <br />
+      <sub>友達とひと休み / 洞窟前</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/chat.png">
+        <img src="docs/screenshots/chat.png" alt="ハチワレの家でおしゃべり" width="100%" />
+      </a>
+      <br />
+      <sub>ハチワレの家でおしゃべり</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/myroom.png">
+        <img src="docs/screenshots/myroom.png" alt="マイルーム 3Dキャラクター鑑賞" width="100%" />
+      </a>
+      <br />
+      <sub>マイルーム 3Dキャラクター鑑賞</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 操作方法
+
+### Web（PC ブラウザ / itch.io）
+
+- **移動**: `WASD` または方向キー
+- **カメラ回転**: マウスドラッグ
+- **ズーム**: マウスホイール
+- **すべてのインタラクション・UI 操作**: 左クリック・ドラッグ
+
+### Mobile（Android APK / タッチ端末）
+
+- **移動およびすべてのインタラクション**: 画面の **タップ・長押し（ホールド）・ドラッグ**
+- **カメラ回転**: 画面ドラッグ
+- **ズーム**: ピンチ（2本指での拡大・縮小）
+
+---
+
+## 著作権およびファンメイド作品に関するお知らせ
+
+本プロジェクトは非営利のファンメイドゲームであり、原作およびキャラクターなどすべての著作権は『ちいかわ』の原作者ナガノ氏および関係権利者に帰属します。
+権利者様からのご要請があった場合は、速やかに公開停止などの対応を行います。

@@ -1,0 +1,66 @@
+# Godot 4+ cache, editor, and local config
+.godot/
+.import/
+*.translation
+override.cfg
+export_presets.cfg
+export_credentials.cfg
+
+# Godot Mono / C# (if ever used)
+.mono/
+data_*/
+mono_crash.*.json
+
+# Build outputs & release packages
+*.pck
+*.apk
+*.aab
+*.ipa
+*.exe
+*.dmg
+*.AppImage
+*.wasm
+*.zip
+*.tar.gz
+*.7z
+*.keystore
+*.jks
+
+# Export & build directories (Web / Android / Desktop)
+build/
+builds/
+dist/
+export/
+exports/
+web_export/
+WebExport/
+*WebExport*/
+android/build/
+release/
+releases/
+
+# Save files, local temp, backup, and cache files
+save.json
+save.json.*
+verify_*.json
+*.tmp
+*.bak
+*.corrupt
+*.log
+*.swp
+*.swo
+*~
+tmp/
+temp/
+captures/
+
+# Python / dev helper cache
+__pycache__/
+*.py[cod]
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

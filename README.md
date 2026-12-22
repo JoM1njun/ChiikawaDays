@@ -1,0 +1,140 @@
+<p align="center">
+  <b>한국어</b> · <a href="./README.en.md">English</a> · <a href="./README.ja.md">日本語</a> · <a href="./README.zh.md">中文</a>
+</p>
+
+<h1 align="center">ChiikawaDays</h1>
+
+<p align="center">
+  Godot 4 기반 3D 치이카와 마을 생활 시뮬레이션 팬게임
+</p>
+
+<p align="center">
+  <a href="https://jom1njun.itch.io/chiikawadays">
+    <img src="https://img.shields.io/badge/Play%20Web%20on-itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Play Web on itch.io" />
+  </a>
+  <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">
+    <img src="https://img.shields.io/badge/Download%20App-GitHub%20Releases-181717?style=for-the-badge&logo=github&logoColor=white" alt="Download App from GitHub Releases" />
+  </a>
+</p>
+
+> [!NOTE]
+> **저작권 및 팬메이드 고지**
+> 본 프로젝트는 비영리 팬메이드 게임이며, 원작 및 캐릭터 등 모든 저작권은 『먼작귀(ちいかわ)』의 원작자 나가노(ナガノ) 작가 및 권리자에게 있습니다.
+
+---
+
+## 프로젝트 소개
+
+**ChiikawaDays**는 **Godot 4**로 제작된 3D 마을 생활 시뮬레이션 팬게임입니다. 파스텔 톤의 아기자기한 3D 마을을 자유롭게 돌아다니며 친구들과 어울리고, 작물을 키우고, 제초 자격증에 도전하며 자신만의 마을을 꾸며 나갈 수 있습니다.
+
+### 주요 기능
+
+- **챕터 · 퀘스트 수첩**: 에피소드별 스토리 진행 상황과 현재 퀘스트 목표를 한눈에 확인하고 보상을 받을 수 있습니다.
+- **친구 목록**: 마을 주민들과 대화하고 선물을 나누며 함께 돌아다니고, 호감도와 해금 상태를 관리할 수 있습니다.
+- **인벤토리 · 제초 자격증 · 마을 꾸미기**: 획득한 아이템과 장비를 관리하고, 5급부터 1급까지 제초 자격증 시험에 도전하며, 마을의 건물·길·울타리·조경을 원하는 대로 배치할 수 있습니다.
+- **4단계 작물 성장 & 완숙 시점 기산 수확 여유 기간**: 씨앗을 심고 물을 주면 작물이 4단계에 걸쳐 성장하며, 최종 완숙 단계에 도달한 시점부터 수확 여유 기간이 계산되어 시들기 전에 여유롭게 수확할 수 있습니다.
+- **상점가 다국어 표지판**: 북쪽 상점가의 각 상점 간판과 안내 표지판이 선택한 언어에 맞춰 자동으로 표시됩니다.
+- **4개국어 실시간 전환**: 게임 플레이 중에도 **한국어 · 일본어 · 영어 · 중국어**를 즉시 전환할 수 있습니다.
+
+---
+
+## 플랫폼별 권장 환경
+
+| 플랫폼 | 지원 방식 | 권장 안내 |
+| :--- | :--- | :--- |
+| **iOS** | 웹 (itch.io) 전용 | 웹(itch.io)으로만 플레이할 수 있으며, 원활한 플레이를 위해 모바일 브라우저보다는 **노트북이나 PC 등 데스크톱 환경**을 추천합니다. |
+| **Android** | 웹 (itch.io) / 앱 (APK) | 웹과 앱 모든 방식으로 플레이할 수 있지만, 쾌적한 성능과 조작을 위해 **GitHub Releases에서 APK를 설치해 플레이하는 것을 권장**합니다. |
+| **PC (Windows / macOS / Linux)** | 웹 (itch.io) | 최신 데스크톱 브라우저에서 바로 플레이할 수 있습니다. |
+
+---
+
+## 스크린샷 갤러리
+
+> 각 이미지를 클릭하면 원본 크기로 확인할 수 있습니다.
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/chiikawa_home.png">
+        <img src="docs/screenshots/chiikawa_home.png" alt="치이카와의 집" width="100%" />
+      </a>
+      <br />
+      <sub>치이카와의 집</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/lobby.png">
+        <img src="docs/screenshots/lobby.png" alt="중앙 마을 광장" width="100%" />
+      </a>
+      <br />
+      <sub>중앙 마을 광장</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/village1.png">
+        <img src="docs/screenshots/village1.png" alt="마을 연못 &amp; 상점가" width="100%" />
+      </a>
+      <br />
+      <sub>마을 연못 &amp; 상점가</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/village2.png">
+        <img src="docs/screenshots/village2.png" alt="마을 둘러보기 / 자유 시점" width="100%" />
+      </a>
+      <br />
+      <sub>마을 둘러보기 / 자유 시점</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/garden.png">
+        <img src="docs/screenshots/garden.png" alt="텃밭 작물 재배" width="100%" />
+      </a>
+      <br />
+      <sub>텃밭 작물 재배</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/with_friend.png">
+        <img src="docs/screenshots/with_friend.png" alt="친구와 휴식 / 동굴 앞" width="100%" />
+      </a>
+      <br />
+      <sub>친구와 휴식 / 동굴 앞</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/chat.png">
+        <img src="docs/screenshots/chat.png" alt="하치와레의 집 대화" width="100%" />
+      </a>
+      <br />
+      <sub>하치와레의 집 대화</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/myroom.png">
+        <img src="docs/screenshots/myroom.png" alt="마이룸 3D 캐릭터 보기" width="100%" />
+      </a>
+      <br />
+      <sub>마이룸 3D 캐릭터 보기</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 조작법
+
+### Web (PC 브라우저 / itch.io)
+
+- **이동**: `WASD` 또는 방향키
+- **시점 회전**: 마우스 드래그
+- **줌**: 마우스 휠
+- **모든 상호작용 및 UI**: 마우스 좌클릭 · 드래그
+
+### Mobile (Android APK / 터치 기기)
+
+- **이동 및 모든 상호작용**: 화면 **터치, 홀드, 드래그**
+- **카메라 회전**: 화면 드래그
+- **줌**: 핀치 (두 손가락 확대/축소)
+
+---
+
+## 저작권 및 팬메이드 고지
+
+본 프로젝트는 비영리 팬메이드 게임이며, 원작 및 캐릭터 등 모든 저작권은 『먼작귀(ちいかわ)』의 원작자 나가노(ナガノ) 작가 및 권리자에게 있습니다.
+원작 권리자의 요청이 있을 경우 즉시 배포 중단 및 관련 조치를 취하겠습니다.

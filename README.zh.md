@@ -1,0 +1,140 @@
+<p align="center">
+  <a href="./README.md">한국어</a> · <a href="./README.en.md">English</a> · <a href="./README.ja.md">日本語</a> · <b>中文</b>
+</p>
+
+<h1 align="center">ChiikawaDays</h1>
+
+<p align="center">
+  基于 Godot 4 制作的 3D 吉伊卡哇村庄生活模拟同人游戏
+</p>
+
+<p align="center">
+  <a href="https://jom1njun.itch.io/chiikawadays">
+    <img src="https://img.shields.io/badge/Play%20Web%20on-itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white" alt="Play Web on itch.io" />
+  </a>
+  <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">
+    <img src="https://img.shields.io/badge/Download%20App-GitHub%20Releases-181717?style=for-the-badge&logo=github&logoColor=white" alt="Download App from GitHub Releases" />
+  </a>
+</p>
+
+> [!NOTE]
+> **版权及同人作品声明**
+> 本项目为非营利同人自制游戏，原作及角色等所有版权均归《吉伊卡哇（ちいかわ）》原作者 Nagano（ナガノ）及相关版权方所有。
+
+---
+
+## 项目简介
+
+**ChiikawaDays** 是一款使用 **Godot 4** 开发的 3D 村庄生活模拟同人游戏。你可以在柔和粉彩风格的 3D 村庄中自由漫步，与小伙伴们交流互动、在菜园种植作物、挑战除草检定，并按自己的喜好装扮村庄。
+
+### 主要功能
+
+- **章节与任务手账**：一目了然地查看各章节剧情进度与当前任务目标，并领取奖励。
+- **好友列表**：与村里的伙伴聊天、赠送礼物、结伴同行，并查看好感度与解锁状态。
+- **背包 · 除草资格证 · 村庄装扮**：管理收集到的道具与装备，挑战 5 级至 1 级除草资格证考试，还可自由摆放建筑、道路、围栏与景观装饰。
+- **4 阶段作物生长与成熟后起算收获宽限期**：播种浇水后作物会经历 4 个生长阶段；收获宽限期从作物完全成熟时才开始计算，让你在枯萎前能够从容采收。
+- **商业街多语言招牌**：北部商业街的各店铺招牌与指示牌会根据当前所选语言自动切换显示。
+- **4 种语言实时切换**：游玩过程中可随时实时切换 **韩语 · 日语 · 英语 · 中文**。
+
+---
+
+## 各平台推荐游玩环境
+
+| 平台 | 支持方式 | 推荐说明 |
+| :--- | :--- | :--- |
+| **iOS** | 仅支持网页版 (itch.io) | 仅可通过网页版（itch.io）游玩；为了获得更流畅的体验，建议优先使用 **笔记本电脑或台式 PC 等桌面设备**，而非手机浏览器。 |
+| **Android** | 网页版 (itch.io) / 应用 (APK) | 同时支持网页版与应用端游玩，但为获得更佳的性能与操作体验，**推荐从 GitHub Releases 下载并安装 APK 游玩**。 |
+| **PC (Windows / macOS / Linux)** | 网页版 (itch.io) | 可在主流桌面浏览器中直接畅玩。 |
+
+---
+
+## 游戏截图画廊
+
+> 点击任意图片即可查看原始高清大图。
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/chiikawa_home.png">
+        <img src="docs/screenshots/chiikawa_home.png" alt="吉伊卡哇的家" width="100%" />
+      </a>
+      <br />
+      <sub>吉伊卡哇的家</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/lobby.png">
+        <img src="docs/screenshots/lobby.png" alt="中央村庄广场" width="100%" />
+      </a>
+      <br />
+      <sub>中央村庄广场</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/village1.png">
+        <img src="docs/screenshots/village1.png" alt="村庄池塘与商业街" width="100%" />
+      </a>
+      <br />
+      <sub>村庄池塘与商业街</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/village2.png">
+        <img src="docs/screenshots/village2.png" alt="漫步村庄 / 自由视角" width="100%" />
+      </a>
+      <br />
+      <sub>漫步村庄 / 自由视角</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/garden.png">
+        <img src="docs/screenshots/garden.png" alt="菜园作物种植" width="100%" />
+      </a>
+      <br />
+      <sub>菜园作物种植</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/with_friend.png">
+        <img src="docs/screenshots/with_friend.png" alt="与朋友小憩 / 洞窟前" width="100%" />
+      </a>
+      <br />
+      <sub>与朋友小憩 / 洞窟前</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/chat.png">
+        <img src="docs/screenshots/chat.png" alt="在小八家聊天" width="100%" />
+      </a>
+      <br />
+      <sub>在小八家聊天</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="docs/screenshots/myroom.png">
+        <img src="docs/screenshots/myroom.png" alt="我的房间 3D 角色展示" width="100%" />
+      </a>
+      <br />
+      <sub>我的房间 3D 角色展示</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 操作说明
+
+### Web（PC 浏览器 / itch.io）
+
+- **移动**：`WASD` 或方向键
+- **视角旋转**：鼠标拖拽
+- **缩放**：鼠标滚轮
+- **所有交互与 UI 操作**：鼠标左键点击 / 拖拽
+
+### Mobile（Android APK / 触控设备）
+
+- **移动及所有交互**：通过屏幕 **点击、长按、拖拽** 操作
+- **镜头旋转**：屏幕拖拽
+- **缩放**：双指捏合缩放
+
+---
+
+## 版权及同人作品声明
+
+本项目为非营利同人自制游戏，原作及角色等所有版权均归《吉伊卡哇（ちいかわ）》原作者 Nagano（ナガノ）及相关版权方所有。
+如版权方提出要求，将立即停止发布并配合处理。
