@@ -20,11 +20,11 @@
 
 > [!TIP]
 > **Recommended Way to Play**
-> While the web version (itch.io) lets you jump in without installing anything, browser limitations result in noticeable differences in graphics and overall quality. **For the best visual quality and smoother performance, we recommend downloading and installing the Android (.apk) or Windows (.exe) version whenever possible.**
-> **Android (Samsung Galaxy) APK Installation Guide**
-> If the installation of the `.apk` downloaded from GitHub is blocked, go to **Settings > Security and privacy > Auto Blocker** on your Galaxy device and temporarily turn it off to install the app.
-> **For your device's security, be sure to turn Auto Blocker back on immediately after installation.**
-> On other Android devices (such as Pixel), simply enable **Allow from this source** when prompted while opening the APK.
+> - **Best Experience:** The web version (itch.io) requires no installation, but browser limitations affect graphics and performance. For the best quality, we recommend installing the **Android (`.apk`) or Windows (`.exe`) version**.
+>
+> **Android APK Installation Guide**
+> - **Samsung Galaxy:** Temporarily turn off **Settings > Security and privacy > Auto Blocker** to install, then **be sure to turn it back on afterward.**
+> - **Other Android (Pixel, etc.):** Enable **Allow from this source** when prompted while opening the APK.
 
 <table>
   <tr>
