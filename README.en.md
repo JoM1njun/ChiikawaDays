@@ -18,6 +18,12 @@
 > - **Web (itch.io):** Korean, Japanese, and Chinese language display is not currently supported properly.
 > - **All Platforms:** Slight, intermittent stuttering may occur during gameplay.
 
+> [!TIP]
+> **Android (Samsung Galaxy) APK Installation Guide**
+> If the installation of the `.apk` downloaded from GitHub is blocked, go to **Settings > Security and privacy > Auto Blocker** on your Galaxy device and temporarily turn it off to install the app.
+> **For your device's security, be sure to turn Auto Blocker back on immediately after installation.**
+> On other Android devices (such as Pixel), simply enable **Allow from this source** when prompted while opening the APK.
+
 <table>
   <tr>
     <td align="center" width="50%">
