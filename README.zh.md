@@ -10,7 +10,7 @@
 
 > [!NOTE]
 > **开发说明与问题反馈**
-> 本项目是借助 AI 进行的**个人独立开发项目**。游玩过程中可能会出现一些小问题或 Bug，如您发现任何异常，欢迎通过 [GitHub Issues](https://github.com/JoM1njun/ChiikawaDays/issues) 反馈，我们会参考您的报告在后续更新中逐步修复。
+> 本项目是借助 AI 进行的**个人独立开发项目**。游玩过程中可能会出现一些小问题或 Bug，如您发现任何异常，欢迎通过 [Google Form](https://forms.gle/ctVN2osbcHyX3mHH8) 反馈，我们会参考您的报告在后续更新中逐步修复。
 
 > [!WARNING]
 > **当前已知问题（计划修复）**

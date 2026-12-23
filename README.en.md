@@ -10,7 +10,7 @@
 
 > [!NOTE]
 > **Development Notice & Bug Reports**
-> This is a **solo-developed project** built with the assistance of AI. Minor issues or bugs may occur during gameplay. If you encounter any problems, please report them via [GitHub Issues](https://github.com/JoM1njun/ChiikawaDays/issues) so they can be reviewed and fixed in future updates.
+> This is a **solo-developed project** built with the assistance of AI. Minor issues or bugs may occur during gameplay. If you encounter any problems, please report them via [Google Form](https://forms.gle/xfZRPfXdfHobdAje9) so they can be reviewed and fixed in future updates.
 
 > [!WARNING]
 > **Known Issues (Scheduled to Be Fixed)**
