@@ -19,6 +19,8 @@
 > - **All Platforms:** Slight, intermittent stuttering may occur during gameplay.
 
 > [!TIP]
+> **Recommended Way to Play**
+> While the web version (itch.io) lets you jump in without installing anything, browser limitations result in noticeable differences in graphics and overall quality. **For the best visual quality and smoother performance, we recommend downloading and installing the Android (.apk) or Windows (.exe) version whenever possible.**
 > **Android (Samsung Galaxy) APK Installation Guide**
 > If the installation of the `.apk` downloaded from GitHub is blocked, go to **Settings > Security and privacy > Auto Blocker** on your Galaxy device and temporarily turn it off to install the app.
 > **For your device's security, be sure to turn Auto Blocker back on immediately after installation.**
