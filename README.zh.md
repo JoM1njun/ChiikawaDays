@@ -8,6 +8,16 @@
   基于 Godot 4 制作的 3D 吉伊卡哇村庄生活模拟同人游戏
 </p>
 
+> [!NOTE]
+> **开发说明与问题反馈**
+> 本项目是借助 AI 进行的**个人独立开发项目**。游玩过程中可能会出现一些小问题或 Bug，如您发现任何异常，欢迎通过 [GitHub Issues](https://github.com/JoM1njun/ChiikawaDays/issues) 反馈，我们会参考您的报告在后续更新中逐步修复。
+
+> [!WARNING]
+> **当前已知问题（计划修复）**
+> - **Android（Compatibility / GL）：** 进入室内时存在光照和色彩显示异常的问题。
+> - **Web（itch.io）：** 韩语、日语和中文语言显示暂未正常支持。
+> - **全平台通用：** 游玩过程中可能会出现轻微的间歇性卡顿现象。
+
 <table>
   <tr>
     <td align="center" width="50%">

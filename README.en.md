@@ -8,6 +8,16 @@
   A Godot 4–powered 3D Chiikawa Village Life Simulation Fan Game
 </p>
 
+> [!NOTE]
+> **Development Notice & Bug Reports**
+> This is a **solo-developed project** built with the assistance of AI. Minor issues or bugs may occur during gameplay. If you encounter any problems, please report them via [GitHub Issues](https://github.com/JoM1njun/ChiikawaDays/issues) so they can be reviewed and fixed in future updates.
+
+> [!WARNING]
+> **Known Issues (Scheduled to Be Fixed)**
+> - **Android (Compatibility / GL):** Lighting and color rendering issues occur when entering houses.
+> - **Web (itch.io):** Korean, Japanese, and Chinese language display is not currently supported properly.
+> - **All Platforms:** Slight, intermittent stuttering may occur during gameplay.
+
 <table>
   <tr>
     <td align="center" width="50%">
