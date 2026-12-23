@@ -10,7 +10,7 @@
 
 <table>
   <tr>
-    <td align="center" width="33%">
+    <td align="center" width="50%">
       <a href="https://jom1njun.itch.io/chiikawadays">
         <img src="docs/badges/play_web_zh.svg" alt="网页版游玩 (itch.io)" width="270" />
       </a>
@@ -19,21 +19,32 @@
       <br />
       <sub>PC 浏览器 · iOS（无需安装）</sub>
     </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.0-android.apk">
-        <img src="docs/badges/download_android_zh.svg" alt="下载 Android APK" width="270" />
+    <td align="center" width="50%">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.1-android-mobile.apk">
+        <img src="docs/badges/download_android_zh.svg" alt="Android 下载 — Mobile / Vulkan" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.0-android.apk"><b>📱 直接下载 Android APK →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.1-android-mobile.apk"><b>📱 Android 下载 — Mobile / Vulkan →</b></a>
       <br />
-      <sub>推荐 Android 手机 · 平板安装</sub>
+      <sub>推荐新款设备（Vulkan · arm64-v8a）</sub>
     </td>
-    <td align="center" width="33%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.0-windows-x64.zip">
-        <img src="docs/badges/download_windows_zh.svg" alt="下载 Windows 电脑版" width="270" />
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.1-android-gl.apk">
+        <img src="docs/badges/download_android_gl_zh.svg" alt="Android 下载 — Compatibility / GL" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.0-windows-x64.zip"><b>💻 直接下载 Windows 电脑版 →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.1-android-gl.apk"><b>📱 Android 下载 — Compatibility / GL →</b></a>
+      <br />
+      <sub>旧设备 · 模拟器 · 交换链报错时备选</sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.1-windows-x64.zip">
+        <img src="docs/badges/download_windows_zh.svg" alt="Windows 下载 (.zip)" width="270" />
+      </a>
+      <br />
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.1-windows-x64.zip"><b>💻 Windows 下载（.zip） →</b></a>
       <br />
       <sub>解压后运行 ChiikawaDays.exe</sub>
     </td>
@@ -41,7 +52,7 @@
 </table>
 
 <p align="center">
-  <sub>📋 查看完整发布说明与 SHA-256 校验值：<a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">GitHub Releases (v1.0.0)</a></sub>
+  <sub>📋 查看完整发布说明与 SHA-256 校验值：<a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">GitHub Releases (v1.0.1)</a> · <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a></sub>
 </p>
 
 ---
