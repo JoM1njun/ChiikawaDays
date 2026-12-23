@@ -20,31 +20,31 @@
       <sub>PC Browser · iOS (No install needed)</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.1-android-mobile.apk">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.2-android-mobile.apk">
         <img src="docs/badges/download_android_en.svg" alt="Download Android APK — Mobile / Vulkan" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.1-android-mobile.apk"><b>📱 Download Android — Mobile / Vulkan →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.2-android-mobile.apk"><b>📱 Download Android — Mobile / Vulkan →</b></a>
       <br />
       <sub>Recommended for modern devices (Vulkan · arm64-v8a)</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.1-android-gl.apk">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.2-android-gl.apk">
         <img src="docs/badges/download_android_gl_en.svg" alt="Download Android APK — Compatibility / GL" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.1-android-gl.apk"><b>📱 Download Android — Compatibility / GL →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.2-android-gl.apk"><b>📱 Download Android — Compatibility / GL →</b></a>
       <br />
       <sub>Alternative for older devices, emulators &amp; swapchain errors</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.1-windows-x64.zip">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.2-windows-x64.zip">
         <img src="docs/badges/download_windows_en.svg" alt="Download Windows (.zip)" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.1-windows-x64.zip"><b>💻 Download Windows (.zip) →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.2-windows-x64.zip"><b>💻 Download Windows (.zip) →</b></a>
       <br />
       <sub>Extract &amp; run ChiikawaDays.exe</sub>
     </td>
@@ -52,7 +52,7 @@
 </table>
 
 <p align="center">
-  <sub>📋 Release notes &amp; SHA-256 checksums: <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">GitHub Releases (v1.0.1)</a> · <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a></sub>
+  <sub>📋 Release notes &amp; SHA-256 checksums: <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">GitHub Releases (v1.0.2)</a> · <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a></sub>
 </p>
 
 ---
