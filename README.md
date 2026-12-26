@@ -13,10 +13,9 @@
 > 본 프로젝트는 AI를 활용해 진행 중인 **1인 개발 프로젝트**입니다. 플레이 중 자잘한 문제나 버그가 발생할 수 있으며, 발견하신 문제를 [Google Form](https://forms.gle/TujHnc7JSqK2vWFA8)로 제보해 주시면 참고하여 순차적으로 업데이트하겠습니다.
 
 > [!WARNING]
-> **현재 알려진 이슈 (수정 예정)**
-> - **Android (Compatibility / GL):** 집에 들어갔을 때 조명과 색감이 정상적으로 표시되지 않는 문제가 있습니다.
-> - **Web (itch.io):** 한국어 · 일본어 · 중국어 언어 표시가 정상적으로 지원되지 않는 문제가 있습니다.
-> - **공통:** 플레이 중 간헐적으로 화면이 조금씩 끊기는 현상이 있습니다.
+> **현재 알려진 이슈 및 해결 내역**
+> - **공통:** 플레이 중 간헐적으로 화면이 조금씩 끊기는 현상이 있을 수 있습니다.
+> - **v1.0.3 해결:** Android(Compatibility / GL) 실내 조명·색감 과노출 및 Web(itch.io) 한·일·중 폰트 표시 문제가 개선되었습니다. 자세한 내용은 [업데이트 소식 (UPDATE.md)](./UPDATE.md#ko)을 참고해 주세요.
 
 > [!TIP]
 > **플레이 권장 방식 안내**
@@ -38,31 +37,31 @@
       <sub>PC 브라우저 · iOS (설치 불필요)</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.2-android-mobile.apk">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-android-mobile.apk">
         <img src="docs/badges/download_android_ko.svg" alt="Android 다운로드 — Mobile / Vulkan" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.2-android-mobile.apk"><b>📱 Android 다운로드 — Mobile / Vulkan →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-android-mobile.apk"><b>📱 Android 다운로드 — Mobile / Vulkan →</b></a>
       <br />
       <sub>최신 기기 권장 (Vulkan · arm64-v8a)</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.2-android-gl.apk">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-android-gl.apk">
         <img src="docs/badges/download_android_gl_ko.svg" alt="Android 다운로드 — Compatibility / GL" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.2-android-gl.apk"><b>📱 Android 다운로드 — Compatibility / GL →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-android-gl.apk"><b>📱 Android 다운로드 — Compatibility / GL →</b></a>
       <br />
       <sub>구형 기기 · 에뮬레이터 · 스왑 오류 시 대안</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.2-windows-x64.zip">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-windows-x64.zip">
         <img src="docs/badges/download_windows_ko.svg" alt="Windows 다운로드 (.zip)" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.2-windows-x64.zip"><b>💻 Windows 다운로드 (.zip) →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-windows-x64.zip"><b>💻 Windows 다운로드 (.zip) →</b></a>
       <br />
       <sub>압축 해제 후 ChiikawaDays.exe 실행</sub>
     </td>
@@ -70,8 +69,14 @@
 </table>
 
 <p align="center">
-  <sub>📋 전체 릴리스 목록 및 SHA-256 체크섬 확인: <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">GitHub Releases (v1.0.2)</a> · <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a></sub>
+  <sub>📋 전체 릴리스 목록 및 SHA-256 체크섬 확인: <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">GitHub Releases (v1.0.3)</a> · <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a> · <a href="./UPDATE.md#ko">업데이트 소식 (UPDATE.md)</a></sub>
 </p>
+
+---
+
+## 업데이트 소식
+
+- **최신 버전 `v1.0.3`** (`2026-12-26 20:37 KST / 2026-12-26 11:37 UTC`): GL 실내 조명 보정·Web 광장 웜 톤 개선, 갑옷 씨 3D 모델(`GLB`) 투구 보정, 반응형 UI/Toast 개선, OS 언어 자동 설정·국가 판정 및 실내 4개국어 반영 — **[전체 업데이트 내역 보기 (`UPDATE.md`)](./UPDATE.md#ko)**
 
 ---
 

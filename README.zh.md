@@ -13,10 +13,9 @@
 > 本项目是借助 AI 进行的**个人独立开发项目**。游玩过程中可能会出现一些小问题或 Bug，如您发现任何异常，欢迎通过 [Google Form](https://forms.gle/ctVN2osbcHyX3mHH8) 反馈，我们会参考您的报告在后续更新中逐步修复。
 
 > [!WARNING]
-> **当前已知问题（计划修复）**
-> - **Android（Compatibility / GL）：** 进入室内时存在光照和色彩显示异常的问题。
-> - **Web（itch.io）：** 韩语、日语和中文语言显示暂未正常支持。
-> - **全平台通用：** 游玩过程中可能会出现轻微的间歇性卡顿现象。
+> **当前已知问题与修复进度**
+> - **全平台通用：** 游玩过程中仍可能出现轻微的间歇性卡顿现象。
+> - **v1.0.3 已修复：** 已改善 Android（Compatibility / GL）室内光照过曝发白问题与 Web（itch.io）韩/日/中字体显示问题，详情请查看[更新动态（UPDATE.md）](./UPDATE.md#zh)。
 
 > [!TIP]
 > **推荐游玩方式说明**
@@ -38,31 +37,31 @@
       <sub>PC 浏览器 · iOS（无需安装）</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.2-android-mobile.apk">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-android-mobile.apk">
         <img src="docs/badges/download_android_zh.svg" alt="Android 下载 — Mobile / Vulkan" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.2-android-mobile.apk"><b>📱 Android 下载 — Mobile / Vulkan →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-android-mobile.apk"><b>📱 Android 下载 — Mobile / Vulkan →</b></a>
       <br />
       <sub>推荐新款设备（Vulkan · arm64-v8a）</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.2-android-gl.apk">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-android-gl.apk">
         <img src="docs/badges/download_android_gl_zh.svg" alt="Android 下载 — Compatibility / GL" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.2-android-gl.apk"><b>📱 Android 下载 — Compatibility / GL →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-android-gl.apk"><b>📱 Android 下载 — Compatibility / GL →</b></a>
       <br />
       <sub>旧设备 · 模拟器 · 交换链报错时备选</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.2-windows-x64.zip">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-windows-x64.zip">
         <img src="docs/badges/download_windows_zh.svg" alt="Windows 下载 (.zip)" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.2-windows-x64.zip"><b>💻 Windows 下载（.zip） →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-windows-x64.zip"><b>💻 Windows 下载（.zip） →</b></a>
       <br />
       <sub>解压后运行 ChiikawaDays.exe</sub>
     </td>
@@ -70,8 +69,14 @@
 </table>
 
 <p align="center">
-  <sub>📋 查看完整发布说明与 SHA-256 校验值：<a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">GitHub Releases (v1.0.2)</a> · <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a></sub>
+  <sub>📋 查看完整发布说明与 SHA-256 校验值：<a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">GitHub Releases (v1.0.3)</a> · <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a> · <a href="./UPDATE.md#zh">更新动态 (UPDATE.md)</a></sub>
 </p>
+
+---
+
+## 更新动态
+
+- **最新版本 `v1.0.3`**（`2026-12-26 20:37 KST / 2026-12-26 11:37 UTC`）：修复 GL 室内光照过曝并微调 Web 广场暖色调、优化盔甲先生 3D 模型（`GLB`）头盔、完善响应式 UI/Toast 与系统语言/地区自动判定及室内 4 语种支持 — **[查看完整更新说明（`UPDATE.md`）](./UPDATE.md#zh)**
 
 ---
 
