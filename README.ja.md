@@ -15,15 +15,15 @@
 > [!WARNING]
 > **現在確認されている問題および修正状況**
 > - **共通:** プレイ中に時折、動作が少し引っかかる（カクつく）現象が発生する場合があります。
-> - **v1.0.3 修正済み:** Android（Compatibility / GL）室内の照明・色味過露出、および Web（itch.io）での韓国語・日本語・中国語フォント表示問題を改善しました。詳細は[アップデート情報（UPDATE.md）](./UPDATE.md#ja)をご確認ください。
+> - **v1.1.0 修正済み:** 空の畑で種まきが反応しない問題、ポシェットの鎧さんとの会話後に HUD が消える問題、左上 HUD の重なり、ローディングから開始時の引っかかりを改善し、アプリ・Web アイコンを統一しました。詳細は[アップデート情報（UPDATE.md）](./UPDATE.md#ja)をご確認ください。
 
 > [!TIP]
 > **推奨プレイ環境のご案内**
-> - **推荐环境：** 网页版（itch.io）无需安装即可轻松体验，但受限于浏览器环境，画质与性能会有所差异。为了获得最佳体验，**建议下载安装 Android（`.apk`）或 Windows（`.exe`）版本**。
+> - **推奨環境:** Web 版（itch.io）はインストール不要で手軽に体験できますが、ブラウザ環境の制限により画質や動作に差があります。快適なプレイのため、**Android（`.apk`）または Windows（`.exe`）版のインストールを推奨**します。
 >
-> **Android APK 安装指南**
-> - **三星 Galaxy：** 暂时关闭 **设置 > 安全和隐私 > 自动拦截程序** 后进行安装，**安装完成后请务必重新开启。**
-> - **其他 Android（Pixel 等）：** 打开 APK 时，按提示开启 **允许来自此来源的应用** 即可安装。
+> **Android APK インストール案内**
+> - **Samsung Galaxy:** **設定 > セキュリティおよびプライバシー > 自動ブロッカー**を一時的にオフにしてインストールし、**完了後は必ず再度オンに戻してください。**
+> - **その他 Android（Pixel など）:** APK 実行時の案内に従い**この提供元のアプリを許可**をオンにしてインストールしてください。
 
 <table>
   <tr>
@@ -37,31 +37,31 @@
       <sub>PCブラウザ・iOS（インストール不要）</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-android-mobile.apk">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.0-android-mobile.apk">
         <img src="docs/badges/download_android_ja.svg" alt="Android ダウンロード — Mobile / Vulkan" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-android-mobile.apk"><b>📱 Android ダウンロード — Mobile / Vulkan →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.0-android-mobile.apk"><b>📱 Android ダウンロード — Mobile / Vulkan →</b></a>
       <br />
       <sub>最新端末推奨（Vulkan・arm64-v8a）</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-android-gl.apk">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.0-android-gl.apk">
         <img src="docs/badges/download_android_gl_ja.svg" alt="Android ダウンロード — Compatibility / GL" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-android-gl.apk"><b>📱 Android ダウンロード — Compatibility / GL →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.0-android-gl.apk"><b>📱 Android ダウンロード — Compatibility / GL →</b></a>
       <br />
       <sub>旧端末・エミュレータ・スワップエラー時の代替版</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-windows-x64.zip">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.0-windows-x64.zip">
         <img src="docs/badges/download_windows_ja.svg" alt="Windows ダウンロード (.zip)" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-windows-x64.zip"><b>💻 Windows ダウンロード（.zip） →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.0-windows-x64.zip"><b>💻 Windows ダウンロード（.zip） →</b></a>
       <br />
       <sub>解凍して ChiikawaDays.exe を実行</sub>
     </td>
@@ -69,14 +69,25 @@
 </table>
 
 <p align="center">
-  <sub>📋 リリースノート・SHA-256 チェックサム一覧: <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">GitHub Releases (v1.0.3)</a> · <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a> · <a href="./UPDATE.md#ja">アップデート情報 (UPDATE.md)</a></sub>
+  <sub>📋 リリースノート・SHA-256 チェックサム一覧: <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">GitHub Releases (v1.1.0)</a> · <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a> · <a href="./UPDATE.md#ja">アップデート情報 (UPDATE.md)</a></sub>
 </p>
 
 ---
 
 ## アップデート情報
 
-- **最新バージョン `v1.0.3`**（`2026-12-26 20:37 KST / 2026-12-26 11:37 UTC`）: GL 室内照明＆Web 広場トーン調整、鎧さん 3D モデル（`GLB`）兜補正、レスポンシブ UI/Toast 改善、OS 言語自動判定・国設定および室内 4言語対応を反映 — **[詳細な更新履歴を見る（`UPDATE.md`）](./UPDATE.md#ja)**
+- **最新バージョン `v1.1.0`**（`2026-12-30 17:45 KST / 2026-12-30 08:45 UTC`）: 新年花火イベント＆日本お正月イベント（除夜の鐘・餅つき・正月飾り／韓国・中国の旧正月は今後アップデート予定）、新衣装（羊着ぐるみ・着物2種）＆頭飾り5種・衣装 3D メッシュ強化、日替わりサブクエスト32種＆手帳刷新、主要バグ修正とアイコン統一 — **[詳細な更新履歴を見る（`UPDATE.md`）](./UPDATE.md#ja)**
+
+---
+
+## レンダラー別ビルド構成
+
+| パッケージ | プラットフォーム | Godot プリセット / レンダラー | 特徴・推奨対象 |
+| :--- | :--- | :--- | :--- |
+| `ChiikawaDays-v1.1.0-android-mobile.apk` | Android (arm64-v8a) | `Android` / **`mobile` (Vulkan)** | 最新 Android 端末推奨（最高品質の照明・グラフィック） |
+| `ChiikawaDays-v1.1.0-android-gl.apk` | Android (arm64-v8a) | `Android GL` / **`gl_compatibility` (OpenGL ES)** | 旧端末・エミュレータ・Vulkan スワップエラー時の代替版 |
+| `ChiikawaDays-v1.1.0-windows-x64.zip` | Windows (x64) | `Windows Desktop` / **`mobile` (Vulkan)** | PCK 内蔵 `ChiikawaDays.exe` 単体実行 ZIP パッケージ |
+| `ChiikawaDays-v1.1.0-web.zip` ([itch.io](https://jom1njun.itch.io/chiikawadays)) | Web (HTML5) | `Web` / **`gl_compatibility` (WebGL 2)** | インストール不要のブラウザ版（統一 `icon.png`・キャッシュ更新対応） |
 
 ---
 

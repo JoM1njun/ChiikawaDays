@@ -15,7 +15,7 @@
 > [!WARNING]
 > **Known Issues & Fix Status**
 > - **All Platforms:** Slight, intermittent stuttering may still occur during gameplay.
-> - **Fixed in v1.0.3:** Resolved Android (Compatibility / GL) indoor overexposure/color issues and Web (itch.io) Korean/Japanese/Chinese font display issues. See [Update News (UPDATE.md)](./UPDATE.md#en) for details.
+> - **Fixed in v1.1.0:** Resolved unresponsive seed planting on empty farm plots, HUD disappearing after talking to Pochette Armor, top-left HUD stacking overlap, and loading-to-start transition hitching; unified app and web icons. See [Update News (UPDATE.md)](./UPDATE.md#en) for details.
 
 > [!TIP]
 > **Recommended Way to Play**
@@ -37,31 +37,31 @@
       <sub>PC Browser · iOS (No install needed)</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-android-mobile.apk">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.0-android-mobile.apk">
         <img src="docs/badges/download_android_en.svg" alt="Download Android APK — Mobile / Vulkan" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-android-mobile.apk"><b>📱 Download Android — Mobile / Vulkan →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.0-android-mobile.apk"><b>📱 Download Android — Mobile / Vulkan →</b></a>
       <br />
       <sub>Recommended for modern devices (Vulkan · arm64-v8a)</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-android-gl.apk">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.0-android-gl.apk">
         <img src="docs/badges/download_android_gl_en.svg" alt="Download Android APK — Compatibility / GL" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-android-gl.apk"><b>📱 Download Android — Compatibility / GL →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.0-android-gl.apk"><b>📱 Download Android — Compatibility / GL →</b></a>
       <br />
       <sub>Alternative for older devices, emulators &amp; swapchain errors</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-windows-x64.zip">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.0-windows-x64.zip">
         <img src="docs/badges/download_windows_en.svg" alt="Download Windows (.zip)" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.0.3-windows-x64.zip"><b>💻 Download Windows (.zip) →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.0-windows-x64.zip"><b>💻 Download Windows (.zip) →</b></a>
       <br />
       <sub>Extract &amp; run ChiikawaDays.exe</sub>
     </td>
@@ -69,14 +69,25 @@
 </table>
 
 <p align="center">
-  <sub>📋 Release notes &amp; SHA-256 checksums: <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">GitHub Releases (v1.0.3)</a> · <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a> · <a href="./UPDATE.md#en">Update News (UPDATE.md)</a></sub>
+  <sub>📋 Release notes &amp; SHA-256 checksums: <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">GitHub Releases (v1.1.0)</a> · <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a> · <a href="./UPDATE.md#en">Update News (UPDATE.md)</a></sub>
 </p>
 
 ---
 
 ## Update News
 
-- **Latest Release `v1.0.3`** (`2026-12-26 20:37 KST / 2026-12-26 11:37 UTC`): GL indoor lighting & Web plaza tone calibration, Armor NPC `GLB` helmet refinements, responsive UI/Toast fixes, OS locale auto-detection, country override, and full 4-language indoor localization — **[Read full update notes (`UPDATE.md`)](./UPDATE.md#en)**
+- **Latest Release `v1.1.0`** (`2026-12-30 17:45 KST / 2026-12-30 08:45 UTC`): New Year Fireworks event & Japan New Year event (Joya Bell, mochi pounding, village decor; Korean & Chinese Lunar New Year planned in a future update), new outfits (Sheep costume & 2 Kimonos) plus 5 head-accessory & costume 3D mesh upgrades, 32 daily sub-quests & Quest Notebook revamp, major bug fixes, and unified app/web icons — **[Read full update notes (`UPDATE.md`)](./UPDATE.md#en)**
+
+---
+
+## Build Configuration by Renderer
+
+| Package | Platform | Godot Preset / Renderer | Recommended Use |
+| :--- | :--- | :--- | :--- |
+| `ChiikawaDays-v1.1.0-android-mobile.apk` | Android (arm64-v8a) | `Android` / **`mobile` (Vulkan)** | Recommended for modern Android devices (best lighting & visuals) |
+| `ChiikawaDays-v1.1.0-android-gl.apk` | Android (arm64-v8a) | `Android GL` / **`gl_compatibility` (OpenGL ES)** | Alternative for older devices, emulators, or Vulkan swapchain errors |
+| `ChiikawaDays-v1.1.0-windows-x64.zip` | Windows (x64) | `Windows Desktop` / **`mobile` (Vulkan)** | Standalone `ChiikawaDays.exe` (embedded PCK) ZIP package |
+| `ChiikawaDays-v1.1.0-web.zip` ([itch.io](https://jom1njun.itch.io/chiikawadays)) | Web (HTML5) | `Web` / **`gl_compatibility` (WebGL 2)** | Instant browser play with unified `icon.png` and cache-busted assets |
 
 ---
 
