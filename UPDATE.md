@@ -2,13 +2,25 @@
 
 [한국어](#ko) | [日本語](#ja) | [English](#en) | [中文](#zh)
 
-> Latest Release: **v1.1.0** — `2026-12-30 17:45 KST (2026-12-30 08:45 UTC)`  
-> Release Page: https://github.com/JoM1njun/ChiikawaDays/releases/tag/v1.1.0
+> Latest Release: **v1.1.1** — `2026-12-30 18:45 KST (2026-12-30 09:45 UTC)`  
+> Release Page: https://github.com/JoM1njun/ChiikawaDays/releases/tag/v1.1.1
 
 ---
 
 <a id="ko"></a>
 ## 한국어
+
+### v1.1.1 — `2026-12-30 18:45 KST (2026-12-30 09:45 UTC)`
+
+#### 배포 빌드 (GitHub Release)
+- **Web (HTML5 · `gl_compatibility`):** `ChiikawaDays-v1.1.1-web.zip` · [itch.io 플레이](https://jom1njun.itch.io/chiikawadays)
+- **Windows (x64 · `mobile`):** `ChiikawaDays-v1.1.1-windows-x64.zip` (압축 해제 후 `ChiikawaDays.exe` 실행)
+- **Android APK (`mobile` / Vulkan · 최신 기기 권장):** `ChiikawaDays-v1.1.1-android-mobile.apk` (arm64-v8a, 서명 완료)
+- **Android APK (`gl_compatibility` / GL · 구형 기기·에뮬레이터 대안):** `ChiikawaDays-v1.1.1-android-gl.apk` (arm64-v8a, 서명 완료)
+- **체크섬:** `SHA256SUMS.txt` · [v1.1.1 릴리스 페이지](https://github.com/JoM1njun/ChiikawaDays/releases/tag/v1.1.1)
+
+#### 주요 버그 수정
+- **신규 시작 시 이벤트 의상 기본 지급 버그 수정:** 세이브 생성·로드 과정에서 테스트용 자동 지급 코드가 남아 있어 신규 시작(`100 G`) 상태에서 이벤트 조건을 충족하지 않았는데도 양털 옷(`sheep_2027_costume`)과 기모노 2종이 인벤토리에 자동 지급되던 문제를 수정했습니다. 이제 신규 시작 시 가방이 `0/30`으로 시작되며, 이벤트 의상은 정식 조건(국가·이벤트 기간·포쉐트 갑옷 씨 대화)에서만 획득됩니다. 기존 세이브에 이미 보유 중인 의상은 그대로 보존됩니다.
 
 ### v1.1.0 — `2026-12-30 17:45 KST (2026-12-30 08:45 UTC)`
 
@@ -49,6 +61,18 @@
 <a id="ja"></a>
 ## 日本語
 
+### v1.1.1 — `2026-12-30 18:45 KST (2026-12-30 09:45 UTC)`
+
+#### 配布ビルド (GitHub Release)
+- **Web (HTML5・`gl_compatibility`):** `ChiikawaDays-v1.1.1-web.zip` ・ [itch.io でプレイ](https://jom1njun.itch.io/chiikawadays)
+- **Windows (x64・`mobile`):** `ChiikawaDays-v1.1.1-windows-x64.zip`（解凍後 `ChiikawaDays.exe` を実行）
+- **Android APK (`mobile` / Vulkan・最新端末推奨):** `ChiikawaDays-v1.1.1-android-mobile.apk`（arm64-v8a・署名済み）
+- **Android APK (`gl_compatibility` / GL・旧端末・エミュレータ向け):** `ChiikawaDays-v1.1.1-android-gl.apk`（arm64-v8a・署名済み）
+- **チェックサム:** `SHA256SUMS.txt` ・ [v1.1.1 リリースページ](https://github.com/JoM1njun/ChiikawaDays/releases/tag/v1.1.1)
+
+#### 主な不具合修正
+- **新規開始時にイベント衣装が自動付与される不具合を修正:** セーブ作成・ロード時のテスト用自動付与処理が残っていたため、新規開始（`100 G`）直後にイベント条件を満たしていない状態でも羊着ぐるみ（`sheep_2027_costume`）と着物2種がインベントリに付与されていた問題を修正しました。新規開始時はバッグ `0/30` で開始し、イベント衣装は正規条件（国・期間・ポシェットの鎧さんとの会話）でのみ獲得できます。既存セーブで所持済みの衣装はそのまま保持されます。
+
 ### v1.1.0 — `2026-12-30 17:45 KST (2026-12-30 08:45 UTC)`
 
 > [!NOTE]
@@ -88,6 +112,18 @@
 <a id="en"></a>
 ## English
 
+### v1.1.1 — `2026-12-30 18:45 KST (2026-12-30 09:45 UTC)`
+
+#### Release Builds (GitHub Release)
+- **Web (HTML5 · `gl_compatibility`):** `ChiikawaDays-v1.1.1-web.zip` · [Play on itch.io](https://jom1njun.itch.io/chiikawadays)
+- **Windows (x64 · `mobile`):** `ChiikawaDays-v1.1.1-windows-x64.zip` (extract and run `ChiikawaDays.exe`)
+- **Android APK (`mobile` / Vulkan · Recommended for modern devices):** `ChiikawaDays-v1.1.1-android-mobile.apk` (arm64-v8a, signed)
+- **Android APK (`gl_compatibility` / GL · Alternative for older devices/emulators):** `ChiikawaDays-v1.1.1-android-gl.apk` (arm64-v8a, signed)
+- **Checksums:** `SHA256SUMS.txt` · [v1.1.1 Release Page](https://github.com/JoM1njun/ChiikawaDays/releases/tag/v1.1.1)
+
+#### Bug Fixes
+- **Fixed Event Outfits Being Auto-Granted on New Save:** Removed leftover test auto-grant calls during save initialization/load that granted `sheep_2027_costume` and the 2 kimono outfits on a fresh start (`100 G`) without meeting event conditions. New saves now start cleanly with an empty bag (`0/30`), event outfits are only granted through their official gates (country/event window/Pochette Armor dialogue), and outfits already owned in existing saves are preserved.
+
 ### v1.1.0 — `2026-12-30 17:45 KST (2026-12-30 08:45 UTC)`
 
 > [!NOTE]
@@ -126,6 +162,18 @@
 
 <a id="zh"></a>
 ## 中文
+
+### v1.1.1 — `2026-12-30 18:45 KST (2026-12-30 09:45 UTC)`
+
+#### 发布构建 (GitHub Release)
+- **Web (HTML5 · `gl_compatibility`):** `ChiikawaDays-v1.1.1-web.zip` · [在 itch.io 游玩](https://jom1njun.itch.io/chiikawadays)
+- **Windows (x64 · `mobile`):** `ChiikawaDays-v1.1.1-windows-x64.zip`（解压后运行 `ChiikawaDays.exe`）
+- **Android APK (`mobile` / Vulkan · 推荐新款设备):** `ChiikawaDays-v1.1.1-android-mobile.apk`（arm64-v8a，已签名）
+- **Android APK (`gl_compatibility` / GL · 旧设备/模拟器备选):** `ChiikawaDays-v1.1.1-android-gl.apk`（arm64-v8a，已签名）
+- **校验文件:** `SHA256SUMS.txt` · [v1.1.1 发布页面](https://github.com/JoM1njun/ChiikawaDays/releases/tag/v1.1.1)
+
+#### 主要 Bug 修复
+- **修复新存档默认发放活动服装的问题：** 移除了存档初始化/加载时残留的测试自动发放代码，解决了全新开局（`100 G`）在未满足活动条件的情况下自动获得羊毛衣（`sheep_2027_costume`）与 2 款和服的问题。现在新存档背包干净地从 `0/30` 开始，活动服装仅可通过正式条件（地区·活动期间·小包盔甲先生对话）获取，旧存档中已拥有的服装保持不变。
 
 ### v1.1.0 — `2026-12-30 17:45 KST (2026-12-30 08:45 UTC)`
 
