@@ -37,31 +37,31 @@
       <sub>PC 브라우저 · iOS (설치 불필요)</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.0-android-mobile.apk">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.2-android-mobile.apk">
         <img src="docs/badges/download_android_ko.svg" alt="Android 다운로드 — Mobile / Vulkan" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.0-android-mobile.apk"><b>📱 Android 다운로드 — Mobile / Vulkan →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.2-android-mobile.apk"><b>📱 Android 다운로드 — Mobile / Vulkan →</b></a>
       <br />
       <sub>최신 기기 권장 (Vulkan · arm64-v8a)</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.0-android-gl.apk">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.2-android-gl.apk">
         <img src="docs/badges/download_android_gl_ko.svg" alt="Android 다운로드 — Compatibility / GL" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.0-android-gl.apk"><b>📱 Android 다운로드 — Compatibility / GL →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.2-android-gl.apk"><b>📱 Android 다운로드 — Compatibility / GL →</b></a>
       <br />
       <sub>구형 기기 · 에뮬레이터 · 스왑 오류 시 대안</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.0-windows-x64.zip">
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.2-windows-x64.zip">
         <img src="docs/badges/download_windows_ko.svg" alt="Windows 다운로드 (.zip)" width="270" />
       </a>
       <br />
-      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.0-windows-x64.zip"><b>💻 Windows 다운로드 (.zip) →</b></a>
+      <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/ChiikawaDays-v1.1.2-windows-x64.zip"><b>💻 Windows 다운로드 (.zip) →</b></a>
       <br />
       <sub>압축 해제 후 ChiikawaDays.exe 실행</sub>
     </td>
@@ -69,7 +69,7 @@
 </table>
 
 <p align="center">
-  <sub>📋 전체 릴리스 목록 및 SHA-256 체크섬 확인: <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">GitHub Releases (v1.1.0)</a> · <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a> · <a href="./UPDATE.md#ko">업데이트 소식 (UPDATE.md)</a></sub>
+  <sub>📋 전체 릴리스 목록 및 SHA-256 체크섬 확인: <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest">GitHub Releases (v1.1.2)</a> · <a href="https://github.com/JoM1njun/ChiikawaDays/releases/latest/download/SHA256SUMS.txt">SHA256SUMS.txt</a> · <a href="./UPDATE.md#ko">업데이트 소식 (UPDATE.md)</a></sub>
 </p>
 
 ---
@@ -84,10 +84,10 @@
 
 | 빌드 패키지 | 플랫폼 | Godot 프리셋 / 렌더러 | 특징 및 권장 대상 |
 | :--- | :--- | :--- | :--- |
-| `ChiikawaDays-v1.1.0-android-mobile.apk` | Android (arm64-v8a) | `Android` / **`mobile` (Vulkan)** | 최신 Android 기기 권장 (최상 그래픽·조명 품질) |
-| `ChiikawaDays-v1.1.0-android-gl.apk` | Android (arm64-v8a) | `Android GL` / **`gl_compatibility` (OpenGL ES)** | 구형 기기·에뮬레이터·Vulkan 스왑 오류 발생 시 대안 |
-| `ChiikawaDays-v1.1.0-windows-x64.zip` | Windows (x64) | `Windows Desktop` / **`mobile` (Vulkan)** | `ChiikawaDays.exe`(PCK 내장) 단일 실행 파일 ZIP 패키지 |
-| `ChiikawaDays-v1.1.0-web.zip` ([itch.io](https://jom1njun.itch.io/chiikawadays)) | Web (HTML5) | `Web` / **`gl_compatibility` (WebGL 2)** | 설치 없이 브라우저 즉시 플레이 (통합 `icon.png` 및 캐시 갱신 적용) |
+| `ChiikawaDays-v1.1.2-android-mobile.apk` | Android (arm64-v8a) | `Android` / **`mobile` (Vulkan)** | 최신 Android 기기 권장 (최상 그래픽·조명 품질) |
+| `ChiikawaDays-v1.1.2-android-gl.apk` | Android (arm64-v8a) | `Android GL` / **`gl_compatibility` (OpenGL ES)** | 구형 기기·에뮬레이터·Vulkan 스왑 오류 발생 시 대안 |
+| `ChiikawaDays-v1.1.2-windows-x64.zip` | Windows (x64) | `Windows Desktop` / **`mobile` (Vulkan)** | `ChiikawaDays.exe`(PCK 내장) 단일 실행 파일 ZIP 패키지 |
+| `ChiikawaDays-v1.1.2-web.zip` ([itch.io](https://jom1njun.itch.io/chiikawadays)) | Web (HTML5) | `Web` / **`gl_compatibility` (WebGL 2)** | 설치 없이 브라우저 즉시 플레이 (통합 `icon.png` 및 캐시 갱신 적용) |
 
 ---
 
