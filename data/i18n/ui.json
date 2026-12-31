@@ -1,0 +1,6229 @@
+{
+  "ui": {
+    "hud.menu_btn": {
+      "ko": "메뉴",
+      "ja": "メニュー",
+      "en": "Menu",
+      "zh": "菜单"
+    },
+    "hud.close": {
+      "ko": "닫기",
+      "ja": "閉じる",
+      "en": "Close",
+      "zh": "关闭"
+    },
+    "hud.cancel": {
+      "ko": "취소",
+      "ja": "キャンセル",
+      "en": "Cancel",
+      "zh": "取消"
+    },
+    "hud.tracker.main_badge": {
+      "ko": "메인",
+      "ja": "メイン",
+      "en": "Main",
+      "zh": "主线"
+    },
+    "hud.tracker.sub_badge": {
+      "ko": "서브",
+      "ja": "サブ",
+      "en": "Sub",
+      "zh": "支线"
+    },
+    "hud.tracker.sub_cancel": {
+      "ko": "취소",
+      "ja": "中止",
+      "en": "Cancel",
+      "zh": "取消"
+    },
+    "hud.menu.chapter_quest": {
+      "ko": "챕터 · 퀘스트",
+      "ja": "チャプター・クエスト",
+      "en": "Chapter · Quest",
+      "zh": "章节 · 任务"
+    },
+    "hud.menu.friends": {
+      "ko": "친구 목록",
+      "ja": "ともだち一覧",
+      "en": "Friends",
+      "zh": "好友列表"
+    },
+    "hud.menu.inventory": {
+      "ko": "인벤토리",
+      "ja": "もちもの",
+      "en": "Inventory",
+      "zh": "背包"
+    },
+    "hud.menu.weeding_license": {
+      "ko": "제초 자격증",
+      "ja": "草むしり検定",
+      "en": "Weeding License",
+      "zh": "除草资格证"
+    },
+    "hud.menu.weeding_license_grade": {
+      "ko": "제초 자격증 (%d급)",
+      "ja": "草むしり検定 (%d級)",
+      "en": "Weeding Lv.%d",
+      "zh": "除草资格证 (%d级)"
+    },
+    "hud.menu.town_edit": {
+      "ko": "마을 꾸미기",
+      "ja": "村を飾る",
+      "en": "Decorate Village",
+      "zh": "装扮村庄"
+    },
+    "hud.menu.town_edit_locked": {
+      "ko": "마을 꾸미기 🔒",
+      "ja": "村を飾る 🔒",
+      "en": "Decorate 🔒",
+      "zh": "装扮村庄 🔒"
+    },
+    "hud.menu.town_edit_done": {
+      "ko": "꾸미기 종료",
+      "ja": "装飾を終了",
+      "en": "Finish Edit",
+      "zh": "结束装扮"
+    },
+    "hud.menu.settings": {
+      "ko": "설정",
+      "ja": "設定",
+      "en": "Settings",
+      "zh": "设置"
+    },
+    "hud.cam.viewpoint": {
+      "ko": "시점",
+      "ja": "視点",
+      "en": "View",
+      "zh": "视角"
+    },
+    "hud.cam.reset": {
+      "ko": "초기화",
+      "ja": "リセット",
+      "en": "Reset",
+      "zh": "重置"
+    },
+    "hud.cam.saved": {
+      "ko": "저장됨",
+      "ja": "保存済",
+      "en": "Saved",
+      "zh": "已保存"
+    },
+    "hud.edit.save": {
+      "ko": "저장",
+      "ja": "保存",
+      "en": "Save",
+      "zh": "保存"
+    },
+    "hud.edit.cancel": {
+      "ko": "취소",
+      "ja": "キャンセル",
+      "en": "Cancel",
+      "zh": "取消"
+    },
+    "hud.edit.refund_badge": {
+      "ko": "예상 환급 +%d G",
+      "ja": "予想返還 +%d G",
+      "en": "Est. Refund +%d G",
+      "zh": "预计返还 +%d G"
+    },
+    "hud.edit.grid_on_tip": {
+      "ko": "그리드 표시 ON (클릭해 끄기)",
+      "ja": "グリッド表示 ON（クリックでOFF）",
+      "en": "Grid ON (Click to hide)",
+      "zh": "网格显示 ON（点击关闭）"
+    },
+    "hud.edit.grid_off_tip": {
+      "ko": "그리드 표시 OFF (클릭해 켜기)",
+      "ja": "グリッド表示 OFF（クリックでON）",
+      "en": "Grid OFF (Click to show)",
+      "zh": "网格显示 OFF（点击开启）"
+    },
+    "hud.edit.catalog_empty": {
+      "ko": "보관 중인 가구가 없어요 · 방 안 가구를 제거하면 여기에 보관돼요",
+      "ja": "保管中の家具がありません · 部屋の家具を外すとここに保管されます",
+      "en": "No stored furniture · Remove room furniture to store it here",
+      "zh": "暂无存放的家具 · 收起房间家具后会存放在这里"
+    },
+    "hud.planting.cancel": {
+      "ko": "취소",
+      "ja": "キャンセル",
+      "en": "Cancel",
+      "zh": "取消"
+    },
+    "hud.exam.title": {
+      "ko": "제초 검정 %d급 시험",
+      "ja": "草むしり検定%d級 試験",
+      "en": "Weeding Exam Grade %d",
+      "zh": "除草检定 %d级 考试"
+    },
+    "hud.exam.progress": {
+      "ko": "잡초 %d / %d",
+      "ja": "雑草 %d / %d",
+      "en": "Weeds %d / %d",
+      "zh": "杂草 %d / %d"
+    },
+    "hud.exam.cancel": {
+      "ko": "포기",
+      "ja": "中止",
+      "en": "Quit",
+      "zh": "放弃"
+    },
+    "clock.am": {
+      "ko": "오전",
+      "ja": "午前",
+      "en": "AM",
+      "zh": "上午"
+    },
+    "clock.pm": {
+      "ko": "오후",
+      "ja": "午後",
+      "en": "PM",
+      "zh": "下午"
+    },
+    "clock.test_suffix": {
+      "ko": "%s · 테스트",
+      "ja": "%s · テスト",
+      "en": "%s · Test",
+      "zh": "%s · 测试"
+    },
+    "clock.realtime": {
+      "ko": "실시간",
+      "ja": "リアルタイム",
+      "en": "Real-time",
+      "zh": "实时"
+    },
+    "period.dawn": {
+      "ko": "새벽",
+      "ja": "夜明け",
+      "en": "Dawn",
+      "zh": "凌晨"
+    },
+    "period.morning": {
+      "ko": "오전",
+      "ja": "午前",
+      "en": "Morning",
+      "zh": "上午"
+    },
+    "period.afternoon": {
+      "ko": "오후",
+      "ja": "午後",
+      "en": "Afternoon",
+      "zh": "下午"
+    },
+    "period.night": {
+      "ko": "밤",
+      "ja": "夜",
+      "en": "Night",
+      "zh": "夜晚"
+    },
+    "weather.sunny": {
+      "ko": "맑은 날",
+      "ja": "晴れの日",
+      "en": "Sunny Day",
+      "zh": "晴天"
+    },
+    "weather.cloudy": {
+      "ko": "흐린 날",
+      "ja": "曇りの日",
+      "en": "Cloudy Day",
+      "zh": "阴天"
+    },
+    "weather.rainy": {
+      "ko": "비 오는 날",
+      "ja": "雨の日",
+      "en": "Rainy Day",
+      "zh": "雨天"
+    },
+    "weather.snowy": {
+      "ko": "눈 오는 날",
+      "ja": "雪の日",
+      "en": "Snowy Day",
+      "zh": "雪天"
+    },
+    "crop.stage_0": {
+      "ko": "씨앗",
+      "ja": "たね",
+      "en": "Seed",
+      "zh": "种子"
+    },
+    "crop.stage_1": {
+      "ko": "풀",
+      "ja": "芽",
+      "en": "Sprout",
+      "zh": "嫩芽"
+    },
+    "crop.stage_2": {
+      "ko": "줄기",
+      "ja": "茎",
+      "en": "Stem",
+      "zh": "成长中"
+    },
+    "crop.stage_3": {
+      "ko": "열매",
+      "ja": "実り",
+      "en": "Ripe",
+      "zh": "成熟"
+    },
+    "crop.cabbage_stage_0": {
+      "ko": "씨앗",
+      "ja": "たね",
+      "en": "Seed",
+      "zh": "种子"
+    },
+    "crop.cabbage_stage_1": {
+      "ko": "작은 양배추",
+      "ja": "小さなキャベツ",
+      "en": "Small Cabbage",
+      "zh": "小卷心菜"
+    },
+    "crop.cabbage_stage_2": {
+      "ko": "조금 큰 양배추",
+      "ja": "育ったキャベツ",
+      "en": "Growing Cabbage",
+      "zh": "成长卷心菜"
+    },
+    "crop.cabbage_stage_3": {
+      "ko": "완전한 양배추",
+      "ja": "立派なキャベツ",
+      "en": "Full Cabbage",
+      "zh": "成熟卷心菜"
+    },
+    "notebook.title": {
+      "ko": "챕터 · 퀘스트 수첩",
+      "ja": "チャプター・クエスト手帳",
+      "en": "Chapter · Quest Notebook",
+      "zh": "章节 · 任务手账"
+    },
+    "notebook.tab.chapters": {
+      "ko": "챕터 (Ch.1~5)",
+      "ja": "チャプター (Ch.1~5)",
+      "en": "Chapters (Ch.1~5)",
+      "zh": "章节 (Ch.1~5)"
+    },
+    "notebook.tab.quests": {
+      "ko": "퀘스트",
+      "ja": "クエスト",
+      "en": "Quests",
+      "zh": "任务"
+    },
+    "notebook.summary.chapters": {
+      "ko": "스토리 진행도: %d / %d 챕터 완료",
+      "ja": "ストーリー進行度: %d / %d チャプター完了",
+      "en": "Story Progress: %d / %d Chapters Complete",
+      "zh": "剧情进度: 已完成 %d / %d 章节"
+    },
+    "notebook.summary.quests": {
+      "ko": "퀘스트 달성 현황: %d / %d 완료",
+      "ja": "クエスト達成状況: %d / %d 完了",
+      "en": "Quest Progress: %d / %d Complete",
+      "zh": "任务完成进度: %d / %d 已完成"
+    },
+    "notebook.status.done": {
+      "ko": "[완료 ✓]",
+      "ja": "[完了 ✓]",
+      "en": "[Done ✓]",
+      "zh": "[已完成 ✓]"
+    },
+    "notebook.status.report": {
+      "ko": "[보고 대기 ★]",
+      "ja": "[報告待ち ★]",
+      "en": "[Ready ★]",
+      "zh": "[待汇报 ★]"
+    },
+    "notebook.status.active": {
+      "ko": "[의뢰 진행 중]",
+      "ja": "[依頼進行中]",
+      "en": "[In Progress]",
+      "zh": "[委托进行中]"
+    },
+    "notebook.status.open": {
+      "ko": "[시작 가능]",
+      "ja": "[開始可能]",
+      "en": "[Available]",
+      "zh": "[可开始]"
+    },
+    "notebook.status.locked": {
+      "ko": "[잠김]",
+      "ja": "[ロック中]",
+      "en": "[Locked]",
+      "zh": "[未解锁]"
+    },
+    "notebook.chapter_meta": {
+      "ko": "의뢰: %s · 보상: %d G · 등장: %s",
+      "ja": "依頼: %s · 報酬: %d G · 登場: %s",
+      "en": "Client: %s · Reward: %d G · Cast: %s",
+      "zh": "委托: %s · 报酬: %d G · 登场: %s"
+    },
+    "notebook.btn.replay": {
+      "ko": "다시 보기",
+      "ja": "もう一度見る",
+      "en": "Replay",
+      "zh": "重看剧情"
+    },
+    "notebook.btn.replay_dialogue": {
+      "ko": "대화 다시보기",
+      "ja": "会話を再再生",
+      "en": "Replay Talk",
+      "zh": "重看对话"
+    },
+    "notebook.btn.start": {
+      "ko": "시작하기",
+      "ja": "はじめる",
+      "en": "Start",
+      "zh": "开始"
+    },
+    "notebook.btn.locked": {
+      "ko": "잠김",
+      "ja": "ロック",
+      "en": "Locked",
+      "zh": "未解锁"
+    },
+    "notebook.quest.all_done": {
+      "ko": "🎉 모든 챕터 퀘스트를 완료했어요!\n마을을 자유롭게 산책하며 친구들과 놀아 보세요.",
+      "ja": "🎉 すべてのチャプタークエストを完了しました！\n村を自由に散歩して、ともだちと遊びましょう。",
+      "en": "🎉 All chapter quests are complete!\nStroll freely around the village and hang out with friends.",
+      "zh": "🎉 所有章节任务都已完成！\n在村子里自由散步，和朋友们一起玩耍吧。"
+    },
+    "notebook.quest.none_active": {
+      "ko": "현재 진행 중인 의뢰가 없어요.\n%s에게 말을 걸어\nChapter %d [%s] 의뢰를 들어 보세요!",
+      "ja": "現在進行中の依頼はありません。\n%sに話しかけて\nChapter %d [%s] の依頼を聞いてみよう！",
+      "en": "No active quests right now.\nTalk to %s to hear about\nChapter %d [%s]!",
+      "zh": "目前没有进行中的委托。\n去和%s对话，\n听听 Chapter %d [%s] 的委托吧！"
+    },
+    "notebook.quest.start_ch": {
+      "ko": "Ch.%d 시작하기",
+      "ja": "Ch.%d をはじめる",
+      "en": "Start Ch.%d",
+      "zh": "开始 Ch.%d"
+    },
+    "notebook.quest.header_report": {
+      "ko": "★ 보고 대기 · Ch.%d %s",
+      "ja": "★ 報告待ち · Ch.%d %s",
+      "en": "★ Ready to Report · Ch.%d %s",
+      "zh": "★ 待汇报 · Ch.%d %s"
+    },
+    "notebook.quest.header_active": {
+      "ko": "📌 진행 중 · Ch.%d %s",
+      "ja": "📌 進行中 · Ch.%d %s",
+      "en": "📌 In Progress · Ch.%d %s",
+      "zh": "📌 进行中 · Ch.%d %s"
+    },
+    "notebook.quest.hint_report": {
+      "ko": "%s에게 말을 걸어 의뢰 완료를 보고하세요!",
+      "ja": "%sに話しかけて依頼完了を報告しましょう！",
+      "en": "Talk to %s to report quest completion!",
+      "zh": "去和%s对话汇报委托完成吧！"
+    },
+    "notebook.quest.hint_active": {
+      "ko": "의뢰 NPC: %s · 말을 걸면 진행 힌트를 들을 수 있어요",
+      "ja": "依頼NPC: %s · 話しかけるとヒントが聞けます",
+      "en": "Quest NPC: %s · Talk to them for progress hints",
+      "zh": "委托NPC: %s · 对话可以听取进度提示"
+    },
+    "notebook.quest.done_badge": {
+      "ko": "완료!",
+      "ja": "完了！",
+      "en": "Done!",
+      "zh": "完成！"
+    },
+    "notebook.quest.ch_done_row": {
+      "ko": "✓ Ch.%d %s — 모든 퀘스트 완료",
+      "ja": "✓ Ch.%d %s — 全クエスト完了",
+      "en": "✓ Ch.%d %s — All Quests Complete",
+      "zh": "✓ Ch.%d %s — 全部任务完成"
+    },
+    "notebook.filter.all": {
+      "ko": "전체",
+      "ja": "すべて",
+      "en": "All",
+      "zh": "全部"
+    },
+    "notebook.filter.in_progress": {
+      "ko": "진행 중",
+      "ja": "進行中",
+      "en": "In Progress",
+      "zh": "进行中"
+    },
+    "notebook.filter.completed": {
+      "ko": "완료",
+      "ja": "完了",
+      "en": "Completed",
+      "zh": "已完成"
+    },
+    "notebook.section.main_quests": {
+      "ko": "메인 퀘스트",
+      "ja": "メインクエスト",
+      "en": "Main Quests",
+      "zh": "主线任务"
+    },
+    "notebook.section.sub_quests": {
+      "ko": "서브 퀘스트",
+      "ja": "サブクエスト",
+      "en": "Sub-Quests",
+      "zh": "支线任务"
+    },
+    "notebook.section.house_builds": {
+      "ko": "마을 집 건설 · 부가 퀘스트",
+      "ja": "村の家づくり・建築サブクエスト",
+      "en": "Village Houses · Construction Quests",
+      "zh": "村庄建房 · 建设支线"
+    },
+    "notebook.pair.shisa_kurimanju": {
+      "ko": "시사·쿠리만쥬 페어",
+      "ja": "シーサー・くりまんじゅうペア",
+      "en": "Shisa & Kurimanju Pair",
+      "zh": "狮萨·栗子馒头组合"
+    },
+    "notebook.pair.momonga_kani": {
+      "ko": "모몽가·카니 페어",
+      "ja": "モモンガ・カニペア",
+      "en": "Momonga & Kani Pair",
+      "zh": "飞鼠·螃蟹组合"
+    },
+    "notebook.house.status_unstarted": {
+      "ko": "미착공",
+      "ja": "未着工",
+      "en": "Unstarted",
+      "zh": "未动工"
+    },
+    "notebook.house.status_quest_active": {
+      "ko": "건설 부가 진행 중",
+      "ja": "建築クエスト進行中",
+      "en": "Build Quest Active",
+      "zh": "建设支线进行中"
+    },
+    "notebook.house.status_constructing": {
+      "ko": "공사 중",
+      "ja": "建築中",
+      "en": "Constructing",
+      "zh": "施工中"
+    },
+    "notebook.house.status_built": {
+      "ko": "완공",
+      "ja": "完成",
+      "en": "Built",
+      "zh": "已完工"
+    },
+    "notebook.house.title_fmt": {
+      "ko": "%s의 집",
+      "ja": "%sの家",
+      "en": "%s's House",
+      "zh": "%s的家"
+    },
+    "notebook.house.side_desc_unstarted": {
+      "ko": "아직 착공되지 않은 부지예요. 건설 부가 퀘스트를 시작해 자재를 모아 착공해 보세요.",
+      "ja": "まだ着工していない空き地です。建築サブクエストを始めて資材を集めましょう。",
+      "en": "This plot has not broken ground yet. Start the construction side-quest to gather materials.",
+      "zh": "这块地尚未动工。开启建设支线任务，收集材料来动工吧。"
+    },
+    "notebook.house.side_desc_progress": {
+      "ko": "필요 자재: %s (%d / %d) · 완료 보상 %d G + 공사 착수",
+      "ja": "必要資材: %s (%d / %d) ・ 報酬 %d G ＋ 建築着工",
+      "en": "Material: %s (%d / %d) · Reward %d G + Start Construction",
+      "zh": "所需材料：%s (%d / %d) · 报酬 %d G + 启动施工"
+    },
+    "notebook.house.side_desc_auto": {
+      "ko": "현재 공사가 진행 중이거나 이미 완공된 집이에요.",
+      "ja": "現在建築中またはすでに完成している家です。",
+      "en": "This house is currently under construction or already finished.",
+      "zh": "这座房子正在施工中或已建成。"
+    },
+    "notebook.house.btn_start_side": {
+      "ko": "건설 부가 퀘스트 시작",
+      "ja": "建築クエストを始める",
+      "en": "Start Build Quest",
+      "zh": "开始建设支线"
+    },
+    "notebook.house.btn_complete_side": {
+      "ko": "자재 납품 및 착공",
+      "ja": "資材を納品して着工",
+      "en": "Deliver & Start Build",
+      "zh": "交付材料并动工"
+    },
+    "notebook.house.locked_ch_fmt": {
+      "ko": "Ch.%d 완료 후 해금",
+      "ja": "Ch.%d完了後に解放",
+      "en": "Unlocks after Ch.%d",
+      "zh": "完成 Ch.%d 后解锁"
+    },
+    "notebook.sub.cat_cooking": {
+      "ko": "요리",
+      "ja": "料理",
+      "en": "Cooking",
+      "zh": "料理"
+    },
+    "notebook.sub.cat_subjugation": {
+      "ko": "토벌",
+      "ja": "討伐",
+      "en": "Subjugation",
+      "zh": "讨伐"
+    },
+    "notebook.sub.cat_character": {
+      "ko": "의뢰",
+      "ja": "依頼",
+      "en": "Request",
+      "zh": "委托"
+    },
+    "notebook.sub.carried_badge": {
+      "ko": "이월",
+      "ja": "繰越",
+      "en": "Carried",
+      "zh": "顺延"
+    },
+    "notebook.sub.btn_cook": {
+      "ko": "요리 제작하기",
+      "ja": "料理を作る",
+      "en": "Cook Dish",
+      "zh": "制作料理"
+    },
+    "notebook.sub.btn_deliver": {
+      "ko": "납품하기",
+      "ja": "納品する",
+      "en": "Deliver",
+      "zh": "交付"
+    },
+    "notebook.sub.btn_accept": {
+      "ko": "진행 수락 (이월 유지)",
+      "ja": "受注する（翌日繰越）",
+      "en": "Accept (Carry Over)",
+      "zh": "接取（次日顺延）"
+    },
+    "notebook.sub.accepted_badge": {
+      "ko": "진행 수락됨",
+      "ja": "受注済み",
+      "en": "Accepted",
+      "zh": "已接取"
+    },
+    "notebook.sub.btn_cancel": {
+      "ko": "수락 취소",
+      "ja": "受注キャンセル",
+      "en": "Cancel Quest",
+      "zh": "取消接取"
+    },
+    "notebook.sub.cancelled_toast": {
+      "ko": "서브 퀘스트 수락을 취소했어요.",
+      "ja": "サブクエストの受注をキャンセルしました。",
+      "en": "Sub-quest acceptance cancelled.",
+      "zh": "已取消接取支线任务。"
+    },
+    "notebook.sub.reward_claimed": {
+      "ko": "보상 수령 완료",
+      "ja": "報酬受取済み",
+      "en": "Reward Claimed",
+      "zh": "报酬已领取"
+    },
+    "notebook.sub.report_badge": {
+      "ko": "의뢰 NPC에게 보고",
+      "ja": "依頼NPCへ報告",
+      "en": "Report to NPC",
+      "zh": "向委托NPC汇报"
+    },
+    "notebook.sub.report_hint_fmt": {
+      "ko": "목표 달성! %s에게 말을 걸어 완료 보고하세요.",
+      "ja": "目標達成！%sに話しかけて完了を報告しましょう。",
+      "en": "Objective complete! Talk to %s to report completion.",
+      "zh": "目标已达成！去和%s对话汇报完成吧。"
+    },
+    "notebook.sub.report_ready_toast": {
+      "ko": "서브 퀘스트 목표 달성! %s에게 보고해 주세요.",
+      "ja": "サブクエスト目標達成！%sに報告してください。",
+      "en": "Sub-quest objective complete! Report to %s.",
+      "zh": "支线任务目标已达成！请向%s汇报。"
+    },
+    "notebook.sub.bag_full_rollback": {
+      "ko": "가방이 가득 차 보상을 받을 수 없어요. 자리를 비운 뒤 의뢰 NPC에게 다시 보고해 주세요.",
+      "ja": "もちものがいっぱいで報酬を受け取れません。空きを作ってから依頼NPCへもう一度報告してください。",
+      "en": "Your bag is full and cannot receive the reward. Free a slot and report to the quest NPC again.",
+      "zh": "背包已满，无法领取报酬。清理空位后再向委托NPC汇报吧。"
+    },
+    "hud.tracker.sub_report_fmt": {
+      "ko": "%s에게 완료 보고",
+      "ja": "%sへ完了報告",
+      "en": "Report to %s",
+      "zh": "向%s汇报完成"
+    },
+    "npc.choice.sub_quest_report_fmt": {
+      "ko": "서브 의뢰 완료 보고 (%s)",
+      "ja": "サブ依頼の完了報告 (%s)",
+      "en": "Report Sub-Quest (%s)",
+      "zh": "汇报支线委托 (%s)"
+    },
+    "notebook.sub.reward_fmt": {
+      "ko": "의뢰인: %s · 보상: %d G",
+      "ja": "依頼人: %s ・ 報酬: %d G",
+      "en": "Client: %s · Reward: %d G",
+      "zh": "委托人：%s · 报酬：%d G"
+    },
+    "notebook.sub.empty_filter": {
+      "ko": "해당 필터에 표시할 항목이 없어요.",
+      "ja": "このフィルターに該当する項目がありません。",
+      "en": "No quests match this filter.",
+      "zh": "当前筛选下没有可显示的任务。"
+    },
+    "notebook.filter.empty_in_progress": {
+      "ko": "수락하여 진행 중인 퀘스트가 없어요.\n전체 탭에서 퀘스트를 수락해 보세요.",
+      "ja": "受注して進行中のクエストがありません。\n「すべて」タブからクエストを受注してみてください。",
+      "en": "No accepted quests are in progress.\nAccept a quest from the All tab to begin.",
+      "zh": "暂无已接取并正在进行的任务。\n请前往“全部”标签页接取任务。"
+    },
+    "notebook.btn.accept": {
+      "ko": "수락",
+      "ja": "受注する",
+      "en": "Accept",
+      "zh": "接取"
+    },
+    "notebook.section.sub_short": {
+      "ko": "서브 퀘스트",
+      "ja": "サブクエスト",
+      "en": "Sub-Quest",
+      "zh": "支线任务"
+    },
+    "notebook.sub.locked_ch3": {
+      "ko": "서브 퀘스트는 메인 챕터 Ch.3 완료 후 해금돼요.",
+      "ja": "サブクエストはメインチャプターCh.3完了後に解放されます。",
+      "en": "Sub-quests unlock after completing Main Chapter Ch.3.",
+      "zh": "支线任务将在完成主线第3章(Ch.3)后解锁。"
+    },
+    "notebook.slot.replace_title": {
+      "ko": "진행 중인 퀘스트 교체",
+      "ja": "進行中のクエスト切り替え",
+      "en": "Replace Active Quest",
+      "zh": "替换进行中的任务"
+    },
+    "notebook.slot.replace_msg": {
+      "ko": "이미 진행 중인 %s [%s]이(가) 있어요.\n[%s](으)로 교체하여 진행할까요?",
+      "ja": "すでに進行中の%s「%s」があります。\n「%s」に切り替えて進めますか？",
+      "en": "You already have an active %s [%s].\nSwitch to [%s] instead?",
+      "zh": "已有进行中的%s【%s】。\n要替换为【%s】继续进行吗？"
+    },
+    "notebook.slot.btn_replace": {
+      "ko": "교체하기",
+      "ja": "切り替える",
+      "en": "Replace",
+      "zh": "替换"
+    },
+    "friends.title": {
+      "ko": "친구 목록",
+      "ja": "ともだち一覧",
+      "en": "Friends List",
+      "zh": "好友列表"
+    },
+    "friends.none": {
+      "ko": "없음",
+      "ja": "なし",
+      "en": "None",
+      "zh": "无"
+    },
+    "friends.summary": {
+      "ko": "해금된 친구: %d / %d명  ·  현재 동행: %s",
+      "ja": "解放済みのともだち: %d / %d人  ·  同行中: %s",
+      "en": "Unlocked Friends: %d / %d  ·  Companion: %s",
+      "zh": "已解锁好友: %d / %d位  ·  当前同行: %s"
+    },
+    "friends.detail_unlocked": {
+      "ko": "거점: %s · 협동: %s",
+      "ja": "拠点: %s · 協力: %s",
+      "en": "Home: %s · Co-op: %s",
+      "zh": "据点: %s · 协作: %s"
+    },
+    "friends.detail_locked": {
+      "ko": "Chapter %d 완료 시 친구 해금",
+      "ja": "Chapter %d 完了で解放",
+      "en": "Unlocks upon completing Chapter %d",
+      "zh": "完成 Chapter %d 后解锁好友"
+    },
+    "friends.btn.follow": {
+      "ko": "같이 다니기",
+      "ja": "一緒に出かける",
+      "en": "Follow Me",
+      "zh": "一起同行"
+    },
+    "friends.btn.unfollow": {
+      "ko": "동행 해제",
+      "ja": "同行を解除",
+      "en": "Stop Following",
+      "zh": "取消同行"
+    },
+    "friends.btn.invite": {
+      "ko": "집으로 초대",
+      "ja": "おうちに招待",
+      "en": "Invite Home",
+      "zh": "邀请来家里"
+    },
+    "friends.btn.invited": {
+      "ko": "마이룸 초대됨",
+      "ja": "マイルーム招待中",
+      "en": "Invited to Room",
+      "zh": "已邀请到房间"
+    },
+    "settings.title": {
+      "ko": "설정",
+      "ja": "設定",
+      "en": "Settings",
+      "zh": "设置"
+    },
+    "settings.language.section": {
+      "ko": "언어",
+      "ja": "言語",
+      "en": "Language",
+      "zh": "语言"
+    },
+    "settings.language.desc": {
+      "ko": "언어를 선택하면 게임 내 메뉴·지도·대화·상점가 표지판이 즉시 변경됩니다.",
+      "ja": "言語を選択すると、メニュー・地図・会話・商店街の看板が即座に切り替わります。",
+      "en": "Selecting a language immediately updates menus, map, dialogues, and market signs.",
+      "zh": "选择语言后，游戏内的菜单、地图、对话与商店街招牌会立即切换。"
+    },
+    "settings.language.changed_toast": {
+      "ko": "언어가 %s(으)로 변경되었어요.",
+      "ja": "言語を %s に変更しました。",
+      "en": "Language changed to %s.",
+      "zh": "语言已切换为 %s。"
+    },
+    "settings.region.section": {
+      "ko": "국가 · 지역 이벤트 탐색",
+      "ja": "国・地域イベント探索",
+      "en": "Country & Regional Events",
+      "zh": "国家与地区活动探索"
+    },
+    "settings.region.desc": {
+      "ko": "언어와 별도로 국가를 자동 판정하며, 원하는 국가를 선택해 지역 이벤트 조건을 탐색할 수 있습니다.",
+      "ja": "言語とは別に国を自動判定し、好きな国を選んで地域イベント条件を探索できます。",
+      "en": "Region is detected separately from language; pick any country to explore regional event rules.",
+      "zh": "国家判定独立于语言设置，可手动选择任意国家来探索地区活动条件。"
+    },
+    "settings.region.status_auto": {
+      "ko": "현재 적용: %s (자동 감지 · %s)",
+      "ja": "現在の適用: %s（自動判定・%s）",
+      "en": "Active: %s (Auto · %s)",
+      "zh": "当前生效：%s（自动判定·%s）"
+    },
+    "settings.region.status_manual": {
+      "ko": "현재 적용: %s (수동 선택 · 자동 감지: %s)",
+      "ja": "現在の適用: %s（手動選択・自動判定: %s）",
+      "en": "Active: %s (Manual · Auto: %s)",
+      "zh": "当前生效：%s（手动选择·自动判定：%s）"
+    },
+    "settings.region.source.os_locale_region": {
+      "ko": "OS 지역",
+      "ja": "OS地域",
+      "en": "OS Region",
+      "zh": "系统地区"
+    },
+    "settings.region.source.web_locale_region": {
+      "ko": "웹 브라우저 추정",
+      "ja": "ブラウザ推定",
+      "en": "Browser Estimate",
+      "zh": "浏览器估算"
+    },
+    "settings.region.source.os_fallback": {
+      "ko": "OS 지역 미상·안전 폴백",
+      "ja": "OS地域不明・安全フォールバック",
+      "en": "OS Unknown · Safe Fallback",
+      "zh": "系统地区未知·安全回退"
+    },
+    "settings.region.source.web_fallback": {
+      "ko": "웹 한계·안전 폴백",
+      "ja": "Web制限・安全フォールバック",
+      "en": "Web Fallback",
+      "zh": "网页限制·安全回退"
+    },
+    "settings.region.option.auto": {
+      "ko": "자동 감지",
+      "ja": "自動判定",
+      "en": "Auto Detect",
+      "zh": "自动判定"
+    },
+    "settings.region.option.global": {
+      "ko": "글로벌 (기본)",
+      "ja": "グローバル (標準)",
+      "en": "Global (Default)",
+      "zh": "全球（默认）"
+    },
+    "settings.region.option.kr": {
+      "ko": "대한민국 (KR)",
+      "ja": "韓国 (KR)",
+      "en": "Korea (KR)",
+      "zh": "韩国 (KR)"
+    },
+    "settings.region.option.jp": {
+      "ko": "일본 (JP)",
+      "ja": "日本 (JP)",
+      "en": "Japan (JP)",
+      "zh": "日本 (JP)"
+    },
+    "settings.region.option.cn": {
+      "ko": "중국 (CN)",
+      "ja": "中国 (CN)",
+      "en": "China (CN)",
+      "zh": "中国 (CN)"
+    },
+    "settings.region.option.tw": {
+      "ko": "대만 (TW)",
+      "ja": "台湾 (TW)",
+      "en": "Taiwan (TW)",
+      "zh": "台湾 (TW)"
+    },
+    "settings.region.option.us": {
+      "ko": "미국 (US)",
+      "ja": "アメリカ (US)",
+      "en": "USA (US)",
+      "zh": "美国 (US)"
+    },
+    "settings.region.reset_auto_btn": {
+      "ko": "자동 감지로 초기화 (%s)",
+      "ja": "自動判定に戻す（%s）",
+      "en": "Reset to Auto (%s)",
+      "zh": "重置为自动判定（%s）"
+    },
+    "settings.region.changed_toast": {
+      "ko": "국가/지역 설정이 %s(으)로 변경되었어요.",
+      "ja": "国・地域設定を %s に変更しました。",
+      "en": "Country/region set to %s.",
+      "zh": "国家/地区设置已切换为 %s。"
+    },
+    "settings.region.reset_toast": {
+      "ko": "국가 설정을 자동 감지(%s)(으)로 초기화했어요.",
+      "ja": "国設定を自動判定（%s）に戻しました。",
+      "en": "Country reset to Auto (%s).",
+      "zh": "国家设置已重置为自动判定（%s）。"
+    },
+    "settings.region.event.new_year_jp": {
+      "ko": "일본 신년 이벤트 (JP)",
+      "ja": "日本のお正月イベント (JP)",
+      "en": "Japan New Year Event (JP)",
+      "zh": "日本新年活动 (JP)"
+    },
+    "settings.region.event.christmas": {
+      "ko": "크리스마스 시즌 (전 지역)",
+      "ja": "クリスマスシーズン (全地域)",
+      "en": "Christmas Season (All Regions)",
+      "zh": "圣诞季（全地区）"
+    },
+    "settings.region.event.period_separate": {
+      "ko": "기간 별도 판정",
+      "ja": "期間は別途判定",
+      "en": "Date checked separately",
+      "zh": "日期单独判定"
+    },
+    "settings.region.event.matched": {
+      "ko": "국가 조건 충족",
+      "ja": "国条件一致",
+      "en": "Region matched",
+      "zh": "符合国家条件"
+    },
+    "settings.region.event.unmatched": {
+      "ko": "국가 조건 미충족",
+      "ja": "国条件外",
+      "en": "Other region",
+      "zh": "未符合国家条件"
+    },
+    "settings.data.section": {
+      "ko": "데이터 관리",
+      "ja": "データ管理",
+      "en": "Data Management",
+      "zh": "数据管理"
+    },
+    "settings.data.desc": {
+      "ko": "저장된 진행 기록을 처음 상태로 되돌립니다.",
+      "ja": "保存された進行記録を最初の状態に戻します。",
+      "en": "Reset saved progress back to the beginning.",
+      "zh": "将保存的游戏进度重置为初始状态。"
+    },
+    "settings.reset.btn": {
+      "ko": "데이터 초기화",
+      "ja": "データ初期化",
+      "en": "Reset Data",
+      "zh": "重置数据"
+    },
+    "settings.reset.confirm_title": {
+      "ko": "데이터 초기화 확인",
+      "ja": "データ初期化の確認",
+      "en": "Confirm Data Reset",
+      "zh": "确认重置数据"
+    },
+    "settings.reset.confirm_msg": {
+      "ko": "진행 기록(챕터·퀘스트·코인·호감도·친구·집 부지)이\n모두 초기화됩니다. 계속할까요?",
+      "ja": "進行記録（チャプター・クエスト・コイン・好感度・ともだち・家の土地）が\nすべて初期化されます。続行しますか？",
+      "en": "All progress (chapters, quests, coins, affection, friends, houses)\nwill be reset. Continue?",
+      "zh": "所有进度记录（章节、任务、金币、好感度、好友、房屋地块）\n都将被重置。确定继续吗？"
+    },
+    "settings.reset.cancel": {
+      "ko": "취소",
+      "ja": "キャンセル",
+      "en": "Cancel",
+      "zh": "取消"
+    },
+    "settings.reset.confirm_ok": {
+      "ko": "확인 (초기화)",
+      "ja": "確認（初期化）",
+      "en": "Confirm Reset",
+      "zh": "确认（重置）"
+    },
+    "map.default_title": {
+      "ko": "치이카와 마을 지도",
+      "ja": "ちいかわ村の地図",
+      "en": "Chiikawa Village Map",
+      "zh": "吉伊卡哇村庄地图"
+    },
+    "map.current_loc": {
+      "ko": "현재 위치: %s",
+      "ja": "現在地: %s",
+      "en": "Location: %s",
+      "zh": "当前位置: %s"
+    },
+    "map.current_loc_indoor": {
+      "ko": "현재 위치: %s (실내)",
+      "ja": "現在地: %s（室内）",
+      "en": "Location: %s (Indoors)",
+      "zh": "当前位置: %s（室内）"
+    },
+    "map.exit_house": {
+      "ko": "마을로 나가기",
+      "ja": "村へ出る",
+      "en": "Go Outside",
+      "zh": "返回村庄"
+    },
+    "map.summary": {
+      "ko": "완공된 마을 집: %d / %d채  ·  개방 구역: %d / 4곳",
+      "ja": "完成した家: %d / %d軒  ·  解放エリア: %d / 4箇所",
+      "en": "Built Houses: %d / %d  ·  Unlocked Areas: %d / 4",
+      "zh": "已建成房屋: %d / %d座  ·  已开放区域: %d / 4处"
+    },
+    "map.hint_indoor": {
+      "ko": "현재 실내에 있어요. 상단 [마을로 나가기]를 누르거나 문으로 나가면 마을로 복귀해요!",
+      "ja": "現在室内にいます。上の［村へ出る］を押すかドアから外へ出ると村に戻れます！",
+      "en": "You are indoors. Tap [Go Outside] above or exit through the door to return!",
+      "zh": "目前在室内。点击上方［返回村庄］或从门走出即可回到村子！"
+    },
+    "map.hint_outdoor": {
+      "ko": "치이카와 얼굴 = 현재 위치  ·  지도의 방향별 출구 버튼을 탭하면 해당 구역으로 이동해요.",
+      "ja": "ちいかわの顔＝現在地  ·  地図の出口ボタンをタップするとそのエリアへ移動します。",
+      "en": "Chiikawa face = You are here · Tap an edge exit button to travel to that area.",
+      "zh": "吉伊卡哇头像 = 当前位置 · 点击地图边缘的出口按钮即可前往对应区域。"
+    },
+    "map.indoor_toast": {
+      "ko": "먼저 집 밖(마을)으로 나온 뒤 이동할 수 있어요!",
+      "ja": "先に家の外（村）へ出てから移動してください！",
+      "en": "Please step outside to the village first!",
+      "zh": "请先走出家门回到村子后再移动！"
+    },
+    "map.label.plaza": {
+      "ko": "광장",
+      "ja": "広場",
+      "en": "Plaza",
+      "zh": "广场"
+    },
+    "map.label.pond": {
+      "ko": "연못",
+      "ja": "池",
+      "en": "Pond",
+      "zh": "池塘"
+    },
+    "map.label.picnic": {
+      "ko": "피크닉",
+      "ja": "ピクニック",
+      "en": "Picnic",
+      "zh": "野餐区"
+    },
+    "map.label.weeding_exam": {
+      "ko": "제초시험",
+      "ja": "草むしり検定",
+      "en": "Weeding Exam",
+      "zh": "除草考试"
+    },
+    "map.label.farm_plots": {
+      "ko": "밭 작물 구역 (4×10)",
+      "ja": "畑エリア (4×10)",
+      "en": "Farm Plots (4×10)",
+      "zh": "农田作物区 (4×10)"
+    },
+    "map.label.farm_shed": {
+      "ko": "농장 창고",
+      "ja": "農場の倉庫",
+      "en": "Farm Shed",
+      "zh": "农场仓库"
+    },
+    "map.label.market_plaza": {
+      "ko": "시장 광장",
+      "ja": "市場広場",
+      "en": "Market Plaza",
+      "zh": "集市广场"
+    },
+    "map.label.mine_tunnel": {
+      "ko": "갱도",
+      "ja": "坑道",
+      "en": "Mine Tunnel",
+      "zh": "矿洞"
+    },
+    "map.label.indoor_tag": {
+      "ko": "실내",
+      "ja": "室内",
+      "en": "Inside",
+      "zh": "室内"
+    },
+    "map.exit.north_market": {
+      "ko": "북쪽 상점가",
+      "ja": "北の商店街",
+      "en": "North Market",
+      "zh": "北侧商店街"
+    },
+    "map.exit.west_farm": {
+      "ko": "서쪽 밭",
+      "ja": "西の畑",
+      "en": "West Farm",
+      "zh": "西侧农田"
+    },
+    "map.exit.east_mine": {
+      "ko": "동쪽 광산",
+      "ja": "東の鉱山",
+      "en": "East Mine",
+      "zh": "东侧矿山"
+    },
+    "map.exit.central_town": {
+      "ko": "중앙 마을",
+      "ja": "中央の村",
+      "en": "Central Village",
+      "zh": "中央村庄"
+    },
+    "sign.market_arch": {
+      "ko": "상점가",
+      "ja": "商店街",
+      "en": "Market",
+      "zh": "商店街"
+    },
+    "sign.gate.north_market": {
+      "ko": "⬆ 상점가",
+      "ja": "⬆ 商店街",
+      "en": "⬆ Market",
+      "zh": "⬆ 商店街"
+    },
+    "sign.gate.north_prompt": {
+      "ko": "북쪽 시장(상점가)으로 갈까?",
+      "ja": "北の市場（商店街）へ行こうか？",
+      "en": "Head to the North Market?",
+      "zh": "要去北侧集市（商店街）吗？"
+    },
+    "sign.gate.west_prompt": {
+      "ko": "서쪽 밭으로 이동할까?",
+      "ja": "西の畑へ移動しようか？",
+      "en": "Head to the West Farm?",
+      "zh": "要去西侧农田吗？"
+    },
+    "sign.gate.east_prompt": {
+      "ko": "동쪽 광산으로 갈까?",
+      "ja": "東の鉱山へ行こうか？",
+      "en": "Head to the East Mine?",
+      "zh": "要去东侧矿山吗？"
+    },
+    "sign.gate.tag": {
+      "ko": "구역 이동",
+      "ja": "エリア移動",
+      "en": "Area Travel",
+      "zh": "区域移动"
+    },
+    "sign.return_town": {
+      "ko": "🏡 중앙 마을로 돌아가기",
+      "ja": "🏡 中央の村へ戻る",
+      "en": "🏡 Return to Central Village",
+      "zh": "🏡 返回中央村庄"
+    },
+    "qhint.report": {
+      "ko": "완료 보고 대기!",
+      "ja": "完了報告待ち！",
+      "en": "Ready to Report!",
+      "zh": "等待汇报完成！"
+    },
+    "qhint.accept": {
+      "ko": "새 의뢰 도착!",
+      "ja": "新しい依頼！",
+      "en": "New Quest!",
+      "zh": "新委托到达！"
+    },
+    "qhint.in_progress": {
+      "ko": "진행 목표 (%d)",
+      "ja": "進行目標 (%d)",
+      "en": "Objectives (%d)",
+      "zh": "当前目标 (%d)"
+    },
+    "qhint.done_chip": {
+      "ko": "완료",
+      "ja": "完了",
+      "en": "Done",
+      "zh": "完成"
+    },
+    "qhint.goal_achieved": {
+      "ko": "목표 달성!",
+      "ja": "目標達成！",
+      "en": "Goal Achieved!",
+      "zh": "目标达成！"
+    },
+    "qhint.quest_done_fmt": {
+      "ko": "%s 완료!",
+      "ja": "%s 完了！",
+      "en": "%s Complete!",
+      "zh": "%s 完成！"
+    },
+    "loading.touch_prompt": {
+      "ko": "터치하여 시작해주세요",
+      "ja": "タッチしてスタート",
+      "en": "Tap to Start",
+      "zh": "点击屏幕开始"
+    },
+    "intro.start_guide.tag": {
+      "ko": "안내",
+      "ja": "案内",
+      "en": "Notice",
+      "zh": "提示"
+    },
+    "intro.start_guide.text": {
+      "ko": "마을에 하치와레가 놀러 온 것 같아요.\n하치와레에게 다가가 말을 걸어 보세요!",
+      "ja": "村にハチワレが遊びに来ているみたいだよ。\nハチワレに近づいて話しかけてみよう！",
+      "en": "It looks like Hachiware is visiting the village.\nWalk over to Hachiware and say hello!",
+      "zh": "小八好像来村里玩啦。\n走近小八，和他打声招呼吧！"
+    },
+    "dialogue.system_tag": {
+      "ko": "안내",
+      "ja": "案内",
+      "en": "Notice",
+      "zh": "提示"
+    },
+    "dialogue.continue": {
+      "ko": "▼ 터치하여 계속",
+      "ja": "▼ タッチして続ける",
+      "en": "▼ Tap to continue",
+      "zh": "▼ 点击继续"
+    },
+    "inv.title.bag": {
+      "ko": "인벤토리",
+      "ja": "もちもの",
+      "en": "Inventory",
+      "zh": "背包"
+    },
+    "inv.title.storage": {
+      "ko": "%s (가방 ↔ 창고)",
+      "ja": "%s（かばん ↔ 倉庫）",
+      "en": "%s (Bag ↔ Storage)",
+      "zh": "%s（背包 ↔ 仓库）"
+    },
+    "inv.title.gift": {
+      "ko": "%s에게 선물 고르기",
+      "ja": "%sへのプレゼントを選ぶ",
+      "en": "Choose a Gift for %s",
+      "zh": "为%s挑选礼物"
+    },
+    "inv.title.seed_pick": {
+      "ko": "씨앗 선택",
+      "ja": "たねを選ぶ",
+      "en": "Select Seed",
+      "zh": "选择种子"
+    },
+    "inv.section.bag": {
+      "ko": "내 가방",
+      "ja": "自分のかばん",
+      "en": "My Bag",
+      "zh": "我的背包"
+    },
+    "inv.section.storage": {
+      "ko": "창고 보관함",
+      "ja": "倉庫ボックス",
+      "en": "Storage Box",
+      "zh": "仓库收纳箱"
+    },
+    "inv.tip.bag": {
+      "ko": "클릭: 사용/장착/버리기 · 드래그: 자리 이동",
+      "ja": "クリック: 使う/装備/捨てる · ドラッグ: 移動",
+      "en": "Click: Use/Equip/Drop · Drag: Rearrange",
+      "zh": "点击: 使用/装备/丢弃 · 拖拽: 调整位置"
+    },
+    "inv.tip.gift": {
+      "ko": "선물할 아이템을 클릭해 %s에게 건네 주세요!",
+      "ja": "渡したいアイテムをクリックして%sにあげよう！",
+      "en": "Click an item to gift it to %s!",
+      "zh": "点击想要赠送的物品送给%s吧！"
+    },
+    "inv.tip.storage": {
+      "ko": "가방과 창고 사이를 드래그해 옮기거나 클릭해 이동하세요",
+      "ja": "かばんと倉庫の間をドラッグまたはクリックで移動",
+      "en": "Drag or click items to move between Bag and Storage",
+      "zh": "可在背包与仓库之间拖拽或点击移动物品"
+    },
+    "inv.tip.seed_pick": {
+      "ko": "텃밭에 심을 씨앗을 선택해 주세요",
+      "ja": "畑に植えるたねを選んでください",
+      "en": "Select a seed to plant in the farm plot",
+      "zh": "请选择要种在农田里的种子"
+    },
+    "inv.empty_title": {
+      "ko": "슬롯을 선택해 주세요",
+      "ja": "スロットを選んでください",
+      "en": "Select a slot",
+      "zh": "请选择一个格子"
+    },
+    "inv.empty_desc": {
+      "ko": "아이템을 클릭하면 상세 정보와 사용·장착·버리기 버튼이 표시돼요.",
+      "ja": "アイテムをクリックすると詳細や使う・装備・捨てるボタンが表示されます。",
+      "en": "Click an item to view details and use, equip, or drop actions.",
+      "zh": "点击物品可查看详情并使用、装备或丢弃。"
+    },
+    "inv.action.equip": {
+      "ko": "장착하기",
+      "ja": "装備する",
+      "en": "Equip",
+      "zh": "装备"
+    },
+    "inv.action.unequip": {
+      "ko": "장착 해제",
+      "ja": "装備を外す",
+      "en": "Unequip",
+      "zh": "卸下"
+    },
+    "inv.action.eat": {
+      "ko": "먹기",
+      "ja": "食べる",
+      "en": "Eat",
+      "zh": "吃掉"
+    },
+    "inv.action.plant": {
+      "ko": "심기",
+      "ja": "植える",
+      "en": "Plant",
+      "zh": "种植"
+    },
+    "inv.action.place": {
+      "ko": "배치하기",
+      "ja": "配置する",
+      "en": "Place",
+      "zh": "摆放"
+    },
+    "inv.action.use": {
+      "ko": "사용하기",
+      "ja": "使う",
+      "en": "Use",
+      "zh": "使用"
+    },
+    "inv.action.gift": {
+      "ko": "선물하기",
+      "ja": "プレゼント",
+      "en": "Give Gift",
+      "zh": "赠送礼物"
+    },
+    "inv.action.to_storage": {
+      "ko": "창고로 이동",
+      "ja": "倉庫へ移動",
+      "en": "To Storage",
+      "zh": "移至仓库"
+    },
+    "inv.action.to_bag": {
+      "ko": "가방으로 이동",
+      "ja": "かばんへ移動",
+      "en": "To Bag",
+      "zh": "移至背包"
+    },
+    "inv.action.discard": {
+      "ko": "버리기",
+      "ja": "捨てる",
+      "en": "Drop",
+      "zh": "丢弃"
+    },
+    "inv.action.discard_confirm": {
+      "ko": "정말 버리기",
+      "ja": "本当に捨てる",
+      "en": "Confirm Drop",
+      "zh": "确认丢弃"
+    },
+    "inv.action.cancel": {
+      "ko": "취소",
+      "ja": "キャンセル",
+      "en": "Cancel",
+      "zh": "取消"
+    },
+    "inv.equipped_tag": {
+      "ko": "장착",
+      "ja": "装備",
+      "en": "EQ",
+      "zh": "已装"
+    },
+    "shop.mode.buy": {
+      "ko": "%s · 구매하기",
+      "ja": "%s · 購入",
+      "en": "%s · Buy",
+      "zh": "%s · 购买"
+    },
+    "shop.mode.sell": {
+      "ko": "%s · 판매하기",
+      "ja": "%s · 売却",
+      "en": "%s · Sell",
+      "zh": "%s · 出售"
+    },
+    "shop.btn.buy": {
+      "ko": "구매하기",
+      "ja": "購入する",
+      "en": "Buy",
+      "zh": "购买"
+    },
+    "shop.btn.exchange": {
+      "ko": "교환하기",
+      "ja": "交換する",
+      "en": "Exchange",
+      "zh": "兑换"
+    },
+    "shop.btn.sell": {
+      "ko": "판매하기",
+      "ja": "売却する",
+      "en": "Sell",
+      "zh": "出售"
+    },
+    "shop.btn.owned": {
+      "ko": "보유중",
+      "ja": "所持済",
+      "en": "Owned",
+      "zh": "已拥有"
+    },
+    "shop.btn.max": {
+      "ko": "최대",
+      "ja": "最大",
+      "en": "Max",
+      "zh": "最大"
+    },
+    "shop.bag_cap": {
+      "ko": "가방 %d/%d칸",
+      "ja": "かばん %d/%d枠",
+      "en": "Bag %d/%d",
+      "zh": "背包 %d/%d格"
+    },
+    "shop.empty_sell": {
+      "ko": "가방에 판매할 수 있는 아이템이 없어요.",
+      "ja": "かばんに売却できるアイテムがありません。",
+      "en": "No sellable items in your bag.",
+      "zh": "背包里没有可以出售的物品。"
+    },
+    "shop.confirm_sell_title": {
+      "ko": "아이템 판매 확인",
+      "ja": "アイテム売却の確認",
+      "en": "Confirm Sale",
+      "zh": "确认出售物品"
+    },
+    "shop.confirm_sell_ok": {
+      "ko": "판매",
+      "ja": "売却する",
+      "en": "Sell",
+      "zh": "出售"
+    },
+    "shop.confirm_sell_cancel": {
+      "ko": "그만두기",
+      "ja": "やめる",
+      "en": "Cancel",
+      "zh": "取消"
+    },
+    "license.title": {
+      "ko": "제초 자격증",
+      "ja": "草むしり検定 資格証",
+      "en": "Weeding License",
+      "zh": "除草资格证"
+    },
+    "license.card_header": {
+      "ko": "CHIIKAWA WEEDING LICENSE · 제초 검정 자격증",
+      "ja": "CHIIKAWA WEEDING LICENSE · 草むしり検定",
+      "en": "CHIIKAWA WEEDING LICENSE",
+      "zh": "CHIIKAWA WEEDING LICENSE · 除草检定资格证"
+    },
+    "license.holder": {
+      "ko": "성명: 치이카와",
+      "ja": "氏名: ちいかわ",
+      "en": "Name: Chiikawa",
+      "zh": "姓名: 吉伊卡哇"
+    },
+    "license.grade_owned": {
+      "ko": "등급: 제초 검정 %d급",
+      "ja": "等級: 草むしり検定%d級",
+      "en": "Rank: Weeding Grade %d",
+      "zh": "等级: 除草检定 %d级"
+    },
+    "license.grade_none": {
+      "ko": "등급: 미취득 (응시 대기)",
+      "ja": "等級: 未取得（受験待ち）",
+      "en": "Rank: Unlicensed",
+      "zh": "等级: 未取得（待报考）"
+    },
+    "license.badge_none": {
+      "ko": "미취득",
+      "ja": "未取得",
+      "en": "None",
+      "zh": "未取得"
+    },
+    "license.badge_grade": {
+      "ko": "%d급",
+      "ja": "%d級",
+      "en": "Lv.%d",
+      "zh": "%d级"
+    },
+    "license.attempts": {
+      "ko": "누적 응시: %d회",
+      "ja": "累計受験: %d回",
+      "en": "Attempts: %d",
+      "zh": "累计报考: %d次"
+    },
+    "license.benefit_header": {
+      "ko": "현재 등급 혜택",
+      "ja": "現在の等級特典",
+      "en": "Current Rank Perks",
+      "zh": "当前等级福利"
+    },
+    "license.btn.take_exam": {
+      "ko": "자격 시험 응시",
+      "ja": "検定試験を受ける",
+      "en": "Take Exam",
+      "zh": "参加资格考试"
+    },
+    "license.btn.upgrade": {
+      "ko": "등급 올리기",
+      "ja": "ランクアップ挑戦",
+      "en": "Upgrade Rank",
+      "zh": "提升等级"
+    },
+    "license.btn.max": {
+      "ko": "최고 등급 달성",
+      "ja": "最高等級達成",
+      "en": "Max Rank Reached",
+      "zh": "已达最高等级"
+    },
+    "visit.title": {
+      "ko": "%s 방문",
+      "ja": "%s を訪問",
+      "en": "Visiting %s",
+      "zh": "拜访 %s"
+    },
+    "visit.affection": {
+      "ko": "%s 호감도: ♥ %d",
+      "ja": "%s 好感度: ♥ %d",
+      "en": "%s Affection: ♥ %d",
+      "zh": "%s 好感度: ♥ %d"
+    },
+    "visit.share_snack": {
+      "ko": "간식 나누기 (%s · ♥+18)",
+      "ja": "おやつを分ける (%s · ♥+18)",
+      "en": "Share Snack (%s · ♥+18)",
+      "zh": "分享零食 (%s · ♥+18)"
+    },
+    "visit.share_tea": {
+      "ko": "따뜻한 차 나누기 (♥+6)",
+      "ja": "温かいお茶を分ける (♥+6)",
+      "en": "Share Warm Tea (♥+6)",
+      "zh": "分享热茶 (♥+6)"
+    },
+    "visit.chat": {
+      "ko": "도란도란 대화하기",
+      "ja": "おしゃべりする",
+      "en": "Chat Together",
+      "zh": "聊聊天"
+    },
+    "visit.coop_active": {
+      "ko": "이미 함께 동행 중이에요!",
+      "ja": "もう一緒に同行中だよ！",
+      "en": "Already following you!",
+      "zh": "已经在同行中啦！"
+    },
+    "visit.coop_start": {
+      "ko": "같이 작업하러 나가기 (동행)",
+      "ja": "一緒に作業へ出かける（同行）",
+      "en": "Go Out Together (Follow)",
+      "zh": "一起出门干活（同行）"
+    },
+    "visit.leave": {
+      "ko": "인사하고 나가기",
+      "ja": "あいさつして出る",
+      "en": "Say Goodbye & Leave",
+      "zh": "告别离开"
+    },
+    "dir.center": {
+      "ko": "중앙",
+      "ja": "中央",
+      "en": "center",
+      "zh": "中央"
+    },
+    "dir.east": {
+      "ko": "동쪽",
+      "ja": "東側",
+      "en": "east",
+      "zh": "东侧"
+    },
+    "dir.southeast": {
+      "ko": "남동쪽",
+      "ja": "南東側",
+      "en": "southeast",
+      "zh": "东南侧"
+    },
+    "dir.south": {
+      "ko": "남쪽",
+      "ja": "南側",
+      "en": "south",
+      "zh": "南侧"
+    },
+    "dir.southwest": {
+      "ko": "남서쪽",
+      "ja": "南西側",
+      "en": "southwest",
+      "zh": "西南侧"
+    },
+    "dir.west": {
+      "ko": "서쪽",
+      "ja": "西側",
+      "en": "west",
+      "zh": "西侧"
+    },
+    "dir.northwest": {
+      "ko": "북서쪽",
+      "ja": "北西側",
+      "en": "northwest",
+      "zh": "西北侧"
+    },
+    "dir.north": {
+      "ko": "북쪽",
+      "ja": "北側",
+      "en": "north",
+      "zh": "北侧"
+    },
+    "dir.northeast": {
+      "ko": "북동쪽",
+      "ja": "北東側",
+      "en": "northeast",
+      "zh": "东北侧"
+    },
+    "inv.bag_count": {
+      "ko": "가방 %d/%d",
+      "ja": "かばん %d/%d",
+      "en": "Bag %d/%d",
+      "zh": "背包 %d/%d"
+    },
+    "inv.bag_section_total": {
+      "ko": "가방 (총 %d칸)",
+      "ja": "かばん（全%d枠）",
+      "en": "Bag (%d Slots)",
+      "zh": "背包（共%d格）"
+    },
+    "inv.storage_section_count": {
+      "ko": "📦 창고 (%d / %d)",
+      "ja": "📦 倉庫 (%d / %d)",
+      "en": "📦 Storage (%d / %d)",
+      "zh": "📦 仓库 (%d / %d)"
+    },
+    "inv.storage_tip": {
+      "ko": "아이템을 드래그해 보관·꺼내기",
+      "ja": "ドラッグして保管・取り出し",
+      "en": "Drag items to store or take out",
+      "zh": "拖拽物品进行存放或取出"
+    },
+    "inv.storage_default_name": {
+      "ko": "창고",
+      "ja": "倉庫",
+      "en": "Storage",
+      "zh": "仓库"
+    },
+    "inv.where.bag": {
+      "ko": "가방",
+      "ja": "かばん",
+      "en": "Bag",
+      "zh": "背包"
+    },
+    "inv.where.storage": {
+      "ko": "창고",
+      "ja": "倉庫",
+      "en": "Storage",
+      "zh": "仓库"
+    },
+    "inv.detail.meta_normal": {
+      "ko": "%s 슬롯 x%d  ·  전체 보유 x%d  ·  %s",
+      "ja": "%s 枠 x%d  ·  合計所持 x%d  ·  %s",
+      "en": "%s Slot x%d  ·  Total x%d  ·  %s",
+      "zh": "%s 格 x%d  ·  共持有 x%d  ·  %s"
+    },
+    "inv.detail.meta_giftable": {
+      "ko": "%s 슬롯 x%d  ·  %s  ·  선물 가능",
+      "ja": "%s 枠 x%d  ·  %s  ·  プレゼント可",
+      "en": "%s Slot x%d  ·  %s  ·  Giftable",
+      "zh": "%s 格 x%d  ·  %s  ·  可赠送"
+    },
+    "inv.detail.meta_not_giftable": {
+      "ko": "%s 슬롯 x%d  ·  %s  ·  선물 불가",
+      "ja": "%s 枠 x%d  ·  %s  ·  プレゼント不可",
+      "en": "%s Slot x%d  ·  %s  ·  Not Giftable",
+      "zh": "%s 格 x%d  ·  %s  ·  不可赠送"
+    },
+    "inv.detail.not_giftable_desc": {
+      "ko": "이 아이템은 선물할 수 없어요. 선물·꽃·간식 아이템을 선택해 주세요.",
+      "ja": "このアイテムはプレゼントできません。プレゼント・花・おやつを選んでください。",
+      "en": "This item cannot be gifted. Please choose a gift, flower, or snack.",
+      "zh": "该物品无法赠送。请选择礼物、花朵或零食类物品。"
+    },
+    "inv.gift.none_title": {
+      "ko": "선물할 수 있는 아이템이 없어요",
+      "ja": "プレゼントできるアイテムがありません",
+      "en": "No giftable items available",
+      "zh": "没有可以赠送的物品"
+    },
+    "inv.gift.none_meta": {
+      "ko": "닫기 버튼이나 바깥 영역을 눌러 돌아갈 수 있어요",
+      "ja": "閉じるボタンか外側をタップして戻れます",
+      "en": "Press Close or tap outside to go back",
+      "zh": "点击关闭按钮或外部区域即可返回"
+    },
+    "inv.gift.none_desc": {
+      "ko": "상점이나 마을·밭에서 선물, 꽃, 간식을 준비한 뒤 다시 전해 주세요.",
+      "ja": "お店や村・畑でプレゼント・花・おやつを用意してから渡してください。",
+      "en": "Prepare gifts, flowers, or snacks from shops, the village, or farm and try again.",
+      "zh": "请在商店、村庄或农田准备好礼物、花朵或零食后再来赠送。"
+    },
+    "inv.gift.pick_title": {
+      "ko": "%s에게 줄 선물을 골라 주세요",
+      "ja": "%sにあげるプレゼントを選んでね",
+      "en": "Choose a gift for %s",
+      "zh": "请选择要送给%s的礼物"
+    },
+    "inv.gift.pick_meta": {
+      "ko": "선물 · 꽃 · 간식 슬롯을 클릭해 선물하기를 선택할 수 있어요",
+      "ja": "プレゼント・花・おやつの枠をクリックして渡せます",
+      "en": "Click a gift, flower, or snack slot to give it",
+      "zh": "点击礼物、花朵或零食格子即可选择赠送"
+    },
+    "inv.gift.pick_desc": {
+      "ko": "선물할 수 없는 장비·재료·조경 아이템은 흐리게 표시됩니다.",
+      "ja": "プレゼントできない装備・素材・造園アイテムは薄く表示されます。",
+      "en": "Non-giftable gear, materials, and decor items appear dimmed.",
+      "zh": "无法赠送的装备、材料和园艺物品会变暗显示。"
+    },
+    "inv.seed_pick.none_title": {
+      "ko": "심을 수 있는 씨앗이 없어요",
+      "ja": "植えられるたねがありません",
+      "en": "No farm seeds available",
+      "zh": "没有可种植的种子"
+    },
+    "inv.seed_pick.none_meta": {
+      "ko": "북쪽 시장 씨앗 상점에서 씨앗을 구매해 주세요",
+      "ja": "北の市場の種屋さんでたねを購入してください",
+      "en": "Buy seeds at the North Market Seed Shop",
+      "zh": "请前往北侧市场种子店购买种子"
+    },
+    "inv.seed_pick.none_desc": {
+      "ko": "씨앗 외 아이템은 선택할 수 없으며, 닫기 버튼으로 돌아갈 수 있어요.",
+      "ja": "たね以外のアイテムは選択できません。閉じるボタンで戻れます。",
+      "en": "Non-seed items are disabled. Press Close to return.",
+      "zh": "非种子物品不可选择，点击关闭即可返回。"
+    },
+    "inv.seed_pick.pick_title": {
+      "ko": "심을 씨앗을 골라 주세요",
+      "ja": "植えるたねを選んでね",
+      "en": "Choose a seed to plant",
+      "zh": "请选择要种植的种子"
+    },
+    "inv.seed_pick.pick_meta": {
+      "ko": "씨앗 슬롯을 선택하고 '심기'를 누르면 선택한 텃밭에 바로 심어요",
+      "ja": "たねの枠を選んで「植える」を押すと選んだ畑にすぐ植えます",
+      "en": "Select a seed slot and press Plant to sow directly in the plot",
+      "zh": "选择种子格子并点击“种植”即可直接种到选中的农田"
+    },
+    "inv.seed_pick.pick_desc": {
+      "ko": "씨앗 외의 아이템은 어둡게 표시되며 선택할 수 없어요.",
+      "ja": "たね以外のアイテムは暗く表示され、選択できません。",
+      "en": "Non-seed items are dimmed and cannot be selected.",
+      "zh": "非种子物品会变暗显示且无法选择。"
+    },
+    "inv.seed_pick.plot_missing": {
+      "ko": "선택한 텃밭 블록을 찾을 수 없어 파종이 취소되었어요.",
+      "ja": "選んだ畑ブロックが見つからず、種まきがキャンセルされました。",
+      "en": "Target farm plot was not found; planting was cancelled.",
+      "zh": "未找到目标农田地块，已取消播种。"
+    },
+    "inv.seed_pick.plot_occupied": {
+      "ko": "이미 작물이 심어져 있거나 비어 있지 않은 텃밭이에요.",
+      "ja": "すでに作物が植えられているか、空いていない畑です。",
+      "en": "This farm plot is already occupied or not empty.",
+      "zh": "该农田地块已有作物或非空地。"
+    },
+    "inv.storage.empty_title": {
+      "ko": "아이템을 클릭해 확인하세요",
+      "ja": "アイテムをクリックして確認",
+      "en": "Click an item to inspect",
+      "zh": "点击物品查看详情"
+    },
+    "inv.storage.empty_meta": {
+      "ko": "드래그로 가방(30칸) ↔ 창고(50칸) 이동  ·  보관 모드에서는 버리기 불가",
+      "ja": "ドラッグでかばん(30枠) ↔ 倉庫(50枠)移動  ·  保管モード中は捨てる不可",
+      "en": "Drag between Bag (30) ↔ Storage (50)  ·  Dropping disabled in Storage mode",
+      "zh": "拖拽即可在背包(30格) ↔ 仓库(50格)间移动  ·  仓库模式下不可丢弃"
+    },
+    "inv.storage.empty_desc": {
+      "ko": "집 안 보관 가구에서 아이템을 안전하게 넣고 꺼낼 수 있어요.",
+      "ja": "家の中の収納家具でアイテムを安全に出し入れできます。",
+      "en": "Safely store and retrieve items using indoor storage furniture.",
+      "zh": "可在室内的收纳家具中安全存入或取出物品。"
+    },
+    "inv.popover.discard_question": {
+      "ko": "정말 버릴까요?",
+      "ja": "本当に捨てますか？",
+      "en": "Really drop this?",
+      "zh": "确定要丢弃吗？"
+    },
+    "inv.popover.discard_one": {
+      "ko": "1개 버리기",
+      "ja": "1個捨てる",
+      "en": "Drop 1",
+      "zh": "丢弃1个"
+    },
+    "inv.popover.discard_all": {
+      "ko": "모두 버리기 (x%d)",
+      "ja": "すべて捨てる (x%d)",
+      "en": "Drop All (x%d)",
+      "zh": "全部丢弃 (x%d)"
+    },
+    "inv.popover.discard_confirm_single": {
+      "ko": "확인 · 버리기",
+      "ja": "確認・捨てる",
+      "en": "Confirm Drop",
+      "zh": "确认丢弃"
+    },
+    "inv.popover.store_in_storage": {
+      "ko": "창고로 보관",
+      "ja": "倉庫にしまう",
+      "en": "Store in Box",
+      "zh": "存入仓库"
+    },
+    "inv.popover.take_to_bag": {
+      "ko": "가방으로 꺼내기",
+      "ja": "かばんへ取り出す",
+      "en": "Take to Bag",
+      "zh": "取回背包"
+    },
+    "inv.popover.place_house_furniture": {
+      "ko": "집 안에 배치하기",
+      "ja": "家の中に配置する",
+      "en": "Place Indoors",
+      "zh": "摆放到室内"
+    },
+    "inv.popover.town_decorate": {
+      "ko": "마을 꾸미기·이동",
+      "ja": "村を飾る・移動",
+      "en": "Decorate Village",
+      "zh": "装扮·移动村庄"
+    },
+    "inv.popover.feed_gain": {
+      "ko": "먹이기 (+%d)",
+      "ja": "食べさせる (+%d)",
+      "en": "Feed (+%d)",
+      "zh": "喂食 (+%d)"
+    },
+    "inv.popover.gift_gain": {
+      "ko": "선물하기 (+%d)",
+      "ja": "プレゼント (+%d)",
+      "en": "Give Gift (+%d)",
+      "zh": "赠送 (+%d)"
+    },
+    "inv.cat.food": {
+      "ko": "간식 · 음식",
+      "ja": "おやつ・食べ物",
+      "en": "Snack · Food",
+      "zh": "零食 · 食物"
+    },
+    "inv.cat.gift": {
+      "ko": "선물",
+      "ja": "プレゼント",
+      "en": "Gift",
+      "zh": "礼物"
+    },
+    "inv.cat.equipment": {
+      "ko": "장비 · 의상",
+      "ja": "装備・衣装",
+      "en": "Gear · Outfit",
+      "zh": "装备 · 服装"
+    },
+    "inv.cat.flower": {
+      "ko": "들꽃 · 심기 가능",
+      "ja": "野花・植えられます",
+      "en": "Wildflower · Plantable",
+      "zh": "野花 · 可种植"
+    },
+    "inv.cat.seed": {
+      "ko": "씨앗 · 밭/필드 심기",
+      "ja": "たね・畑/フィールド用",
+      "en": "Seed · Farm/Field",
+      "zh": "种子 · 农田/野外种植"
+    },
+    "inv.cat.landscape": {
+      "ko": "조경 · 마을 꾸미기",
+      "ja": "造園・村の装飾",
+      "en": "Decor · Village",
+      "zh": "园艺 · 装扮村庄"
+    },
+    "inv.cat.furniture": {
+      "ko": "가구 · 내 집 꾸미기",
+      "ja": "家具・おうち装飾",
+      "en": "Furniture · Home",
+      "zh": "家具 · 室内装扮"
+    },
+    "inv.cat.permit": {
+      "ko": "마을 건축허가서",
+      "ja": "村の建築許可証",
+      "en": "Village Building Permit",
+      "zh": "村庄建筑许可证"
+    },
+    "inv.cat.material": {
+      "ko": "약초 · 건축 재료",
+      "ja": "薬草・建築素材",
+      "en": "Herb · Material",
+      "zh": "药草 · 建筑材料"
+    },
+    "inv.cat.default": {
+      "ko": "아이템",
+      "ja": "アイテム",
+      "en": "Item",
+      "zh": "物品"
+    },
+    "inv.slot.empty_tooltip": {
+      "ko": "빈 슬롯 (여기로 드래그해 배치)",
+      "ja": "空きスロット（ここにドラッグして配置）",
+      "en": "Empty slot (drag an item here)",
+      "zh": "空格子（可拖拽物品至此）"
+    },
+    "inv.toast.equipped": {
+      "ko": "%s 장착 완료!",
+      "ja": "%sを装備しました！",
+      "en": "Equipped %s!",
+      "zh": "已装备 %s！"
+    },
+    "inv.toast.discarded": {
+      "ko": "🎁 %s x%d을(를) 보자기에 싸서 땅에 놓았어요! (30분 유지)",
+      "ja": "🎁 %s x%dを風呂敷に包んで地面に置きました！（30分間保持）",
+      "en": "🎁 Wrapped %s x%d in a bundle on the ground! (Lasts 30 min)",
+      "zh": "🎁 已将 %s x%d 用包袱皮包好放在地上！（保留30分钟）"
+    },
+    "inv.toast.furniture_indoors_only": {
+      "ko": "🏡 내 집(치이카와의 집) 안의 편집 모드 보관함에서 바로 배치할 수 있어요!",
+      "ja": "🏡 マイハウス（ちいかわのおうち）内の編集モード収納から配置できます！",
+      "en": "🏡 You can place this from Edit Mode storage inside Chiikawa's House!",
+      "zh": "🏡 可在自己家（吉伊卡哇的家）室内编辑模式的收纳栏中直接摆放！"
+    },
+    "inv.toast.plant_outdoors_only": {
+      "ko": "마을 잔디밭으로 나가서 심을 수 있어요! 🌱",
+      "ja": "村の芝生に出てから植えられます！🌱",
+      "en": "Head outside to the village lawn to plant this! 🌱",
+      "zh": "走出家门到村庄草坪上就可以种植哦！🌱"
+    },
+    "inv.equip_conflict.message": {
+      "ko": "\"%s\"을 착용하면 \"%s\"이\n해제됩니다. 착용하시겠습니까?",
+      "ja": "「%s」を装備すると「%s」が外れます。\n装備しますか？",
+      "en": "Equipping \"%s\" will unequip \"%s\".\nDo you want to equip it?",
+      "zh": "穿戴“%s”将卸下“%s”。\n确定要穿戴吗？"
+    },
+    "inv.equip_conflict.confirm": {
+      "ko": "확인",
+      "ja": "はい",
+      "en": "Confirm",
+      "zh": "确认"
+    },
+    "hud.cam.hint": {
+      "ko": "드래그: 회전 · 휠/핀치: 줌",
+      "ja": "ドラッグ: 回転 · ホイール/ピンチ: ズーム",
+      "en": "Drag: Orbit · Wheel/Pinch: Zoom",
+      "zh": "拖拽: 旋转 · 滚轮/双指: 缩放"
+    },
+    "hud.cam.save_share": {
+      "ko": "저장/공유",
+      "ja": "保存/共有",
+      "en": "Save/Share",
+      "zh": "保存/分享"
+    },
+    "hud.cam.shutter_tip": {
+      "ko": "사진 촬영",
+      "ja": "写真を撮る",
+      "en": "Take Photo",
+      "zh": "拍照"
+    },
+    "hud.cam.preview_tip": {
+      "ko": "탭하여 사진 저장 또는 공유",
+      "ja": "タップして写真を保存・共有",
+      "en": "Tap to save or share photo",
+      "zh": "点击保存或分享照片"
+    },
+    "hud.cam.enter_tip": {
+      "ko": "카메라 구경 모드",
+      "ja": "カメラ観賞モード",
+      "en": "Camera View Mode",
+      "zh": "相机观赏模式"
+    },
+    "hud.cam.exit_tip": {
+      "ko": "카메라 구경 종료",
+      "ja": "カメラ観賞を終了",
+      "en": "Exit Camera Mode",
+      "zh": "退出相机模式"
+    },
+    "hud.map.tip": {
+      "ko": "마을 지도",
+      "ja": "村の地図",
+      "en": "Village Map",
+      "zh": "村庄地图"
+    },
+    "hud.house_edit.tip": {
+      "ko": "내 집 가구 편집",
+      "ja": "マイハウス家具編集",
+      "en": "Edit Home Furniture",
+      "zh": "编辑室内家具"
+    },
+    "hud.house_edit.catalog_tip": {
+      "ko": "가구 배치 보관함 열기/닫기",
+      "ja": "家具配置ボックスを開く/閉じる",
+      "en": "Toggle Furniture Storage",
+      "zh": "打开/关闭家具收纳栏"
+    },
+    "hud.planting.default": {
+      "ko": "🌱 심을 잔디밭을 클릭하세요",
+      "ja": "🌱 植える芝生をクリックしてください",
+      "en": "🌱 Tap the grass to plant",
+      "zh": "🌱 点击草地进行种植"
+    },
+    "hud.planting.place_fmt": {
+      "ko": "🧱 [%s] (x%d) 배치 · 중앙 광장 밖 빈 땅을 클릭하세요",
+      "ja": "🧱 [%s] (x%d) 配置 · 中央広場の外の空き地をクリック",
+      "en": "🧱 Place [%s] (x%d) · Tap empty ground outside the plaza",
+      "zh": "🧱 摆放 [%s] (x%d) · 点击广场外的空地"
+    },
+    "hud.planting.plant_fmt": {
+      "ko": "🌱 [%s] (x%d) 심기 · 잔디밭/밭을 클릭/탭하세요",
+      "ja": "🌱 [%s] (x%d) 植える · 芝生や畑をクリック/タップ",
+      "en": "🌱 Plant [%s] (x%d) · Tap the grass or farm plot",
+      "zh": "🌱 种植 [%s] (x%d) · 点击草地或农田"
+    },
+    "hud.planting.cancel_btn": {
+      "ko": "✕ 취소",
+      "ja": "✕ キャンセル",
+      "en": "✕ Cancel",
+      "zh": "✕ 取消"
+    },
+    "hud.edit.cancel_tip": {
+      "ko": "저장하지 않고 꾸미기 종료",
+      "ja": "保存せず装飾を終了",
+      "en": "Exit editing without saving",
+      "zh": "不保存并退出装扮"
+    },
+    "hud.edit.save_tip": {
+      "ko": "변경 사항 저장 후 꾸미기 종료",
+      "ja": "変更を保存して装飾を終了",
+      "en": "Save changes and exit editing",
+      "zh": "保存更改并退出装扮"
+    },
+    "hud.edit.ctx_dragging": {
+      "ko": "[%s] 이동 중",
+      "ja": "[%s] 移動中",
+      "en": "Moving [%s]",
+      "zh": "正在移动 [%s]"
+    },
+    "hud.edit.ctx_attach_item": {
+      "ko": "[%s] 빈 칸 탭 (재료 x%d)",
+      "ja": "[%s] 空き枠タップ（素材 x%d）",
+      "en": "[%s] Tap empty tile (Mat x%d)",
+      "zh": "[%s] 点击空地（材料 x%d）"
+    },
+    "hud.edit.ctx_attach_gold": {
+      "ko": "[%s] 빈 칸 탭 (%d G)",
+      "ja": "[%s] 空き枠タップ（%d G）",
+      "en": "[%s] Tap empty tile (%d G)",
+      "zh": "[%s] 点击空地（%d G）"
+    },
+    "hud.edit.ctx_mat": {
+      "ko": "[%s] · 재료 x%d",
+      "ja": "[%s] · 素材 x%d",
+      "en": "[%s] · Mat x%d",
+      "zh": "[%s] · 材料 x%d"
+    },
+    "hud.edit.ctx_gold": {
+      "ko": "[%s] · %d G",
+      "ja": "[%s] · %d G",
+      "en": "[%s] · %d G",
+      "zh": "[%s] · %d G"
+    },
+    "hud.edit.btn_add_tip": {
+      "ko": "추가",
+      "ja": "追加",
+      "en": "Add",
+      "zh": "添加"
+    },
+    "hud.edit.btn_remove_tip": {
+      "ko": "제거",
+      "ja": "削除",
+      "en": "Remove",
+      "zh": "移除"
+    },
+    "hud.edit.btn_rotate_tip": {
+      "ko": "회전",
+      "ja": "回転",
+      "en": "Rotate",
+      "zh": "旋转"
+    },
+    "hud.exam.progress_herbs": {
+      "ko": "· 싱싱한 약초 모으기 (%d / %d개)",
+      "ja": "· 新鮮な薬草を集める (%d / %d個)",
+      "en": "· Collect Fresh Herbs (%d / %d)",
+      "zh": "· 收集新鲜药草 (%d / %d个)"
+    },
+    "hud.exam.progress_weeds": {
+      "ko": "· 마을 잡초 뽑기 (%d / %d포기)",
+      "ja": "· 村の雑草を抜く (%d / %d本)",
+      "en": "· Pull Village Weeds (%d / %d)",
+      "zh": "· 拔除村庄杂草 (%d / %d株)"
+    },
+    "hud.exam.timer_fmt": {
+      "ko": "%.1f초",
+      "ja": "%.1f秒",
+      "en": "%.1fs",
+      "zh": "%.1f秒"
+    },
+    "hud.photo.capture_done": {
+      "ko": "촬영 완료! 좌측 하단 썸네일을 탭해 저장·공유하세요.",
+      "ja": "撮影完了！左下のサムネイルをタップして保存・共有しましょう。",
+      "en": "Photo captured! Tap the bottom-left thumbnail to save or share.",
+      "zh": "拍摄完成！点击左下角缩略图即可保存或分享。"
+    },
+    "hud.photo.no_photo": {
+      "ko": "저장할 촬영 사진이 없어요.",
+      "ja": "保存できる写真がありません。",
+      "en": "No captured photo to save.",
+      "zh": "没有可保存的照片。"
+    },
+    "hud.photo.saved_desktop": {
+      "ko": "사진이 저장되었어요: %s",
+      "ja": "写真を保存しました: %s",
+      "en": "Photo saved: %s",
+      "zh": "照片已保存: %s"
+    },
+    "hud.photo.saved_gallery": {
+      "ko": "사진이 갤러리에 저장되었어요!",
+      "ja": "写真をギャラリーに保存しました！",
+      "en": "Photo saved to gallery!",
+      "zh": "照片已保存到相册！"
+    },
+    "story.badge_chapter": {
+      "ko": "Chapter %d · %s",
+      "ja": "Chapter %d · %s",
+      "en": "Chapter %d · %s",
+      "zh": "Chapter %d · %s"
+    },
+    "story.badge_short": {
+      "ko": "Ch.%d · %s",
+      "ja": "Ch.%d · %s",
+      "en": "Ch.%d · %s",
+      "zh": "Ch.%d · %s"
+    },
+    "story.badge_clear": {
+      "ko": "Ch.%d 클리어",
+      "ja": "Ch.%d クリア",
+      "en": "Ch.%d Clear",
+      "zh": "Ch.%d 通关"
+    },
+    "story.badge_grand_ending": {
+      "ko": "Grand Ending",
+      "ja": "Grand Ending",
+      "en": "Grand Ending",
+      "zh": "Grand Ending"
+    },
+    "story.badge_surprise": {
+      "ko": "돌발 이벤트",
+      "ja": "突発イベント",
+      "en": "Surprise Event",
+      "zh": "突发事件"
+    },
+    "story.report_npc_hint": {
+      "ko": "보고 NPC: %s",
+      "ja": "報告NPC: %s",
+      "en": "Report to: %s",
+      "zh": "汇报NPC: %s"
+    },
+    "story.quest_npc_hint": {
+      "ko": "의뢰 NPC: %s",
+      "ja": "依頼NPC: %s",
+      "en": "Quest NPC: %s",
+      "zh": "委托NPC: %s"
+    },
+    "story.new_quest_npc": {
+      "ko": "새 의뢰: %s",
+      "ja": "新しい依頼: %s",
+      "en": "New Quest: %s",
+      "zh": "新委托: %s"
+    },
+    "story.report_action": {
+      "ko": "%s에게 완료 보고",
+      "ja": "%sに完了報告",
+      "en": "Report to %s",
+      "zh": "向%s汇报完成"
+    },
+    "story.report_label": {
+      "ko": "%s에게 의뢰 완료 보고하기",
+      "ja": "%sに依頼完了を報告する",
+      "en": "Report quest completion to %s",
+      "zh": "向%s汇报委托完成"
+    },
+    "story.all_goals_done": {
+      "ko": "모든 목표 달성!",
+      "ja": "すべての目標を達成！",
+      "en": "All goals complete!",
+      "zh": "全部目标已达成！"
+    },
+    "story.fallback_remaining": {
+      "ko": "지금 남은 의뢰 목표는 [%s] 쪽이야! 조금만 더 힘내 보자!",
+      "ja": "残りの依頼目標は［%s］だよ！あともう少し頑張ろう！",
+      "en": "The remaining quest goal is [%s]! Let's keep it up!",
+      "zh": "剩下的委托目标是［%s］哦！再加把劲吧！"
+    },
+    "story.toast.replay_done": {
+      "ko": "Chapter %d 다시 보기를 완료했어요!",
+      "ja": "Chapter %d の再視聴を完了しました！",
+      "en": "Finished replaying Chapter %d!",
+      "zh": "已完成 Chapter %d 剧情回顾！"
+    },
+    "story.toast.active_goal": {
+      "ko": "진행 중 목표: %s",
+      "ja": "進行中の目標: %s",
+      "en": "Active Goal: %s",
+      "zh": "进行中目标: %s"
+    },
+    "story.toast.quest_started": {
+      "ko": "Ch.%d 퀘스트 시작!",
+      "ja": "Ch.%d クエスト開始！",
+      "en": "Ch.%d Quests Started!",
+      "zh": "Ch.%d 任务开始！"
+    },
+    "story.toast.zone_unlocked": {
+      "ko": "구역 개방: %s",
+      "ja": "エリア解放: %s",
+      "en": "Area Unlocked: %s",
+      "zh": "区域开放: %s"
+    },
+    "story.toast.friend_joined": {
+      "ko": "친구 합류: %s",
+      "ja": "ともだち合流: %s",
+      "en": "Friend Joined: %s",
+      "zh": "好友加入: %s"
+    },
+    "story.toast.quest_done": {
+      "ko": "퀘스트 완료: %s",
+      "ja": "クエスト完了: %s",
+      "en": "Quest Complete: %s",
+      "zh": "任务完成: %s"
+    },
+    "story.toast.report_ready": {
+      "ko": "Ch.%d 목표 완료! %s에게 보고해 주세요!",
+      "ja": "Ch.%d の目標完了！%sに報告しよう！",
+      "en": "Ch.%d goals complete! Report back to %s!",
+      "zh": "Ch.%d 目标完成！快去向%s汇报吧！"
+    },
+    "story.toast.build_unlocked_one": {
+      "ko": "선행 퀘스트 모두 완료! 이제 %s 건축이 해금되었어요!",
+      "ja": "前提クエストすべて完了！%sの建築が解放されました！",
+      "en": "All prerequisite quests complete! Building %s is now unlocked!",
+      "zh": "前置任务全部完成！现在已解锁%s的建造！"
+    },
+    "story.toast.build_unlocked_many": {
+      "ko": "선행 퀘스트 모두 완료! 이제 %s 공사가 함께 시작되었어요!",
+      "ja": "前提クエストすべて完了！%sの工事が一緒に始まりました！",
+      "en": "All prerequisite quests complete! Construction for %s has begun!",
+      "zh": "前置任务全部完成！%s的工程已一同开工！"
+    },
+    "story.toast.surprise_bonus": {
+      "ko": "돌발 보너스: %s",
+      "ja": "突発ボーナス: %s",
+      "en": "Surprise Bonus: %s",
+      "zh": "突发奖励: %s"
+    },
+    "story.toast.item_one": {
+      "ko": "%s 1개",
+      "ja": "%s 1個",
+      "en": "%s ×1",
+      "zh": "%s 1个"
+    },
+    "story.toast.chapter_complete": {
+      "ko": "Chapter %d 완료! %s",
+      "ja": "Chapter %d 完了！%s",
+      "en": "Chapter %d Complete! %s",
+      "zh": "Chapter %d 完成！%s"
+    },
+    "story.toast.friend_unlocked": {
+      "ko": "친구 해금: %s!",
+      "ja": "ともだち解放: %s！",
+      "en": "Friend Unlocked: %s!",
+      "zh": "解锁好友: %s！"
+    },
+    "story.house_lock.default": {
+      "ko": "먼저 관련 스토리 퀘스트를 모두 완료해 주세요!",
+      "ja": "先に関連するストーリークエストをすべて完了してください！",
+      "en": "Please complete all related story quests first!",
+      "zh": "请先完成所有相关的剧情任务！"
+    },
+    "story.house_lock.not_started": {
+      "ko": "아직 건축할 수 없어요! Chapter %d (%s)를 시작하고 퀘스트를 모두 완료해 주세요.",
+      "ja": "まだ建築できません！Chapter %d（%s）を始めてクエストをすべて完了してください。",
+      "en": "Cannot build yet! Start Chapter %d (%s) and complete all its quests.",
+      "zh": "还不能建造哦！请开始 Chapter %d（%s）并完成所有任务。"
+    },
+    "story.house_lock.prereqs": {
+      "ko": "Ch.%d 선행 퀘스트를 모두 완료해야 건축할 수 있어요! (남은 목표: %s)",
+      "ja": "Ch.%d の前提クエストをすべて完了すると建築できます！（残り目標: %s）",
+      "en": "Complete all Ch.%d prerequisite quests to build! (Remaining: %s)",
+      "zh": "完成 Ch.%d 所有前置任务后才能建造！（剩余目标: %s）"
+    },
+    "story.house_lock.ready": {
+      "ko": "이제 집을 완공할 수 있어요!",
+      "ja": "もうおうちを完成させられますよ！",
+      "en": "You can finish building the house now!",
+      "zh": "现在可以建成房屋啦！"
+    },
+    "story.commission.default_check": {
+      "ko": "의뢰 확인하기",
+      "ja": "依頼を確認する",
+      "en": "Check Request",
+      "zh": "查看委托"
+    },
+    "story.commission.default_accept": {
+      "ko": "Ch.%d 의뢰 듣기",
+      "ja": "Ch.%d の依頼を聞く",
+      "en": "Hear Ch.%d Request",
+      "zh": "听取 Ch.%d 委托"
+    },
+    "story.commission.default_progress": {
+      "ko": "의뢰 진행 확인하기",
+      "ja": "依頼の進行を確認する",
+      "en": "Check Quest Progress",
+      "zh": "查看委托进度"
+    },
+    "story.commission.default_report": {
+      "ko": "의뢰 완료 보고하기",
+      "ja": "依頼完了を報告する",
+      "en": "Report Quest Complete",
+      "zh": "汇报委托完成"
+    },
+    "dialogue.daily_fallback": {
+      "ko": "오늘도 마을이 평화롭고 포근하네! 치이카와랑 이야기 나누니까 즐거워 ♪",
+      "ja": "今日も村が平和であたたかいね！ちいかわとおしゃべりできて楽しいよ ♪",
+      "en": "The village is so peaceful and cozy today! Chatting with Chiikawa is so much fun ♪",
+      "zh": "今天的村子也很和平温馨呢！和吉伊卡哇聊天真开心 ♪"
+    },
+    "gauge.tap": {
+      "ko": "톡!",
+      "ja": "ポン！",
+      "en": "Tap!",
+      "zh": "点！"
+    },
+    "gauge.pop": {
+      "ko": "쏙!",
+      "ja": "スポッ！",
+      "en": "Pop!",
+      "zh": "拔！"
+    },
+    "gauge.pop_done": {
+      "ko": "쏙! ♪",
+      "ja": "スポッ！♪",
+      "en": "Pop! ♪",
+      "zh": "拔出！♪"
+    },
+    "time.days_hours": {
+      "ko": "%d일 %d시간",
+      "ja": "%d日%d時間",
+      "en": "%dd %dh",
+      "zh": "%d天%d小时"
+    },
+    "time.days": {
+      "ko": "%d일",
+      "ja": "%d日",
+      "en": "%dd",
+      "zh": "%d天"
+    },
+    "time.hours_mins": {
+      "ko": "%d시간 %d분",
+      "ja": "%d時間%d分",
+      "en": "%dh %dm",
+      "zh": "%d小时%d分"
+    },
+    "time.hours": {
+      "ko": "%d시간",
+      "ja": "%d時間",
+      "en": "%dh",
+      "zh": "%d小时"
+    },
+    "time.mins_secs": {
+      "ko": "%d분 %d초",
+      "ja": "%d分%d秒",
+      "en": "%dm %ds",
+      "zh": "%d分%d秒"
+    },
+    "time.mins": {
+      "ko": "%d분",
+      "ja": "%d分",
+      "en": "%dm",
+      "zh": "%d分"
+    },
+    "time.secs": {
+      "ko": "%d초",
+      "ja": "%d秒",
+      "en": "%ds",
+      "zh": "%d秒"
+    },
+    "crop.name.herb": {
+      "ko": "약초",
+      "ja": "薬草",
+      "en": "Herb",
+      "zh": "药草"
+    },
+    "crop.name.turnip": {
+      "ko": "순무",
+      "ja": "カブ",
+      "en": "Turnip",
+      "zh": "芜菁"
+    },
+    "crop.name.carrot": {
+      "ko": "당근",
+      "ja": "ニンジン",
+      "en": "Carrot",
+      "zh": "胡萝卜"
+    },
+    "crop.name.strawberry": {
+      "ko": "딸기",
+      "ja": "いちご",
+      "en": "Strawberry",
+      "zh": "草莓"
+    },
+    "crop.name.cabbage": {
+      "ko": "양배추",
+      "ja": "キャベツ",
+      "en": "Cabbage",
+      "zh": "卷心菜"
+    },
+    "crop.name.tree": {
+      "ko": "나무 묘목",
+      "ja": "木の苗",
+      "en": "Tree Sapling",
+      "zh": "树苗"
+    },
+    "crop.name.default": {
+      "ko": "작물",
+      "ja": "作物",
+      "en": "Crop",
+      "zh": "作物"
+    },
+    "farm.card.growing_stage": {
+      "ko": "%s · %d%% · %s 남음",
+      "ja": "%s · %d%% · 残り%s",
+      "en": "%s · %d%% · %s left",
+      "zh": "%s · %d%% · 剩余%s"
+    },
+    "farm.card.growing_simple": {
+      "ko": "성장 %d%% · %s 남음",
+      "ja": "成長 %d%% · 残り%s",
+      "en": "Growth %d%% · %s left",
+      "zh": "生长 %d%% · 剩余%s"
+    },
+    "farm.card.ready_title": {
+      "ko": "✨ %s · 수확 가능",
+      "ja": "✨ %s · 収穫可能",
+      "en": "✨ %s · Ready",
+      "zh": "✨ %s · 可收获"
+    },
+    "farm.card.ready_grace": {
+      "ko": "수확 여유 %s",
+      "ja": "収穫猶予 %s",
+      "en": "Harvest window %s",
+      "zh": "收获期限 %s"
+    },
+    "farm.card.withered_title": {
+      "ko": "🍂 %s · 시듦",
+      "ja": "🍂 %s · 枯れた",
+      "en": "🍂 %s · Withered",
+      "zh": "🍂 %s · 已枯萎"
+    },
+    "farm.card.withered_hint": {
+      "ko": "시듦 · 뽑아 치우기",
+      "ja": "枯れた · 抜いて片付ける",
+      "en": "Withered · Pull & clear",
+      "zh": "已枯萎 · 拔除清理"
+    },
+    "farm.card.moisture": {
+      "ko": "💧 수분감 %d%%",
+      "ja": "💧 水分 %d%%",
+      "en": "💧 Moisture %d%%",
+      "zh": "💧 水分 %d%%"
+    },
+    "farm.action.plant_seed": {
+      "ko": "%s 심기 (x%d)",
+      "ja": "%sを植える (x%d)",
+      "en": "Plant %s (x%d)",
+      "zh": "种植%s (x%d)"
+    },
+    "farm.action.plant_seed_open": {
+      "ko": "씨앗 심기",
+      "ja": "種を植える",
+      "en": "Plant Seed",
+      "zh": "播种"
+    },
+    "farm.action.water": {
+      "ko": "물 주기",
+      "ja": "水をあげる",
+      "en": "Water",
+      "zh": "浇水"
+    },
+    "farm.action.harvest": {
+      "ko": "수확하기",
+      "ja": "収穫する",
+      "en": "Harvest",
+      "zh": "收获"
+    },
+    "farm.action.clear_withered": {
+      "ko": "시든 작물 뽑기",
+      "ja": "枯れた作物を抜く",
+      "en": "Clear Withered",
+      "zh": "拔除枯萎作物"
+    },
+    "farm.tag.info": {
+      "ko": "텃밭 안내",
+      "ja": "畑の案内",
+      "en": "Farm Notice",
+      "zh": "农田提示"
+    },
+    "farm.tag.cant_plant": {
+      "ko": "텃밭 심기 불가",
+      "ja": "植えられません",
+      "en": "Cannot Plant",
+      "zh": "无法种植"
+    },
+    "farm.msg.no_seeds": {
+      "ko": "인벤토리에 심을 수 있는 씨앗이 없어요!\n마을 씨앗 상점에서 씨앗을 구매한 뒤 빈 밭 블럭을 눌러 심어 보세요.",
+      "ja": "かばんに植えられるたねがありません！\n村のたねショップでたねを買ってから空き畑をタップして植えてみよう。",
+      "en": "You have no plantable seeds in your bag!\nBuy seeds at the Seed Shop, then tap an empty farm plot to plant.",
+      "zh": "背包里没有可种植的种子！\n请在村庄种子店购买种子后，点击空农田块进行种植。"
+    },
+    "farm.toast.harvest_done": {
+      "ko": "[%s] x%d 수확 완료! (+%d G)",
+      "ja": "[%s] x%d 収穫完了！（+%d G）",
+      "en": "Harvested [%s] x%d! (+%d G)",
+      "zh": "已收获[%s] x%d！（+%d G）"
+    },
+    "farm.toast.bag_full": {
+      "ko": "가방이 가득 차서 수확할 수 없어요! 빈칸을 만든 뒤 다시 수확해 주세요.",
+      "ja": "かばんがいっぱいで収穫できません！空きを作ってからもう一度収穫してね。",
+      "en": "Your bag is full! Make some room before harvesting.",
+      "zh": "背包已满，无法收获！请先腾出空位后再来收获。"
+    },
+    "farm.emote.harvest": {
+      "ko": "쏙! 수확 ♪",
+      "ja": "すぽっ！収穫 ♪",
+      "en": "Pop! Harvest ♪",
+      "zh": "咻！收获 ♪"
+    },
+    "license.benefit_with_mult": {
+      "ko": "%s (현재 제초 보수 배율 x%.2f)",
+      "ja": "%s（現在の草むしり報酬倍率 x%.2f）",
+      "en": "%s (Current weeding pay x%.2f)",
+      "zh": "%s（当前除草报酬倍率 x%.2f）"
+    },
+    "license.benefit.grade_0": {
+      "ko": "기본 제초 보수 (+0%) · 자격증 취득 시 제초 보수가 증가해요!",
+      "ja": "基本草むしり報酬 (+0%) · 資格取得で報酬がアップします！",
+      "en": "Base weeding pay (+0%) · Earn a license to boost weeding pay!",
+      "zh": "基础除草报酬 (+0%) · 取得资格证可提高除草报酬！"
+    },
+    "license.benefit.grade_5": {
+      "ko": "제초 보수 +20% · 기본 제초 아르바이트 자격증",
+      "ja": "草むしり報酬 +20% · 基本草むしりアルバイト資格",
+      "en": "Weeding pay +20% · Basic weeding job license",
+      "zh": "除草报酬 +20% · 基础除草打工资格证"
+    },
+    "license.benefit.grade_4": {
+      "ko": "제초 보수 +40% · 성실 제초 일감 수당 우대",
+      "ja": "草むしり報酬 +40% · 誠実草むしり手当優遇",
+      "en": "Weeding pay +40% · Diligent weeding bonus pay",
+      "zh": "除草报酬 +40% · 勤勉除草工作津贴优待"
+    },
+    "license.benefit.grade_3": {
+      "ko": "제초 보수 +65% · 베테랑 제초 수당 및 고급 일감 혜택",
+      "ja": "草むしり報酬 +65% · ベテラン手当＆上級仕事特典",
+      "en": "Weeding pay +65% · Veteran pay & advanced job perks",
+      "zh": "除草报酬 +65% · 资深除草津贴与高级工作福利"
+    },
+    "license.benefit.grade_2": {
+      "ko": "제초 보수 +95% · 숙련 제초 전문가 특별 수당",
+      "ja": "草むしり報酬 +95% · 熟練草むしり専門家特別手当",
+      "en": "Weeding pay +95% · Skilled weeding specialist bonus",
+      "zh": "除草报酬 +95% · 熟练除草专家特别津贴"
+    },
+    "license.benefit.grade_1": {
+      "ko": "제초 보수 +130% · 최고 등급 마스터 수당 적용",
+      "ja": "草むしり報酬 +130% · 最高等級マスター手当適用",
+      "en": "Weeding pay +130% · Top master-grade pay applied",
+      "zh": "除草报酬 +130% · 适用最高级大师津贴"
+    },
+    "license.mission_title.grade_5": {
+      "ko": "시간제한 마을 제초",
+      "ja": "時間制限 村の草むしり",
+      "en": "Timed Village Weeding",
+      "zh": "限时村庄除草"
+    },
+    "license.mission_title.grade_4": {
+      "ko": "시간제한 약초 채집",
+      "ja": "時間制限 薬草採集",
+      "en": "Timed Herb Gathering",
+      "zh": "限时草药采集"
+    },
+    "license.mission_title.grade_3": {
+      "ko": "시간제한 마을 제초",
+      "ja": "時間制限 村の草むしり",
+      "en": "Timed Village Weeding",
+      "zh": "限时村庄除草"
+    },
+    "license.mission_title.grade_2": {
+      "ko": "고속 약초 채집",
+      "ja": "高速 薬草採集",
+      "en": "Speed Herb Gathering",
+      "zh": "极速草药采集"
+    },
+    "license.mission_title.grade_1": {
+      "ko": "마스터 마을 제초",
+      "ja": "マスター 村の草むしり",
+      "en": "Master Village Weeding",
+      "zh": "大师村庄除草"
+    },
+    "license.mission_desc.grade_5": {
+      "ko": "50초 안에 마을 잡초 2포기 뽑기",
+      "ja": "50秒以内に村の雑草を2本抜く",
+      "en": "Pull 2 village weeds within 50s",
+      "zh": "50秒内拔除2株村庄杂草"
+    },
+    "license.mission_desc.grade_4": {
+      "ko": "45초 안에 싱싱한 약초 3개 모으기",
+      "ja": "45秒以内に新鮮な薬草を3個集める",
+      "en": "Collect 3 Fresh Herbs within 45s",
+      "zh": "45秒内收集3株新鲜药草"
+    },
+    "license.mission_desc.grade_3": {
+      "ko": "40초 안에 마을 잡초 4포기 뽑기",
+      "ja": "40秒以内に村の雑草を4本抜く",
+      "en": "Pull 4 village weeds within 40s",
+      "zh": "40秒内拔除4株村庄杂草"
+    },
+    "license.mission_desc.grade_2": {
+      "ko": "35초 안에 싱싱한 약초 5개 모으기",
+      "ja": "35秒以内に新鮮な薬草を5個集める",
+      "en": "Collect 5 Fresh Herbs within 35s",
+      "zh": "35秒内收集5株新鲜药草"
+    },
+    "license.mission_desc.grade_1": {
+      "ko": "30초 안에 마을 잡초 6포기 뽑기",
+      "ja": "30秒以内に村の雑草を6本抜く",
+      "en": "Pull 6 village weeds within 30s",
+      "zh": "30秒内拔除6株村庄杂草"
+    },
+    "license.tier_pill": {
+      "ko": "%d급%s\n%d G",
+      "ja": "%d級%s\n%d G",
+      "en": "Lv.%d%s\n%d G",
+      "zh": "%d级%s\n%d G"
+    },
+    "license.max_title": {
+      "ko": "최고 등급(제초 검정 1급) 달성!",
+      "ja": "最高等級（草むしり検定1級）達成！",
+      "en": "Top Rank (Weeding Grade 1) Achieved!",
+      "zh": "已达成最高等级（除草检定1级）！"
+    },
+    "license.max_line_1": {
+      "ko": "축하해요! 모든 제초 검정 등급을 정복했어요.",
+      "ja": "おめでとう！すべての草むしり検定等級を制覇しました。",
+      "en": "Congratulations! You've conquered every Weeding License grade.",
+      "zh": "恭喜！您已征服所有除草检定等级。"
+    },
+    "license.max_line_2": {
+      "ko": "마을과 밭에서 제초할 때마다 최고 보수 배율(x2.30)이 영구 적용돼요.",
+      "ja": "村や畑で草むしりをするたび最高報酬倍率（x2.30）が永続適用されます。",
+      "en": "The maximum weeding pay multiplier (x2.30) permanently applies everywhere.",
+      "zh": "在村子和农田除草时将永久适用最高报酬倍率（x2.30）。"
+    },
+    "license.next_first": {
+      "ko": "첫 도전: 제초 검정 5급 시험",
+      "ja": "初挑戦: 草むしり検定5級 試験",
+      "en": "First Challenge: Weeding Grade 5 Exam",
+      "zh": "初次挑战：除草检定 5级 考试"
+    },
+    "license.next_upgrade": {
+      "ko": "다음 승급: 제초 검정 %d급",
+      "ja": "次の昇格: 草むしり検定%d級",
+      "en": "Next Promotion: Weeding Grade %d",
+      "zh": "下次晋级：除草检定 %d级"
+    },
+    "license.gold_ok": {
+      "ko": "충족",
+      "ja": "達成",
+      "en": "Met",
+      "zh": "已满足"
+    },
+    "license.gold_short": {
+      "ko": "부족",
+      "ja": "不足",
+      "en": "Short",
+      "zh": "不足"
+    },
+    "license.book_owned": {
+      "ko": "보유 중",
+      "ja": "所持中",
+      "en": "Owned",
+      "zh": "已持有"
+    },
+    "license.book_missing": {
+      "ko": "미보유 · 일반 상점 110 G",
+      "ja": "未所持 · よろず屋 110 G",
+      "en": "Not owned · General Shop 110 G",
+      "zh": "未持有 · 杂货店 110 G"
+    },
+    "license.cond.book_req": {
+      "ko": "· 참고서 조건: 제초 검정 참고서 (%s)",
+      "ja": "· 参考書条件: 草むしり検定の参考書（%s）",
+      "en": "· Study Guide: Weeding Study Guide (%s)",
+      "zh": "· 参考书条件：除草检定参考书（%s）"
+    },
+    "license.cond.book_none": {
+      "ko": "· 참고서 조건: 없음 (바로 응시 가능)",
+      "ja": "· 参考書条件: なし（すぐ受験可能）",
+      "en": "· Study Guide: None (Ready to take)",
+      "zh": "· 参考书条件：无（可直接报考）"
+    },
+    "license.cond.mode": {
+      "ko": "· 시험 방식: %s (제한 %d초 · 난이도 %s)",
+      "ja": "· 試験形式: %s（制限%d秒 · 難易度 %s）",
+      "en": "· Exam Mode: %s (Limit %ds · Diff %s)",
+      "zh": "· 考试方式：%s（限时%d秒 · 难度 %s）"
+    },
+    "license.cond.quest": {
+      "ko": "· 시험 퀘스트: %s",
+      "ja": "· 試験クエスト: %s",
+      "en": "· Exam Objective: %s",
+      "zh": "· 考试任务：%s"
+    },
+    "license.cond.fee": {
+      "ko": "· 응시료: %d G (%s · 보유 %d G)",
+      "ja": "· 受験料: %d G（%s · 所持 %d G）",
+      "en": "· Entry Fee: %d G (%s · Owned %d G)",
+      "zh": "· 报名费：%d G（%s · 持有 %d G）"
+    },
+    "license.cond.perk": {
+      "ko": "· 합격 혜택: %s (합격 보너스 +%d G)",
+      "ja": "· 合格特典: %s（合格ボーナス +%d G）",
+      "en": "· Pass Reward: %s (Pass Bonus +%d G)",
+      "zh": "· 合格福利：%s（合格奖金 +%d G）"
+    },
+    "license.btn.in_progress": {
+      "ko": "시험 진행 중 (%d/%d)",
+      "ja": "試験進行中 (%d/%d)",
+      "en": "Exam Active (%d/%d)",
+      "zh": "考试进行中 (%d/%d)"
+    },
+    "license.req.invalid_grade": {
+      "ko": "올바른 제초 시험 등급이 아니에요.",
+      "ja": "正しい草むしり検定等級ではありません。",
+      "en": "Invalid weeding exam grade.",
+      "zh": "无效的除草考试等级。"
+    },
+    "license.req.already_active": {
+      "ko": "이미 시간제한 제초 검정 시험이 진행 중이에요! 먼저 현재 시험을 완료해 주세요.",
+      "ja": "すでに時間制限の草むしり検定が進行中です！先に現在の試験を終えてください。",
+      "en": "A timed weeding exam is already active! Finish it first.",
+      "zh": "当前已有进行中的限时除草考试！请先完成当前考试。"
+    },
+    "license.req.need_prereq": {
+      "ko": "먼저 제초 검정 %d급을 취득해야 %s에 도전할 수 있어요!",
+      "ja": "先に草むしり検定%d級を取得してから%sに挑戦できます！",
+      "en": "Earn Weeding Grade %d first before attempting %s!",
+      "zh": "请先取得除草检定%d级，再挑战%s！"
+    },
+    "license.req.need_book": {
+      "ko": "%s 응시에는 [제초 검정 참고서]가 필요해요! (일반 상점에서 구매 가능)",
+      "ja": "%sの受験には［草むしり検定の参考書］が必要です！（よろず屋で購入可能）",
+      "en": "[Weeding Study Guide] is required for %s! (Available at General Shop)",
+      "zh": "报考%s需要［除草检定参考书］！（可在杂货店购买）"
+    },
+    "license.req.need_gold": {
+      "ko": "골드가 부족해 시험에 응시할 수 없어요! (%s 응시료: %d G / 보유: %d G)",
+      "ja": "ゴールドが足りず受験できません！（%s 受験料: %d G / 所持: %d G）",
+      "en": "Not enough gold for the exam! (%s Fee: %d G / Owned: %d G)",
+      "zh": "金币不足，无法报考！（%s 报名费：%d G / 持有：%d G）"
+    },
+    "license.board.open": {
+      "ko": "📋 제초 검정 접수대\n(5급 응시 가능)",
+      "ja": "📋 草むしり検定 受付台\n（5級受験可能）",
+      "en": "📋 Weeding Exam Board\n(Grade 5 Available)",
+      "zh": "📋 除草检定报名处\n（可报考5级）"
+    },
+    "license.board.owned": {
+      "ko": "📋 제초 검정 접수대\n(보유: %d급)",
+      "ja": "📋 草むしり検定 受付台\n（所持: %d級）",
+      "en": "📋 Weeding Exam Board\n(Rank: Lv.%d)",
+      "zh": "📋 除草检定报名处\n（持有：%d级）"
+    },
+    "mine.mineral.rock": {
+      "ko": "바위",
+      "ja": "岩",
+      "en": "Rock",
+      "zh": "岩石"
+    },
+    "mine.mineral.crystal": {
+      "ko": "수정",
+      "ja": "水晶",
+      "en": "Crystal",
+      "zh": "水晶"
+    },
+    "mine.mineral.ore": {
+      "ko": "광석",
+      "ja": "鉱石",
+      "en": "Ore",
+      "zh": "矿石"
+    },
+    "mine.mineral.generic": {
+      "ko": "광물",
+      "ja": "鉱物",
+      "en": "Mineral",
+      "zh": "矿物"
+    },
+    "mine.ore.gold": {
+      "ko": "황금 광석",
+      "ja": "黄金鉱石",
+      "en": "Gold Ore",
+      "zh": "黄金矿石"
+    },
+    "mine.ore.rose_quartz": {
+      "ko": "장미 석영",
+      "ja": "ローズクォーツ",
+      "en": "Rose Quartz",
+      "zh": "粉晶矿脉"
+    },
+    "mine.ore.sky_crystal": {
+      "ko": "하늘 수정 광맥",
+      "ja": "空色水晶鉱脈",
+      "en": "Sky Crystal Vein",
+      "zh": "天蓝水晶矿脉"
+    },
+    "mine.ore.mint_emerald": {
+      "ko": "민트 에메랄드",
+      "ja": "ミントエメラルド",
+      "en": "Mint Emerald",
+      "zh": "薄荷祖母绿"
+    },
+    "mine.ore.sparkling_rock": {
+      "ko": "반짝 광석 바위",
+      "ja": "きらめく鉱石岩",
+      "en": "Sparkling Ore Rock",
+      "zh": "闪亮矿石岩"
+    },
+    "bundle.tap_pickup": {
+      "ko": "✋ %s x%d (터치해서 줍기)",
+      "ja": "✋ %s x%d（タップで拾う）",
+      "en": "✋ %s x%d (Tap to pick up)",
+      "zh": "✋ %s x%d（点击拾取）"
+    },
+    "travel.return_tag": {
+      "ko": "마을 복귀",
+      "ja": "村へ戻る",
+      "en": "Return to Village",
+      "zh": "返回村庄"
+    },
+    "travel.return_prompt": {
+      "ko": "마을로 돌아갈까?",
+      "ja": "村へ戻ろうか？",
+      "en": "Return to the village?",
+      "zh": "要返回村子吗？"
+    },
+    "travel.lock_tag": {
+      "ko": "구역 잠금 안내",
+      "ja": "エリアロック案内",
+      "en": "Area Locked",
+      "zh": "区域未开放"
+    },
+    "travel.lock_msg": {
+      "ko": "아직 들어갈 수 없는 구역이에요.\n%s",
+      "ja": "まだ入れないエリアです。\n%s",
+      "en": "You cannot enter this area yet.\n%s",
+      "zh": "暂时还不能进入该区域。\n%s"
+    },
+    "travel.confirm_ok": {
+      "ko": "확인",
+      "ja": "確認",
+      "en": "OK",
+      "zh": "确定"
+    },
+    "house.owner_house": {
+      "ko": "%s의 집",
+      "ja": "%sのおうち",
+      "en": "%s's House",
+      "zh": "%s的家"
+    },
+    "house.indoor_subtitle": {
+      "ko": "아늑한 실내 공간",
+      "ja": "居心地のよい室内",
+      "en": "Cozy Indoor Space",
+      "zh": "温馨的室内空间"
+    },
+    "shop.intro.tag.general": {
+      "ko": "북쪽 시장 · 일반 상점",
+      "ja": "北の市場 · よろず屋",
+      "en": "North Market · General Shop",
+      "zh": "北侧集市 · 杂货店"
+    },
+    "shop.intro.tag.clothing": {
+      "ko": "북쪽 시장 · 옷가게",
+      "ja": "北の市場 · お洋服屋",
+      "en": "North Market · Outfit Shop",
+      "zh": "北侧集市 · 服装店"
+    },
+    "shop.intro.tag.landscaping": {
+      "ko": "북쪽 시장 · 조경 · 가구 상점",
+      "ja": "北の市場 · 造園・家具ショップ",
+      "en": "North Market · Decor & Furniture",
+      "zh": "北侧集市 · 园艺·家具店"
+    },
+    "shop.intro.tag.seed": {
+      "ko": "북쪽 시장 · 씨앗 상점",
+      "ja": "北の市場 · たねショップ",
+      "en": "North Market · Seed Shop",
+      "zh": "北侧集市 · 种子店"
+    },
+    "shop.intro.tag.badge": {
+      "ko": "북쪽 시장 · 토벌 증표 교환소",
+      "ja": "北の市場 · 討伐証交換所",
+      "en": "North Market · Badge Exchange",
+      "zh": "北侧集市 · 讨伐证兑换处"
+    },
+    "shop.intro.text.general": {
+      "ko": "어서 오세요! 간식과 도구를 구매하시겠어요, 아니면 가방 속 물건을 판매하시겠어요?",
+      "ja": "いらっしゃいませ！おやつや道具を買いますか？それともかばんの物を売りますか？",
+      "en": "Welcome! Would you like to buy snacks & tools, or sell items from your bag?",
+      "zh": "欢迎光临！您想购买零食和工具，还是出售背包里的物品呢？"
+    },
+    "shop.intro.text.clothing": {
+      "ko": "어서 오세요! 예쁜 의상과 모자를 둘러보시겠어요, 아니면 가방 속 물건을 판매하시겠어요?",
+      "ja": "いらっしゃいませ！かわいい衣装や帽子を見ますか？それともかばんの物を売りますか？",
+      "en": "Welcome! Would you like to browse cute outfits & hats, or sell items from your bag?",
+      "zh": "欢迎光临！您想看看可爱的服装和帽子，还是出售背包里的物品呢？"
+    },
+    "shop.intro.text.landscaping": {
+      "ko": "어서 오세요! 마을 조경과 가구를 구매하시겠어요, 아니면 가방 속 물건을 판매하시겠어요?",
+      "ja": "いらっしゃいませ！村の造園アイテムや家具を買いますか？それともかばんの物を売りますか？",
+      "en": "Welcome! Would you like to buy village decor & furniture, or sell items from your bag?",
+      "zh": "欢迎光临！您想购买村庄园艺和家具，还是出售背包里的物品呢？"
+    },
+    "shop.intro.text.seed": {
+      "ko": "어서 오세요! 싱싱한 씨앗과 들꽃을 구매하시겠어요, 아니면 가방 속 물건을 판매하시겠어요?",
+      "ja": "いらっしゃいませ！新鮮なたねや野花を買いますか？それともかばんの物を売りますか？",
+      "en": "Welcome! Would you like to buy fresh seeds & wildflowers, or sell items from your bag?",
+      "zh": "欢迎光临！您想购买新鲜种子和野花，还是出售背包里的物品呢？"
+    },
+    "shop.intro.text.badge": {
+      "ko": "어서 오세요! 토벌 증표로 보상을 교환하시겠어요, 아니면 가방 속 물건을 판매하시겠어요?",
+      "ja": "いらっしゃいませ！討伐証で報酬と交換しますか？それともかばんの物を売りますか？",
+      "en": "Welcome! Would you like to trade Subjugation Badges for rewards, or sell items from your bag?",
+      "zh": "欢迎光临！您想用讨伐证兑换奖励，还是出售背包里的物品呢？"
+    },
+    "shop.slot.owned": {
+      "ko": "보유",
+      "ja": "所持",
+      "en": "Owned",
+      "zh": "已拥有"
+    },
+    "shop.slot.badge_cost": {
+      "ko": "증표%d",
+      "ja": "証%d",
+      "en": "B×%d",
+      "zh": "证%d"
+    },
+    "shop.slot.equipped": {
+      "ko": "장착중",
+      "ja": "装備中",
+      "en": "Eqpd",
+      "zh": "已装"
+    },
+    "shop.slot.cant_sell": {
+      "ko": "판매불가",
+      "ja": "売却不可",
+      "en": "No Sell",
+      "zh": "不可卖"
+    },
+    "shop.detail.select_buy": {
+      "ko": "상품을 선택해 주세요",
+      "ja": "商品を選んでください",
+      "en": "Select an item",
+      "zh": "请选择商品"
+    },
+    "shop.detail.select_sell": {
+      "ko": "판매할 아이템을 선택해 주세요",
+      "ja": "売却するアイテムを選んでください",
+      "en": "Select an item to sell",
+      "zh": "请选择要出售的物品"
+    },
+    "shop.detail.sell_any_hint": {
+      "ko": "상점 종류와 관계없이 가방 속 판매 가능 품목을 매입해요.",
+      "ja": "お店の種類に関係なく、かばんの売却可能アイテムを買い取ります。",
+      "en": "Any shop will buy sellable items from your bag.",
+      "zh": "无论哪家商店都可以收购背包中的可出售物品。"
+    },
+    "shop.detail.meta_badge": {
+      "ko": "필요 증표 %d개  ·  보유 x%d",
+      "ja": "必要討伐証 %d個  ·  所持 x%d",
+      "en": "Cost: %d Badges  ·  Owned x%d",
+      "zh": "需要讨伐证 %d个  ·  持有 x%d"
+    },
+    "shop.detail.meta_price": {
+      "ko": "가격 %d G  ·  보유 x%d",
+      "ja": "価格 %d G  ·  所持 x%d",
+      "en": "Price %d G  ·  Owned x%d",
+      "zh": "价格 %d G  ·  持有 x%d"
+    },
+    "shop.detail.meta_equipped_block": {
+      "ko": "보유 x%d  ·  장착 중 판매 불가",
+      "ja": "所持 x%d  ·  装備中のため売却不可",
+      "en": "Owned x%d  ·  Equipped (Cannot sell)",
+      "zh": "持有 x%d  ·  装备中不可出售"
+    },
+    "shop.detail.meta_cant_sell": {
+      "ko": "보유 x%d  ·  판매 불가 품목",
+      "ja": "所持 x%d  ·  売却不可アイテム",
+      "en": "Owned x%d  ·  Cannot be sold",
+      "zh": "持有 x%d  ·  不可出售物品"
+    },
+    "shop.detail.meta_sell_multi": {
+      "ko": "개당 %d G (정가 %d G)  ·  %d개 합계 %d G (전체 %d G)",
+      "ja": "単価 %d G（定価 %d G） ·  %d個 合計 %d G（全て %d G）",
+      "en": "%d G ea (List %d G)  ·  %d Total %d G (All %d G)",
+      "zh": "单价 %d G（原价 %d G） ·  %d个合计 %d G（全部 %d G）"
+    },
+    "shop.detail.meta_sell_single": {
+      "ko": "개당 %d G (정가 %d G)  ·  총 %d G (보유 x1)",
+      "ja": "単価 %d G（定価 %d G） ·  合計 %d G（所持 x1）",
+      "en": "%d G ea (List %d G)  ·  Total %d G (Owned x1)",
+      "zh": "单价 %d G（原价 %d G） ·  合计 %d G（持有 x1）"
+    },
+    "shop.detail.meta_sell_var_multi": {
+      "ko": "개당 %d~%d G (개별 시세 합산)  ·  %d개 예상 %d~%d G",
+      "ja": "単価 %d~%d G（1個ずつ査定合算） ·  %d個 予想 %d~%d G",
+      "en": "%d~%d G ea (rolled & summed)  ·  ×%d est. %d~%d G",
+      "zh": "单价 %d~%d G（逐个计价合计） ·  %d个预计 %d~%d G"
+    },
+    "shop.detail.meta_sell_var_single": {
+      "ko": "개당 %d~%d G (시세 랜덤)  ·  보유 x1",
+      "ja": "単価 %d~%d G（ランダム相場） ·  所持 x1",
+      "en": "%d~%d G ea (variable rate)  ·  Owned x1",
+      "zh": "单价 %d~%d G（随机收购价） ·  持有 x1"
+    },
+    "shop.detail.meta_sell_daily_multi": {
+      "ko": "오늘의 시세: %d G  ·  %d개 합계 %d G (전체 %d G)",
+      "ja": "本日の相場: %d G  ·  %d個 合計 %d G（全て %d G）",
+      "en": "Today's Rate: %d G  ·  ×%d Total %d G (All %d G)",
+      "zh": "今日行情: %d G  ·  %d个合计 %d G（全部 %d G）"
+    },
+    "shop.detail.meta_sell_daily_single": {
+      "ko": "오늘의 시세: %d G  ·  보유 x1",
+      "ja": "本日の相場: %d G  ·  所持 x1",
+      "en": "Today's Rate: %d G  ·  Owned x1",
+      "zh": "今日行情: %d G  ·  持有 x1"
+    },
+    "shop.btn.owned_long": {
+      "ko": "보유 중",
+      "ja": "所持中",
+      "en": "Owned",
+      "zh": "已拥有"
+    },
+    "shop.btn.bag_full": {
+      "ko": "가방 가득 참",
+      "ja": "かばん満杯",
+      "en": "Bag Full",
+      "zh": "背包已满"
+    },
+    "shop.btn.exchange_cost": {
+      "ko": "교환하기\n증표 %d개",
+      "ja": "交換する\n証 %d個",
+      "en": "Exchange\n%d Badges",
+      "zh": "兑换\n讨伐证 %d个"
+    },
+    "shop.btn.buy_price": {
+      "ko": "구매하기\n%d G",
+      "ja": "購入する\n%d G",
+      "en": "Buy\n%d G",
+      "zh": "购买\n%d G"
+    },
+    "shop.btn.sell_price": {
+      "ko": "판매하기\n+%d G",
+      "ja": "売却する\n+%d G",
+      "en": "Sell\n+%d G",
+      "zh": "出售\n+%d G"
+    },
+    "shop.btn.sell_price_range": {
+      "ko": "판매하기\n+%d~%d G",
+      "ja": "売却する\n+%d~%d G",
+      "en": "Sell\n+%d~%d G",
+      "zh": "出售\n+%d~%d G"
+    },
+    "shop.btn.equipped": {
+      "ko": "장착 중",
+      "ja": "装備中",
+      "en": "Equipped",
+      "zh": "装备中"
+    },
+    "shop.btn.cant_sell": {
+      "ko": "판매 불가",
+      "ja": "売却不可",
+      "en": "Cannot Sell",
+      "zh": "不可出售"
+    },
+    "shop.qty_count": {
+      "ko": "%d개",
+      "ja": "%d個",
+      "en": "%d",
+      "zh": "%d个"
+    },
+    "shop.confirm_sell_question": {
+      "ko": "정말 판매할까요?",
+      "ja": "本当に売却しますか？",
+      "en": "Really sell this?",
+      "zh": "确定要出售吗？"
+    },
+    "shop.confirm_sell_msg": {
+      "ko": "%s %d개를 판매하면\n개당 %d G · 총 +%d G를 받을 수 있어요.",
+      "ja": "%sを%d個売却すると\n単価 %d G · 合計 +%d G を受け取れます。",
+      "en": "Selling %s ×%d will earn\n%d G each · +%d G total.",
+      "zh": "出售 %s %d个可获得\n单价 %d G · 共计 +%d G。"
+    },
+    "shop.confirm_sell_msg_var": {
+      "ko": "%s %d개를 판매할까요?\n개당 %d~%d G 개별 판정 합산 · 예상 +%d~%d G",
+      "ja": "%sを%d個売却しますか？\n単価 %d~%d G 個別査定合算 · 予想 +%d~%d G",
+      "en": "Sell %s ×%d?\n%d~%d G rolled per item & summed · Est. +%d~%d G",
+      "zh": "要出售 %s %d个吗？\n按个 %d~%d G 随机计价合计 · 预计 +%d~%d G"
+    },
+    "shop.confirm_sell_msg_daily": {
+      "ko": "%s %d개를 판매할까요?\n오늘의 시세: %d G · 총 +%d G를 받을 수 있어요.",
+      "ja": "%sを%d個売却しますか？\n本日の相場: %d G · 合計 +%d G を受け取れます。",
+      "en": "Sell %s ×%d?\nToday's Rate: %d G · +%d G total.",
+      "zh": "要出售 %s %d个吗？\n今日行情: %d G · 共计 +%d G。"
+    },
+    "weed.pull.normal_herb_only": {
+      "ko": "잡초를 쏙 뽑았어요! 싱싱한 약초 1개 획득",
+      "ja": "雑草をすぽっと抜いたよ！新鮮な薬草を1個獲得",
+      "en": "Pulled a weed! Got 1 Fresh Herb",
+      "zh": "利落地拔掉了杂草！获得新鲜药草 1个"
+    },
+    "weed.pull.danger_herb_only": {
+      "ko": "위험풀을 쏙 뽑았어요! 싱싱한 약초 1개 획득",
+      "ja": "危険な草をすぽっと抜いたよ！新鮮な薬草を1個獲得",
+      "en": "Pulled a danger weed! Got 1 Fresh Herb",
+      "zh": "利落地拔掉了危险杂草！获得新鲜药草 1个"
+    },
+    "shop.toast.bag_full": {
+      "ko": "가방(%d칸)이 가득 찼어요! 집 안 창고에 정리한 뒤 이용해 보세요.",
+      "ja": "かばん（%d枠）がいっぱいです！おうちの倉庫に整理してからご利用ください。",
+      "en": "Your bag (%d slots) is full! Store items in your home storage first.",
+      "zh": "背包（%d格）已满！请先整理到家里的仓库后再来吧。"
+    },
+    "shop.toast.exchange_permit": {
+      "ko": "토벌 증표로 마을 건축허가서를 교환했어요!",
+      "ja": "討伐証で村の建築許可証を交換しました！",
+      "en": "Exchanged Subjugation Badges for the Village Building Permit!",
+      "zh": "已用讨伐证兑换村庄建筑许可证！"
+    },
+    "shop.toast.exchange_done": {
+      "ko": "%s 교환 완료!",
+      "ja": "%sの交換が完了しました！",
+      "en": "Exchanged for %s!",
+      "zh": "已兑换 %s！"
+    },
+    "shop.toast.badge_short": {
+      "ko": "토벌 증표가 부족해요! 마을 소형 몬스터를 퇴치해 증표를 모아 보세요.",
+      "ja": "討伐証が足りません！村の小型モンスターを倒して集めましょう。",
+      "en": "Not enough Subjugation Badges! Defeat small village monsters to earn more.",
+      "zh": "讨伐证不足！去讨伐村庄里的小型怪物收集讨伐证吧。"
+    },
+    "shop.toast.buy_permit": {
+      "ko": "마을 건축허가서를 취득했어요! 이제 중앙 광장 밖 구조물을 옮기고 꾸밀 수 있어요!",
+      "ja": "村の建築許可証を手に入れました！中央広場の外の建物を動かして飾れます！",
+      "en": "Obtained the Village Building Permit! You can now move and decorate outside the plaza!",
+      "zh": "获得了村庄建筑许可证！现在可以移动并装扮中央广场外的建筑了！"
+    },
+    "shop.toast.buy_done": {
+      "ko": "%s 구매 완료!",
+      "ja": "%sを購入しました！",
+      "en": "Bought %s!",
+      "zh": "已购买 %s！"
+    },
+    "shop.toast.gold_short": {
+      "ko": "보수가 부족해요! 제초·채광으로 골드를 모아 보세요.",
+      "ja": "コインが足りません！草むしりや採掘で集めてみましょう。",
+      "en": "Not enough gold! Earn more by weeding or mining.",
+      "zh": "金币不足！通过除草或采矿多攒些金币吧。"
+    },
+    "shop.toast.sell_done": {
+      "ko": "%s %d개를 +%d G에 판매했어요.",
+      "ja": "%sを%d個 +%d G で売却しました。",
+      "en": "Sold %s ×%d for +%d G.",
+      "zh": "以 +%d G 出售了 %s ×%d。"
+    },
+    "shop.toast.sell_ore_done": {
+      "ko": "반짝이는 광석 %d개를 %d G에 판매했어요.",
+      "ja": "きらめく鉱石を%d個 %d G で売却しました。",
+      "en": "Sold %d Sparkling Ore for %d G.",
+      "zh": "以 %d G 出售了 %d个闪亮矿石。"
+    },
+    "shop.toast.sell_ore_short": {
+      "ko": "판매할 반짝이는 광석이 부족해요.",
+      "ja": "売却できるきらめく鉱石が足りません。",
+      "en": "Not enough Sparkling Ore to sell.",
+      "zh": "没有足够可出售的闪亮矿石。"
+    },
+    "shop.toast.cant_sell": {
+      "ko": "판매할 수 없는 아이템이에요.",
+      "ja": "売却できないアイテムです。",
+      "en": "This item cannot be sold.",
+      "zh": "该物品无法出售。"
+    },
+    "decorate.obj.dirt_cell": {
+      "ko": "흙길 (1×1)",
+      "ja": "土の道 (1×1)",
+      "en": "Dirt Path (1×1)",
+      "zh": "土路 (1×1)"
+    },
+    "decorate.obj.grass_cell": {
+      "ko": "잔디밭 (1×1)",
+      "ja": "芝生 (1×1)",
+      "en": "Grass Tile (1×1)",
+      "zh": "草地 (1×1)"
+    },
+    "decorate.obj.bare_cell": {
+      "ko": "맨땅 (1×1)",
+      "ja": "更地 (1×1)",
+      "en": "Bare Ground (1×1)",
+      "zh": "空地 (1×1)"
+    },
+    "decorate.obj.stepping_stone": {
+      "ko": "디딤돌",
+      "ja": "飛び石",
+      "en": "Stepping Stone",
+      "zh": "踏脚石"
+    },
+    "decorate.obj.fence": {
+      "ko": "울타리",
+      "ja": "柵",
+      "en": "Fence",
+      "zh": "栅栏"
+    },
+    "decorate.obj.tree": {
+      "ko": "나무",
+      "ja": "木",
+      "en": "Tree",
+      "zh": "树"
+    },
+    "decorate.obj.bush": {
+      "ko": "작은 수풀",
+      "ja": "小さな茂み",
+      "en": "Small Bush",
+      "zh": "小灌木"
+    },
+    "decorate.obj.prop": {
+      "ko": "조경 소품",
+      "ja": "造園アイテム",
+      "en": "Decor Prop",
+      "zh": "园艺摆件"
+    },
+    "decorate.obj.crop": {
+      "ko": "작물",
+      "ja": "作物",
+      "en": "Crop",
+      "zh": "作物"
+    },
+    "decorate.dir.horizontal": {
+      "ko": "가로(동서)",
+      "ja": "横（東西）",
+      "en": "Horizontal (E-W)",
+      "zh": "横向（东西）"
+    },
+    "decorate.dir.vertical": {
+      "ko": "세로(남북)",
+      "ja": "縦（南北）",
+      "en": "Vertical (N-S)",
+      "zh": "纵向（南北）"
+    },
+    "decorate.toast.entered": {
+      "ko": "🏗️ 탑뷰 꾸미기 ON! 대상을 꾹 눌러(Hold) 드래그로 옮기거나 탭해 선택해 보세요.",
+      "ja": "🏗️ トップビュー装飾ON！対象を長押し(Hold)で移動、またはタップして選択できます。",
+      "en": "🏗️ Top-View Decorate ON! Press & hold to drag objects, or tap to select.",
+      "zh": "🏗️ 俯视装扮已开启！长按对象拖动位置，或点击进行选择。"
+    },
+    "decorate.toast.entered_zone": {
+      "ko": "🏗️ [%s] 탑뷰 꾸미기 ON! 대상을 꾹 눌러(Hold) 드래그로 옮겨보세요.",
+      "ja": "🏗️ [%s] トップビュー装飾ON！対象を長押し(Hold)でドラッグ移動できます。",
+      "en": "🏗️ [%s] Top-View Decorate ON! Press & hold to drag objects.",
+      "zh": "🏗️ [%s] 俯视装扮已开启！长按对象即可拖动位置。"
+    },
+    "decorate.toast.saved": {
+      "ko": "꾸미기 변경 사항을 저장했어요!",
+      "ja": "装飾の変更を保存しました！",
+      "en": "Decorate changes saved!",
+      "zh": "已保存装扮更改！"
+    },
+    "decorate.toast.saved_refund": {
+      "ko": "꾸미기 저장 완료 · 임시 환급 +%d G 지급됨 (보유 %d G)",
+      "ja": "装飾保存完了 · 返還 +%d G 支給（所持 %d G）",
+      "en": "Saved · Refund +%d G paid (Balance %d G)",
+      "zh": "保存完成 · 已发放返还 +%d G（持有 %d G）"
+    },
+    "decorate.toast.cancelled": {
+      "ko": "저장하지 않고 원래 상태로 되돌렸어요.",
+      "ja": "保存せず元の状態に戻しました。",
+      "en": "Changes discarded and restored.",
+      "zh": "未保存并已恢复原状。"
+    },
+    "decorate.toast.ended": {
+      "ko": "꾸미기 모드를 종료했어요.",
+      "ja": "装飾モードを終了しました。",
+      "en": "Exited Decorate Mode.",
+      "zh": "已退出装扮模式。"
+    },
+    "decorate.toast.bare_blocks_save": {
+      "ko": "🚫 맨땅이 %d칸 남아 있어 저장할 수 없어요! 잔디·흙길 등 바닥을 모두 채워 주세요.",
+      "ja": "🚫 更地が%d枠残っているため保存できません！芝生や土の道で埋めてください。",
+      "en": "🚫 %d bare tile(s) left—cannot save! Fill all tiles with grass or dirt path.",
+      "zh": "🚫 还有%d格空地未铺设，无法保存！请用草地或土路填满地面。"
+    },
+    "christmas.event.end_date": {
+      "ko": "12/31",
+      "ja": "12/31",
+      "en": "Dec 31",
+      "zh": "12/31"
+    },
+    "christmas.tree.gift_received": {
+      "ko": "크리스마스 트리 선물! %s 획득!",
+      "ja": "クリスマスツリーのプレゼント！%sを獲得しました！",
+      "en": "Christmas Tree Gift! Received %s!",
+      "zh": "圣诞树礼物！获得了%s！"
+    },
+    "christmas.tree.gift_received_storage": {
+      "ko": "크리스마스 트리 선물! %s (창고 보관)",
+      "ja": "クリスマスツリーのプレゼント！%s（倉庫に保管）",
+      "en": "Christmas Tree Gift! %s (sent to storage)",
+      "zh": "圣诞树礼物！%s（已存入仓库）"
+    },
+    "christmas.tree.gift_bag_full": {
+      "ko": "가방과 창고가 가득 차서 선물을 받을 수 없어요.",
+      "ja": "バッグと倉庫がいっぱいでプレゼントを受け取れません。",
+      "en": "Bag and storage are full. Make room for the gift.",
+      "zh": "背包和仓库已满，无法领取礼物。"
+    },
+    "christmas.tree.info": {
+      "ko": "크리스마스 트리 (%s까지)",
+      "ja": "クリスマスツリー（%sまで）",
+      "en": "Christmas Tree (until %s)",
+      "zh": "圣诞树（至%s）"
+    },
+    "christmas.decor.mode_auto": {
+      "ko": "자동(12/24~12/31)",
+      "ja": "自動(12/24~12/31)",
+      "en": "Auto (Dec 24-Dec 31)",
+      "zh": "自动(12/24~12/31)"
+    },
+    "christmas.decor.mode_on": {
+      "ko": "강제 ON",
+      "ja": "強制ON",
+      "en": "Force ON",
+      "zh": "强制开启"
+    },
+    "christmas.decor.mode_off": {
+      "ko": "강제 OFF",
+      "ja": "強制OFF",
+      "en": "Force OFF",
+      "zh": "强制关闭"
+    },
+    "christmas.decor.toggle_toast": {
+      "ko": "크리스마스 마을 장식: %s",
+      "ja": "クリスマス村の装飾: %s",
+      "en": "Christmas Village Decor: %s",
+      "zh": "圣诞村庄装饰: %s"
+    },
+    "new_year_fireworks.countdown.subtitle": {
+      "ko": "새해 카운트다운",
+      "ja": "年越しカウントダウン",
+      "en": "New Year Countdown",
+      "zh": "新年倒计时"
+    },
+    "new_year_fireworks.countdown.button": {
+      "ko": "새해 카운트다운",
+      "ja": "年越しカウントダウン",
+      "en": "New Year Countdown",
+      "zh": "新年倒计时"
+    },
+    "new_year_fireworks.box_gate.before_window": {
+      "ko": "새해 카운트다운은 12월 31일 23시 59분부터 이용할 수 있어요.",
+      "ja": "年越しカウントダウンは12月31日23時59分から参加できます。",
+      "en": "New Year Countdown opens on Dec 31 at 23:59.",
+      "zh": "新年倒计时将于12月31日23:59开放。"
+    },
+    "new_year_fireworks.box_gate.armed": {
+      "ko": "새해 카운트다운 대기 중이에요! 23시 59분 50초에 자동으로 시작돼요.",
+      "ja": "年越しカウントダウン待機中です！23時59分50秒に自動で始まります。",
+      "en": "New Year Countdown is ready! It will start automatically at 23:59:50.",
+      "zh": "新年倒计时已进入等待状态！将在23:59:50自动开始。"
+    },
+    "new_year_fireworks.box_gate.in_progress": {
+      "ko": "새해 이벤트가 이미 진행 중입니다",
+      "ja": "新年イベントはすでに開催中です",
+      "en": "The New Year event is already in progress.",
+      "zh": "新年活动已经在进行中。"
+    },
+    "new_year_fireworks.box_gate.ended": {
+      "ko": "새해 이벤트가 끝났습니다",
+      "ja": "新年イベントは終了しました",
+      "en": "The New Year event has ended.",
+      "zh": "新年活动已结束。"
+    },
+    "new_year_fireworks.banner.title": {
+      "ko": "새해 복 많이 받으세요!",
+      "ja": "あけましておめでとうございます！",
+      "en": "Happy New Year!",
+      "zh": "新年快乐！"
+    },
+    "new_year_fireworks.banner.subtitle": {
+      "ko": "1월 1일 신년 불꽃놀이",
+      "ja": "1月1日 新年花火大会",
+      "en": "Jan 1 New Year Fireworks",
+      "zh": "1月1日 新年烟花大会"
+    },
+    "new_year_fireworks.bell.button": {
+      "ko": "종 울리기",
+      "ja": "鐘を撞く",
+      "en": "Ring Bell",
+      "zh": "敲钟"
+    },
+    "new_year_fireworks.debug.started": {
+      "ko": "신년 불꽃놀이 테스트 시작 (F6 다시 누르면 종료)",
+      "ja": "新年花火テスト開始（F6でもう一度押すと終了）",
+      "en": "New Year Fireworks test started (press F6 again to stop)",
+      "zh": "新年烟花测试开始（再次按F6结束）"
+    },
+    "new_year_fireworks.debug.stopped": {
+      "ko": "신년 불꽃놀이 테스트를 종료하고 상태를 복구했어요.",
+      "ja": "新年花火テストを終了し、元の状態に戻しました。",
+      "en": "Stopped New Year Fireworks test and restored state.",
+      "zh": "已结束新年烟花测试并恢复原有状态。"
+    },
+    "new_year_jp.bell.ring_button": {
+      "ko": "종 울리기",
+      "ja": "鐘を撞く",
+      "en": "Ring Bell",
+      "zh": "敲钟"
+    },
+    "new_year_jp.bell.tap_to_ring": {
+      "ko": "종을 터치하여 울리세요",
+      "ja": "鐘をタッチして撞きましょう",
+      "en": "Touch the bell to ring it",
+      "zh": "点击大钟来敲响吧"
+    },
+    "new_year_jp.bell.rung_toast": {
+      "ko": "제야의 종소리가 은은하게 울려 퍼졌어요! ♪",
+      "ja": "除夜の鐘の音がやさしく響き渡りました！♪",
+      "en": "The New Year's Eve bell rang softly across the village! ♪",
+      "zh": "除夕钟声轻柔地回荡在村庄里！♪"
+    },
+    "new_year_jp.shrine.wish_toast": {
+      "ko": "신사에서 새해 소원을 빌었어요! ♪",
+      "ja": "神社で新年の願いごとをしました！♪",
+      "en": "Made a New Year's wish at the shrine! ♪",
+      "zh": "在神社许下了新年愿望！♪"
+    },
+    "new_year_jp.mochi.make_button": {
+      "ko": "떡 만들기",
+      "ja": "餅つきをする",
+      "en": "Make Mochi",
+      "zh": "捣年糕"
+    },
+    "new_year_jp.mochi.tap_progress": {
+      "ko": "절구를 탭해 내려치기 (%d/%d)",
+      "ja": "臼をタップしてつく (%d/%d)",
+      "en": "Tap Mortar to Pound (%d/%d)",
+      "zh": "点击石臼捣年糕 (%d/%d)"
+    },
+    "new_year_jp.mochi.complete_dialogue": {
+      "ko": "떡이 완성되었어요! 떡은 인벤토리에 들어가있어요",
+      "ja": "お餅が完成しました！お餅はインベントリに入っています",
+      "en": "The mochi is ready! It has been added to your inventory.",
+      "zh": "年糕做好啦！年糕已经放进背包里了。"
+    },
+    "new_year_jp.mochi.bag_full_dialogue": {
+      "ko": "떡이 완성되었지만 가방이 가득 찼어요! 가방을 비우고 다시 만들어 보세요.",
+      "ja": "お餅は完成しましたが、バッグがいっぱいです！空きを作ってからもう一度作ってみてください。",
+      "en": "The mochi is ready, but your bag is full! Make some space and try again.",
+      "zh": "年糕做好了，但背包已经满啦！腾出空间后再试试吧。"
+    },
+    "new_year_jp.debug.enabled": {
+      "ko": "[디버그] 일본 신년 이벤트 강제 ON (F12 재입력 시 복구)",
+      "ja": "[デバッグ] 日本のお正月イベント強制ON（F12再入力で復元）",
+      "en": "[Debug] Japan New Year Event forced ON (press F12 again to restore)",
+      "zh": "[调试] 日本新年活动强制开启（再次按F12恢复）"
+    },
+    "new_year_jp.debug.restored": {
+      "ko": "[디버그] 일본 신년 이벤트 해제 — 원래 국가/시즌 상태로 복구했어요.",
+      "ja": "[デバッグ] 日本のお正月イベント解除 — 元の国/シーズン状態に戻しました。",
+      "en": "[Debug] Japan New Year Event disabled — restored original country/season state.",
+      "zh": "[调试] 日本新年活动已关闭 — 已恢复原有国家/季节状态。"
+    },
+    "pochette.btn.event_info": {
+      "ko": "이벤트 안내를 듣는다",
+      "ja": "イベントの案内を聞く",
+      "en": "About this event",
+      "zh": "了解活动内容"
+    },
+    "pochette.btn.event_period": {
+      "ko": "진행 기간을 묻는다",
+      "ja": "開催期間をたずねる",
+      "en": "Check event dates",
+      "zh": "询问活动期间"
+    },
+    "pochette.btn.claim_gift": {
+      "ko": "의상·선물 수령하기",
+      "ja": "衣装・贈り物を受け取る",
+      "en": "Claim Outfit & Gift",
+      "zh": "领取服装与礼物"
+    },
+    "pochette.btn.claim_gift_done": {
+      "ko": "의상·선물 수령 완료",
+      "ja": "衣装・贈り物を受け取り済み",
+      "en": "Outfit & gift received",
+      "zh": "已领取服装与礼物"
+    },
+    "pochette.btn.claim_sheep": {
+      "ko": "양털 옷 수령하기",
+      "ja": "ひつじの服を受け取る",
+      "en": "Claim Wool Outfit",
+      "zh": "领取羊毛装"
+    },
+    "pochette.btn.claim_sheep_done": {
+      "ko": "양털 옷 수령 완료",
+      "ja": "ひつじの服を受け取り済み",
+      "en": "Wool Outfit received",
+      "zh": "已领取羊毛装"
+    },
+    "pochette.btn.claim_kimono": {
+      "ko": "기모노 수령하기",
+      "ja": "着物を受け取る",
+      "en": "Claim Kimono",
+      "zh": "领取和服"
+    },
+    "pochette.btn.claim_kimono_done": {
+      "ko": "기모노 수령 완료",
+      "ja": "着物を受け取り済み",
+      "en": "Kimono received",
+      "zh": "已领取和服"
+    },
+    "pochette.btn.close": {
+      "ko": "다음에 다시 올게요",
+      "ja": "また今度にします",
+      "en": "Maybe later",
+      "zh": "下次再来"
+    },
+    "pochette.greeting.new_year_jp": {
+      "ko": "어서 오세요. 마을에 새해 장식을 정성껏 꾸며 두었지요. 궁금한 점이나 선물 수령이 필요하시면 편하게 말씀해 주세요.",
+      "ja": "いらっしゃいませ。村にお正月の飾りを丁寧に整えておきましたよ。ご用件や贈り物の受け取りがありましたら、どうぞお声がけくださいね。",
+      "en": "Welcome. I have arranged the New Year decorations around the village with care. Please let me know if you would like the details or your seasonal gift.",
+      "zh": "您好。我已经把村里的新年装饰细心布置妥当了。若想了解活动详情或领取节礼，请随时告诉我。"
+    },
+    "pochette.greeting.christmas": {
+      "ko": "어서 오세요. 광장에 겨울 트리와 등불을 차분히 매만져 두었답니다. 행사 안내나 준비해 둔 의상이 필요하시면 말씀해 주세요.",
+      "ja": "いらっしゃいませ。広場に冬のツリーと灯りを静かに整えておきましたよ。催しの案内や用意しておいた衣装が必要でしたら、お声がけくださいね。",
+      "en": "Welcome. I have tended to the winter tree and warm lights in the square. Feel free to ask if you would like event details or the outfit I stitched for you.",
+      "zh": "您好。我已将广场上的冬日圣诞树与灯饰仔细整理好了。若想了解活动说明或领取准备好的服装，请尽管告诉我。"
+    },
+    "pochette.info.new_year_jp": {
+      "ko": "지금은 일본 신년 이벤트 기간이랍니다. 광장 중앙 신사에서 새해 소원을 빌고, 제야의 종을 울리거나 떡메치기로 카가미모치를 빚어 보실 수 있지요.",
+      "ja": "ただいま日本のお正月イベントの期間ですよ。広場中央の神社で新年の願いをかけたり、除夜の鐘を撞いたり、餅つきで鏡餅をこしらえることができますよ。",
+      "en": "Our Japan New Year event is currently underway. You may make a wish at the central shrine, ring the New Year's Eve bell, and pound mochi to craft Kagami Mochi.",
+      "zh": "目前正值日本新年活动期间。您可以在广场中央的神社许下新年愿望，敲响除夕钟声，还能体验捣年糕制作镜饼。"
+    },
+    "pochette.info.christmas": {
+      "ko": "지금은 마을 크리스마스 시즌이랍니다. 광장 중앙 트리와 반짝이는 등불 장식을 둘러보시면서 따뜻한 연말을 보내실 수 있도록 꾸며 두었지요.",
+      "ja": "ただいま村のクリスマスシーズンですよ。広場中央のツリーと温かな灯りの飾り付けを眺めながら、穏やかな年末を過ごせるよう整えておきましたよ。",
+      "en": "The village Christmas season is currently underway. I trimmed the central tree and strung warm lights around the square so everyone may enjoy a quiet, cozy holiday.",
+      "zh": "目前正值村庄圣诞季。我细心装点了广场中央的圣诞树与暖光灯饰，希望能陪大家度过温暖安宁的岁末时光。"
+    },
+    "pochette.period.new_year_jp": {
+      "ko": "일본 신년 이벤트는 1월 1일 오전 7시부터 1월 4일 오전 2시까지 이어진답니다. 기간 안에 천천히 들러서 즐겨 주시면 좋겠네요.",
+      "ja": "日本のお正月イベントは1月1日午前7時から1月4日午前2時まで続きますよ。期間中にゆっくり立ち寄って楽しんでくださいね。",
+      "en": "The Japan New Year event runs from January 1 at 7:00 AM through January 4 at 2:00 AM local time. Please take your time and enjoy the festivities while it lasts.",
+      "zh": "日本新年活动自当地1月1日7时起至1月4日2时止。活动期间请放慢脚步，随时过来逛逛吧。"
+    },
+    "pochette.period.christmas": {
+      "ko": "크리스마스 이벤트는 12월 24일부터 1월 1일 오전 6시까지 진행한답니다. 끝나기 전에 준비해 둔 의상도 잊지 말고 챙겨 가세요.",
+      "ja": "クリスマスイベントは12月24日から1月1日午前6時まで開催していますよ。終わる前に、用意しておいた衣装も忘れずにお持ちくださいね。",
+      "en": "The Christmas event runs from December 24 through January 1 at 6:00 AM local time. Do remember to pick up the holiday outfit I prepared before it closes.",
+      "zh": "圣诞活动自12月24日起至当地1月1日6时止。在活动结束前，也别忘了把为您准备好的服装带回去。"
+    },
+    "pochette.gift.default_name": {
+      "ko": "계절 선물",
+      "ja": "季節の贈り物",
+      "en": "seasonal gift",
+      "zh": "季节礼物"
+    },
+    "pochette.gift.granted": {
+      "ko": "정성껏 손질해 둔 %s을(를) 건네 드릴게요. 가방에 고이 넣어 두었으니 마음에 드셨으면 좋겠네요.",
+      "ja": "丁寧に仕立てておいた%sをお渡ししますよ。バッグにしまっておきましたので、気に入っていただけると嬉しいです。",
+      "en": "Here is the %s I prepared with care. I have placed it neatly in your bag, and I hope it serves you well.",
+      "zh": "这份细心备好的%s请您收下。我已经为您妥善放进背包里了，希望您会喜欢。"
+    },
+    "pochette.gift.granted_storage": {
+      "ko": "가방이 넉넉지 않아 정성껏 준비한 %s을(를) 창고에 고이 보관해 두었답니다. 편하실 때 꺼내어 보셔요.",
+      "ja": "バッグがいっぱいでしたので、用意しておいた%sは倉庫へ丁寧に納めておきましたよ。お時間のあるときに取り出してくださいね。",
+      "en": "Your bag seemed full, so I tucked the %s safely into your storage. Please retrieve it whenever you have room.",
+      "zh": "见您的背包已满，我便将备好的%s妥善存放在仓库里了。您有空时再去取用就好。"
+    },
+    "pochette.gift.already_claimed": {
+      "ko": "이번 시즌에 준비해 둔 선물은 이미 전해 드렸지요. 다음 계절이 오면 또 새 물건을 지어 두고 기다리고 있겠습니다.",
+      "ja": "今シーズンの贈り物はすでにお渡ししてありますよ。次の季節が巡りましたら、また新しい品を用意してお待ちしていますね。",
+      "en": "I have already handed over this season's gift. When the next season arrives, I will stitch something new and wait for you here.",
+      "zh": "本季准备的礼物已经交给您了。待下一个季节到来时，我会再做好新的物件在这里等候您。"
+    },
+    "pochette.gift.already_claimed_toast": {
+      "ko": "이미 수령한 시즌 보상이에요.",
+      "ja": "すでに受け取り済みのシーズン報酬ですよ。",
+      "en": "This seasonal reward has already been claimed.",
+      "zh": "该季节报酬已经领取过了。"
+    },
+    "pochette.gift.bag_full": {
+      "ko": "가방과 창고가 모두 가득 차 있어 선물을 넣어 드리기 어렵네요. 자리를 조금 비운 뒤 다시 들러 주시면 바로 전해 드리겠습니다.",
+      "ja": "バッグも倉庫もいっぱいでお渡しできないようですよ。少し空きを作ってからまたお越しくだされば、すぐにお渡ししますね。",
+      "en": "Both your bag and storage appear to be full at the moment. Please clear a single space and stop by again, and I will hand it right over.",
+      "zh": "您的背包与仓库目前都已装满，暂时无法放入礼物。请腾出一格空位后再来找我，我立刻为您奉上。"
+    },
+    "interior.bed.occupied_toast": {
+      "ko": "친구가 먼저 쉬고 있어요!",
+      "ja": "お友だちが先に休んでいるよ！",
+      "en": "A friend is already resting here!",
+      "zh": "朋友已经先在这里休息啦！"
+    },
+    "interior.seat.occupied_toast": {
+      "ko": "친구가 먼저 앉아 쉬고 있어요!",
+      "ja": "お友だちが先に座って休んでいるよ！",
+      "en": "A friend is already sitting here!",
+      "zh": "朋友已经先坐在这里休息啦！"
+    },
+    "interior.wardrobe.choice.storage": {
+      "ko": "창고 열기 (넣고 빼기)",
+      "ja": "倉庫を開く（出し入れ）",
+      "en": "Open Storage (Store/Take)",
+      "zh": "打开仓库（存取物品）"
+    },
+    "interior.wardrobe.choice.dressup": {
+      "ko": "옷장 · 간식 꾸미기",
+      "ja": "クローゼット・おやつ・おしゃれ",
+      "en": "Wardrobe · Snacks · Dress-Up",
+      "zh": "衣橱 · 点心 · 换装打扮"
+    },
+    "interior.wardrobe.choice.look_around": {
+      "ko": "방 더 둘러보기",
+      "ja": "部屋をもっと見て回る",
+      "en": "Keep Looking Around",
+      "zh": "继续参观房间"
+    },
+    "interior.light.turned_on": {
+      "ko": "치이카와의 집 조명을 켰어요! 밖에서도 창문에 불이 켜져 있어요.",
+      "ja": "ちいかわのおうちの明かりをつけたよ！外からも窓の灯りが見えるよ。",
+      "en": "Turned on Chiikawa's house lights! The windows glow from outside too.",
+      "zh": "打开了吉伊卡哇家的灯光！从外面也能看到窗户亮着灯哦。"
+    },
+    "interior.light.turned_off": {
+      "ko": "치이카와의 집 조명을 껐어요. (자동 저장됨)",
+      "ja": "ちいかわのおうちの明かりを消したよ。（自動保存済み）",
+      "en": "Turned off Chiikawa's house lights. (Auto-saved)",
+      "zh": "关闭了吉伊卡哇家的灯光。（已自动保存）"
+    },
+    "interior.gift.tag": {
+      "ko": "실내 선물",
+      "ja": "お部屋のプレゼント",
+      "en": "Housewarming Gift",
+      "zh": "室内礼物"
+    },
+    "interior.gift.received_fmt": {
+      "ko": "%s\n집들이 선물로 [%s] +1 · +%d G (%s ♥+%d)을 얻었어요! (자동 저장됨)",
+      "ja": "%s\nおうち訪問プレゼントで［%s］+1・+%d G（%s ♥+%d）をもらったよ！（自動保存済み）",
+      "en": "%s\nReceived housewarming gift: [%s] +1 · +%d G (%s ♥+%d)! (Auto-saved)",
+      "zh": "%s\n获得了暖房礼物［%s］+1 · +%d G（%s ♥+%d）！（已自动保存）"
+    },
+    "interior.shisa.tag": {
+      "ko": "시사의 라멘 가게",
+      "ja": "シーサーのラーメン屋さん",
+      "en": "Shisa's Ramen Shop",
+      "zh": "狮萨的拉面店"
+    },
+    "interior.shisa.menu.ramen": {
+      "ko": "랑(郎) 라멘",
+      "ja": "郎ラーメン",
+      "en": "Rou Ramen",
+      "zh": "郎拉面"
+    },
+    "interior.shisa.menu.rou_ramen": {
+      "ko": "로우 라멘",
+      "ja": "特製ロウラーメン",
+      "en": "Special Rou Ramen",
+      "zh": "特制郎拉面"
+    },
+    "interior.shisa.order_prompt_host": {
+      "ko": "\"어서 오세요! 갓 끓인 따끈한 라멘 한 그릇 어떠세요?\"\n(보유 재화: %d G · 주문하지 않고 의자에 앉아 쉴 수도 있어요)",
+      "ja": "「いらっしゃいませ！できたてアツアツのラーメンはいかがですか？」\n（所持金：%d G・注文せずにイスでゆっくり休むこともできます）",
+      "en": "\"Welcome! How about a freshly made, piping hot bowl of ramen?\"\n(Coins: %d G · You can also just sit and rest without ordering)",
+      "zh": "“欢迎光临！来一碗刚出锅热腾腾的拉面吗？”\n（持有金币：%d G · 也可以不点单，坐在椅子上休息哦）"
+    },
+    "interior.shisa.order_prompt_self": {
+      "ko": "따끈한 라멘 향이 가득한 카운터 자리예요!\n지금 셀프 식권으로 라멘을 주문해 먹을까요? (보유 재화: %d G)",
+      "ja": "アツアツのラーメンの香りが広がるカウンター席だよ！\nセルフ食券でラーメンを注文して食べようか？（所持金：%d G）",
+      "en": "A counter seat filled with the rich aroma of hot ramen!\nOrder a bowl using the self-service ticket machine? (Coins: %d G)",
+      "zh": "弥漫着热腾腾拉面香气的吧台座位！\n现在要用自助餐券点一碗拉面吃吗？（持有金币：%d G）"
+    },
+    "interior.shisa.choice.order_ramen": {
+      "ko": "랑(郎) 라멘 주문 (120 G)",
+      "ja": "郎ラーメンを注文 (120 G)",
+      "en": "Order Rou Ramen (120 G)",
+      "zh": "点一碗郎拉面 (120 G)"
+    },
+    "interior.shisa.choice.order_rou_ramen": {
+      "ko": "로우 라멘 주문 (130 G)",
+      "ja": "特製ロウラーメンを注文 (130 G)",
+      "en": "Order Special Rou Ramen (130 G)",
+      "zh": "点一碗特制郎拉面 (130 G)"
+    },
+    "interior.shisa.choice.rest": {
+      "ko": "잠시 쉬었다 갈게요",
+      "ja": "少し休んでいきます",
+      "en": "I'll just rest for a bit",
+      "zh": "我先坐着休息一会儿"
+    },
+    "interior.shisa.insufficient_toast": {
+      "ko": "코인이 부족해서 %s(%d G)을 주문할 수 없어요! (보유: %d G)",
+      "ja": "コインが足りず%s（%d G）を注文できません！（所持：%d G）",
+      "en": "Not enough coins to order %s (%d G)! (Owned: %d G)",
+      "zh": "金币不足，无法点%s（%d G）！（持有：%d G）"
+    },
+    "interior.shisa.insufficient_msg": {
+      "ko": "코인이 조금 부족해요! (%s 필요: %d G / 현재 보유: %d G)\n마을에서 코인을 모아 다시 들러 주세요 ♪",
+      "ja": "コインが少し足りません！（%s 必要：%d G / 現在：%d G）\n村でコインを集めてまた来てくださいね ♪",
+      "en": "Not quite enough coins! (%s costs %d G / Owned: %d G)\nEarn some coins in the village and come back soon ♪",
+      "zh": "金币还差一点哦！（%s需要：%d G / 当前持有：%d G）\n在村子里攒够金币再来吧 ♪"
+    },
+    "interior.shisa.finished_toast": {
+      "ko": "%s을(를) 맛있게 다 먹었어요! (-%d G · 시사 ♥+%d)",
+      "ja": "%sをおいしく完食したよ！（-%d G・シーサー ♥+%d）",
+      "en": "Finished every delicious bite of %s! (-%d G · Shisa ♥+%d)",
+      "zh": "津津有味地吃完了%s！（-%d G · 狮萨 ♥+%d）"
+    },
+    "house_edit.toast.enter": {
+      "ko": "실내 가구 편집 모드! 가구를 탭해 이동·회전·제거하거나 추가에서 배치해 보세요.",
+      "ja": "お部屋の家具編集モード！家具をタップして移動・回転・片付けや、追加から配置してみよう。",
+      "en": "Indoor Furniture Edit Mode! Tap furniture to move, rotate, or store, or place items from Add.",
+      "zh": "室内家具编辑模式！点击家具可移动、旋转、收回，或从添加栏摆放家具。"
+    },
+    "house_edit.toast.saved": {
+      "ko": "내 집 가구 배치를 저장했어요!",
+      "ja": "おうちの家具配置を保存したよ！",
+      "en": "Saved your house furniture layout!",
+      "zh": "已保存家里的家具摆放！"
+    },
+    "house_edit.toast.cancelled": {
+      "ko": "변경 사항을 취소하고 원래 배치로 되돌렸어요.",
+      "ja": "変更を取り消して元の配置に戻したよ。",
+      "en": "Cancelled changes and restored the previous layout.",
+      "zh": "已取消更改并恢复原来的摆放。"
+    },
+    "house_edit.toast.out_of_bounds": {
+      "ko": "벽이나 방 경계 밖에는 놓을 수 없어요!",
+      "ja": "壁や部屋の境界の外には置けないよ！",
+      "en": "Cannot place outside the room walls!",
+      "zh": "不能摆放在墙壁或房间边界之外！"
+    },
+    "house_edit.toast.doorway_blocked": {
+      "ko": "출입구 통로 앞에는 가구를 놓을 수 없어요!",
+      "ja": "出入り口の通路前には家具を置けないよ！",
+      "en": "Cannot place furniture in front of the doorway!",
+      "zh": "不能在门口通道前摆放家具！"
+    },
+    "house_edit.toast.overlap": {
+      "ko": "[%s]와(과) 겹쳐서 놓을 수 없어요!",
+      "ja": "［%s］と重なるため置けないよ！",
+      "en": "Cannot place here—overlaps with [%s]!",
+      "zh": "与［%s］重叠，无法摆放！"
+    },
+    "house_edit.toast.rotate_blocked": {
+      "ko": "주변 공간이 좁아 회전할 수 없어요!",
+      "ja": "周りが狭くて回転できないよ！",
+      "en": "Not enough room nearby to rotate!",
+      "zh": "周围空间太窄，无法旋转！"
+    },
+    "house_edit.toast.stored": {
+      "ko": "[%s]을(를) 보관함에 정리했어요.",
+      "ja": "［%s］を保管箱に片付けたよ。",
+      "en": "Stored [%s] in your furniture storage.",
+      "zh": "已将［%s］收进家具保管箱。"
+    },
+    "house_edit.toast.not_in_storage": {
+      "ko": "보관 중인 해당 가구가 없어요!",
+      "ja": "保管中のその家具がないよ！",
+      "en": "That furniture is not in storage!",
+      "zh": "保管箱中没有该家具！"
+    },
+    "house_edit.toast.no_space": {
+      "ko": "방 안에 가구를 놓을 빈 공간이 부족해요!",
+      "ja": "部屋に家具を置く空きスペースが足りないよ！",
+      "en": "Not enough open space in the room for this furniture!",
+      "zh": "房间里没有足够的空位摆放家具！"
+    },
+    "house_edit.toast.placed": {
+      "ko": "[%s]을(를) 배치했어요! 원하는 자리로 옮겨 보세요.",
+      "ja": "［%s］を配置したよ！好きな場所へ動かしてみてね。",
+      "en": "Placed [%s]! Move it wherever you like.",
+      "zh": "已摆放［%s］！移动到喜欢的位置吧。"
+    },
+    "house_edit.toast.cannot_place": {
+      "ko": "여기에 가구를 놓을 수 없어요!",
+      "ja": "ここには家具を置けないよ！",
+      "en": "Cannot place furniture here!",
+      "zh": "这里不能摆放家具！"
+    },
+    "house_edit.toast.only_own_house": {
+      "ko": "내 집(치이카와의 집) 안에서만 가구를 편집·배치할 수 있어요!",
+      "ja": "自分のおうち（ちいかわの家）の中でのみ家具を編集・配置できます！",
+      "en": "You can only edit and place furniture inside your own house (Chiikawa's House)!",
+      "zh": "只能在自己家（吉伊卡哇的家）里编辑和摆放家具哦！"
+    },
+    "my_room.btn.back_house": {
+      "ko": "← 방으로",
+      "ja": "← 部屋へ",
+      "en": "← Back to Room",
+      "zh": "← 返回房间"
+    },
+    "my_room.btn.back_field": {
+      "ko": "← 마을로",
+      "ja": "← 村へ",
+      "en": "← Back to Village",
+      "zh": "← 返回村庄"
+    },
+    "my_room.btn.bag": {
+      "ko": "옷장·간식",
+      "ja": "衣装・おやつ",
+      "en": "Wardrobe·Bag",
+      "zh": "衣橱·点心"
+    },
+    "my_room.btn.invite": {
+      "ko": "친구 초대",
+      "ja": "友だち招待",
+      "en": "Invite Friend",
+      "zh": "邀请朋友"
+    },
+    "my_room.btn.reset_cam": {
+      "ko": "↻ 시점",
+      "ja": "↻ 視点",
+      "en": "↻ View",
+      "zh": "↻ 视角"
+    },
+    "my_room.hint.solo": {
+      "ko": "좌우 드래그: 캐릭터 360° 회전 · 휠/핀치: 확대 · 머리 쓰다듬기 / 몸 찌르기",
+      "ja": "左右ドラッグ：360°回転・ホイール/ピンチ：拡大・頭をなでる / 体をつつく",
+      "en": "Drag: 360° Rotate · Wheel/Pinch: Zoom · Tap Head to Pet / Body to Poke",
+      "zh": "左右拖动：360°旋转 · 滚轮/双指：缩放 · 点头部抚摸 / 点身体戳戳"
+    },
+    "my_room.hint.guest": {
+      "ko": "좌우 드래그: 캐릭터 360° 회전 · 휠/핀치: 확대 · %s와 치이카와를 터치해 보세요",
+      "ja": "左右ドラッグ：360°回転・ホイール/ピンチ：拡大・%sとちいかわをタップしてみてね",
+      "en": "Drag: 360° Rotate · Wheel/Pinch: Zoom · Tap %s and Chiikawa",
+      "zh": "左右拖动：360°旋转 · 滚轮/双指：缩放 · 点击%s和吉伊卡哇互动吧"
+    },
+    "my_room.react.shared_snack": {
+      "ko": "냠냠!! %s와 함께 %s을(를) 맛있게 나눠 먹었어요! ♥+%d",
+      "ja": "もぐもぐ！！%sと一緒に%sをおいしく分け合って食べたよ！♥+%d",
+      "en": "Nom nom!! Shared %s happily with %s! ♥+%d",
+      "zh": "啊呜啊呜！！和%s一起开心地分享了%s！♥+%d"
+    },
+    "my_room.react.eat": {
+      "ko": "냠냠... 와!! (%s 정말 좋아! ♥+%d)",
+      "ja": "もぐもぐ…わぁ！！（%sだーいすき！♥+%d）",
+      "en": "Nom nom... Wah!! (Love %s so much! ♥+%d)",
+      "zh": "啊呜啊呜……哇！！（好喜欢%s！♥+%d）"
+    },
+    "my_room.react.equip": {
+      "ko": "짜잔~! %s 잘 어울리지? ♪",
+      "ja": "じゃじゃーん！%sよく似合うでしょ？♪",
+      "en": "Ta-da~! Doesn't %s look great on me? ♪",
+      "zh": "铛铛～！%s很适合我吧？♪"
+    },
+    "my_room.react.pat_0": {
+      "ko": "와~... ♪ (기분이 아주 좋아 보인다!)",
+      "ja": "わぁ〜…♪（とってもごきげんみたい！）",
+      "en": "Wah~... ♪ (Looks super happy!)",
+      "zh": "哇～……♪（看起来心情非常好！）"
+    },
+    "my_room.react.pat_1": {
+      "ko": "응~... ♪ (행복해하며 눈을 감았다)",
+      "ja": "うん〜…♪（幸せそうに目を閉じた）",
+      "en": "Mmm~... ♪ (Closed eyes happily)",
+      "zh": "嗯～……♪（幸福地闭上了眼睛）"
+    },
+    "my_room.react.pat_2": {
+      "ko": "야하~... ♥ (더 쓰다듬어 달라는 듯하다)",
+      "ja": "やは〜…♥（もっとなでてほしそう）",
+      "en": "Yaha~... ♥ (Seems to want more pets)",
+      "zh": "呀哈～……♥（好像还想再被摸摸）"
+    },
+    "my_room.react.poke_0": {
+      "ko": "으아앙...?! (깜짝 놀라 눈물이 글썽인다!)",
+      "ja": "わぁぁん…！？（びっくりして涙目に！）",
+      "en": "Waaah...?! (Startled with teary eyes!)",
+      "zh": "呜哇啊……？！（吓了一跳眼泪汪汪！）"
+    },
+    "my_room.react.poke_1": {
+      "ko": "히익...! (볼이 빨개지며 울먹였다)",
+      "ja": "ひぃっ…！（ほっぺが赤くなってうるうる）",
+      "en": "Eek...! (Blushed and sniffled)",
+      "zh": "咿呀……！（脸颊红红的快哭出来了）"
+    },
+    "my_room.react.poke_2": {
+      "ko": "와...?! (깜짝 놀라며 훌쩍였다)",
+      "ja": "わっ…！？（びっくりしてしくしく）",
+      "en": "Wah...?! (Startled with a little sniffle)",
+      "zh": "哇……？！（吓了一跳抽泣起来）"
+    },
+    "my_room.react.guest_pat_hachi_0": {
+      "ko": "하치와레: \"에헤헤~ 기분 좋아! 치이카와네 집 최고야! ♪ ♥+3\"",
+      "ja": "ハチワレ：「えへへ〜気持ちいい！ちいかわのおうち最高だね！♪ ♥+3」",
+      "en": "Hachiware: \"Hehe~ That feels nice! Chiikawa's house is the best! ♪ ♥+3\"",
+      "zh": "小八：“嘿嘿～好舒服！吉伊卡哇家最棒啦！♪ ♥+3”"
+    },
+    "my_room.react.guest_pat_hachi_1": {
+      "ko": "하치와레: \"와아~! 쓰다듬어 줘서 고마워! ♥+3\"",
+      "ja": "ハチワレ：「わぁ〜！なでてくれてありがとう！♥+3」",
+      "en": "Hachiware: \"Whoa~! Thanks for petting me! ♥+3\"",
+      "zh": "小八：“哇啊～！谢谢摸摸我！♥+3”"
+    },
+    "my_room.react.guest_pat_hachi_2": {
+      "ko": "하치와레: \"같이 있으니까 정말 포근해~ ♪ ♥+3\"",
+      "ja": "ハチワレ：「一緒にいるとほんとにあったかいね〜 ♪ ♥+3」",
+      "en": "Hachiware: \"Being together feels so cozy~ ♪ ♥+3\"",
+      "zh": "小八：“在一起真的好温暖呀～ ♪ ♥+3”"
+    },
+    "my_room.react.guest_pat_other": {
+      "ko": "%s: \"치이카와 집에 놀러 오니까 정말 포근해! ♪ ♥+3\"",
+      "ja": "%s：「ちいかわのおうちに遊びに来ると本当にほっとするね！♪ ♥+3」",
+      "en": "%s: \"Visiting Chiikawa's house feels so cozy! ♪ ♥+3\"",
+      "zh": "%s：“来吉伊卡哇家玩真的好温馨呀！♪ ♥+3”"
+    },
+    "my_room.react.guest_poke_hachi_0": {
+      "ko": "하치와레: \"와앗?! 간지러워~!! ♥+1\"",
+      "ja": "ハチワレ：「わぁっ！？くすぐったいよ〜！！♥+1」",
+      "en": "Hachiware: \"Whoa?! That tickles~!! ♥+1\"",
+      "zh": "小八：“哇呀？！好痒呀～！！♥+1”"
+    },
+    "my_room.react.guest_poke_hachi_1": {
+      "ko": "하치와레: \"어엇...! 갑자기 찌르면 깜짝 놀라잖아! ♥+1\"",
+      "ja": "ハチワレ：「うわっ…！急につついたらびっくりするよ！♥+1」",
+      "en": "Hachiware: \"Whoa...! Poking me out of nowhere startled me! ♥+1\"",
+      "zh": "小八：“哎呀……！突然戳一下会吓一跳的！♥+1”"
+    },
+    "my_room.react.guest_poke_hachi_2": {
+      "ko": "하치와레: \"히익~! 어떻게 된 거야?! ♥+1\"",
+      "ja": "ハチワレ：「ひぃっ〜！どうなっちゃったの！？♥+1」",
+      "en": "Hachiware: \"Eek~! What happened?! ♥+1\"",
+      "zh": "小八：“咿呀～！怎么回事呀？！♥+1”"
+    },
+    "my_room.react.guest_poke_other": {
+      "ko": "%s: \"앗?! 깜짝 놀랐잖아! ♥+1\"",
+      "ja": "%s：「あっ！？びっくりしたじゃないか！♥+1」",
+      "en": "%s: \"Ack?! You startled me! ♥+1\"",
+      "zh": "%s：“啊？！吓我一跳！♥+1”"
+    }
+  },
+  "characters": {
+    "chiikawa": {
+      "name": {
+        "ko": "치이카와",
+        "ja": "ちいかわ",
+        "en": "Chiikawa",
+        "zh": "吉伊卡哇"
+      },
+      "home": {
+        "ko": "치이카와의 집",
+        "ja": "ちいかわのおうち",
+        "en": "Chiikawa's House",
+        "zh": "吉伊卡哇的家"
+      },
+      "buff": {
+        "ko": "기본 주인공",
+        "ja": "主人公",
+        "en": "Main Character",
+        "zh": "主角"
+      }
+    },
+    "hachiware": {
+      "name": {
+        "ko": "하치와레",
+        "ja": "ハチワレ",
+        "en": "Hachiware",
+        "zh": "小八猫"
+      },
+      "home": {
+        "ko": "하치와레의 동굴",
+        "ja": "ハチワレの洞窟",
+        "en": "Hachiware's Cave",
+        "zh": "小八猫的洞穴"
+      },
+      "buff": {
+        "ko": "제초 보수 +20 G",
+        "ja": "草むしり報酬 +20 G",
+        "en": "Weeding Reward +20 G",
+        "zh": "除草报酬 +20 G"
+      }
+    },
+    "usagi": {
+      "name": {
+        "ko": "우사기",
+        "ja": "うさぎ",
+        "en": "Usagi",
+        "zh": "乌萨奇"
+      },
+      "home": {
+        "ko": "우사기의 하우스",
+        "ja": "うさぎのハウス",
+        "en": "Usagi's House",
+        "zh": "乌萨奇的小屋"
+      },
+      "buff": {
+        "ko": "작업 속도·보수 +25 G",
+        "ja": "作業速度・報酬 +25 G",
+        "en": "Work Speed & Reward +25 G",
+        "zh": "作业速度与报酬 +25 G"
+      }
+    },
+    "rakko": {
+      "name": {
+        "ko": "랏코",
+        "ja": "ラッコ",
+        "en": "Rakko",
+        "zh": "海獭师傅"
+      },
+      "home": {
+        "ko": "노동/토벌 접수처",
+        "ja": "労働・討伐受付所",
+        "en": "Subjugation Guild",
+        "zh": "劳动/讨伐受理处"
+      },
+      "buff": {
+        "ko": "성공 구간 확대 + 보수 +30 G",
+        "ja": "成功範囲拡大 + 報酬 +30 G",
+        "en": "Wider Sweet Spot +30 G",
+        "zh": "成功区间扩大 + 报酬 +30 G"
+      }
+    },
+    "momonga": {
+      "name": {
+        "ko": "모몽가",
+        "ja": "モモンガ",
+        "en": "Momonga",
+        "zh": "飞鼠"
+      },
+      "home": {
+        "ko": "모몽가의 아지트",
+        "ja": "モモンガのアジト",
+        "en": "Momonga's Hideout",
+        "zh": "飞鼠的秘密基地"
+      },
+      "buff": {
+        "ko": "랜덤 보너스 보수 +25 G",
+        "ja": "ランダムボーナス報酬 +25 G",
+        "en": "Random Bonus +25 G",
+        "zh": "随机额外报酬 +25 G"
+      }
+    },
+    "kurimanju": {
+      "name": {
+        "ko": "쿠리만쥬",
+        "ja": "くりまんじゅう",
+        "en": "Kurimanju",
+        "zh": "栗子馒头"
+      },
+      "home": {
+        "ko": "쿠리만쥬의 쉼터",
+        "ja": "くりまんじゅうの憩い処",
+        "en": "Kurimanju's Lounge",
+        "zh": "栗子馒头的休憩所"
+      },
+      "buff": {
+        "ko": "안정 성공 구간 +0.04",
+        "ja": "安定成功範囲 +0.04",
+        "en": "Steady Sweet Spot +0.04",
+        "zh": "稳定成功区间 +0.04"
+      }
+    },
+    "shisa": {
+      "name": {
+        "ko": "시사",
+        "ja": "シーサー",
+        "en": "Shisa",
+        "zh": "狮萨"
+      },
+      "home": {
+        "ko": "로우 라멘 상가",
+        "ja": "郎ラーメン店",
+        "en": "Rou Ramen Shop",
+        "zh": "郎拉面馆"
+      },
+      "buff": {
+        "ko": "열정 아르바이트 보수 +35 G",
+        "ja": "情熱アルバイト報酬 +35 G",
+        "en": "Enthusiastic Wage +35 G",
+        "zh": "热情打工报酬 +35 G"
+      }
+    },
+    "kani": {
+      "name": {
+        "ko": "헌책방 카니",
+        "ja": "古本屋カニ",
+        "en": "Kani",
+        "zh": "古本屋螃蟹"
+      },
+      "home": {
+        "ko": "헌책방 쉼터",
+        "ja": "古本屋の憩い処",
+        "en": "Used Bookshop",
+        "zh": "旧书店休憩处"
+      },
+      "buff": {
+        "ko": "호감도 보너스 + 보수 +20 G",
+        "ja": "好感度ボーナス + 報酬 +20 G",
+        "en": "Affection Bonus +20 G",
+        "zh": "好感度加成 + 报酬 +20 G"
+      }
+    },
+    "pochette_armor": {
+      "name": {
+        "ko": "포쉐트 갑옷 씨",
+        "ja": "ポシェットの鎧さん",
+        "en": "Pochette Armor",
+        "zh": "斜挎包盔甲先生"
+      },
+      "home": {
+        "ko": "마을 광장",
+        "ja": "村の広場",
+        "en": "Village Square",
+        "zh": "村庄广场"
+      },
+      "buff": {
+        "ko": "이벤트 안내",
+        "ja": "イベント案内",
+        "en": "Event Guide",
+        "zh": "活动向导"
+      }
+    }
+  },
+  "zones": {
+    "yard": {
+      "title": {
+        "ko": "치이카와 중앙 마을",
+        "ja": "ちいかわ中央の村",
+        "en": "Chiikawa Central Village",
+        "zh": "吉伊卡哇中央村庄"
+      },
+      "subtitle": {
+        "ko": "포근한 숲속 마을 광장",
+        "ja": "ほっこり森の村広場",
+        "en": "Cozy Forest Village Square",
+        "zh": "温馨的森林村庄广场"
+      },
+      "short": {
+        "ko": "중앙 마을",
+        "ja": "中央の村",
+        "en": "Central Village",
+        "zh": "中央村庄"
+      },
+      "map_title": {
+        "ko": "치이카와 중앙 마을 지도",
+        "ja": "ちいかわ中央の村 地図",
+        "en": "Central Village Map",
+        "zh": "吉伊卡哇中央村庄地图"
+      },
+      "unlock_hint": {
+        "ko": "중앙 마을은 언제든 자유롭게 이동할 수 있어요.",
+        "ja": "中央の村はいつでも自由に移動できます。",
+        "en": "Central Village is always open.",
+        "zh": "中央村庄随时都可以自由前往。"
+      }
+    },
+    "farm": {
+      "title": {
+        "ko": "서쪽 밭 · 채집 구역",
+        "ja": "西の畑・採取エリア",
+        "en": "West Farm · Gathering",
+        "zh": "西侧农田 · 采集区"
+      },
+      "subtitle": {
+        "ko": "싱싱한 약초가 자라는 초원",
+        "ja": "新鮮な薬草が育つ草原",
+        "en": "Meadow of Fresh Herbs & Crops",
+        "zh": "生长着新鲜药草的草地"
+      },
+      "short": {
+        "ko": "서쪽 밭",
+        "ja": "西の畑",
+        "en": "West Farm",
+        "zh": "西侧农田"
+      },
+      "map_title": {
+        "ko": "서쪽 밭 · 채집 구역 지도",
+        "ja": "西の畑・採取エリア 地図",
+        "en": "West Farm Map",
+        "zh": "西侧农田 · 采集区地图"
+      },
+      "unlock_hint": {
+        "ko": "Chapter 1을 시작하면 서쪽 밭이 열려요!",
+        "ja": "Chapter 1を始めると西の畑が解放されます！",
+        "en": "Start Chapter 1 to unlock the West Farm!",
+        "zh": "开始 Chapter 1 后即可开放西侧农田！"
+      }
+    },
+    "north": {
+      "title": {
+        "ko": "북쪽 시장 · 상점가",
+        "ja": "北の市場・商店街",
+        "en": "North Market · Shops",
+        "zh": "北侧集市 · 商店街"
+      },
+      "subtitle": {
+        "ko": "북적이는 마을 상점가 광장",
+        "ja": "にぎやかな村の商店街広場",
+        "en": "Lively Village Shopping Plaza",
+        "zh": "热闹的村庄商店街广场"
+      },
+      "short": {
+        "ko": "북쪽 시장",
+        "ja": "北の市場",
+        "en": "North Market",
+        "zh": "北侧集市"
+      },
+      "map_title": {
+        "ko": "북쪽 시장 · 상점가 지도",
+        "ja": "北の市場・商店街 地図",
+        "en": "North Market Map",
+        "zh": "北侧集市 · 商店街地图"
+      },
+      "unlock_hint": {
+        "ko": "북쪽 시장은 언제든 방문할 수 있어요!",
+        "ja": "北の市場はいつでも訪れられます！",
+        "en": "North Market is open anytime!",
+        "zh": "北侧集市随时都可以参观！"
+      }
+    },
+    "mine": {
+      "title": {
+        "ko": "동쪽 광산 · 채광 구역",
+        "ja": "東の鉱山・採掘エリア",
+        "en": "East Mine · Mining",
+        "zh": "东侧矿山 · 采矿区"
+      },
+      "subtitle": {
+        "ko": "반짝이는 광석이 잠든 바위 길",
+        "ja": "きらめく鉱石が眠る岩の道",
+        "en": "Rocky Trail of Sparkling Ore",
+        "zh": "沉睡着闪亮矿石的岩石之路"
+      },
+      "short": {
+        "ko": "동쪽 광산",
+        "ja": "東の鉱山",
+        "en": "East Mine",
+        "zh": "东侧矿山"
+      },
+      "map_title": {
+        "ko": "동쪽 광산 · 채광 구역 지도",
+        "ja": "東の鉱山・採掘エリア 地図",
+        "en": "East Mine Map",
+        "zh": "东侧矿山 · 采矿区地图"
+      },
+      "unlock_hint": {
+        "ko": "Chapter 4를 시작하면 동쪽 광산이 열려요!",
+        "ja": "Chapter 4を始めると東の鉱山が解放されます！",
+        "en": "Start Chapter 4 to unlock the East Mine!",
+        "zh": "开始 Chapter 4 后即可开放东侧矿山！"
+      }
+    },
+    "home": {
+      "title": {
+        "ko": "집 안",
+        "ja": "家の中",
+        "en": "Indoors",
+        "zh": "屋内"
+      },
+      "subtitle": {
+        "ko": "포근한 실내 공간",
+        "ja": "あたたかな室内",
+        "en": "Cozy Indoor Space",
+        "zh": "温馨的室内空间"
+      },
+      "short": {
+        "ko": "집 안",
+        "ja": "家の中",
+        "en": "Indoors",
+        "zh": "屋内"
+      },
+      "map_title": {
+        "ko": "치이카와 마을 지도",
+        "ja": "ちいかわ村の地図",
+        "en": "Chiikawa Village Map",
+        "zh": "吉伊卡哇村庄地图"
+      },
+      "unlock_hint": {
+        "ko": "",
+        "ja": "",
+        "en": "",
+        "zh": ""
+      }
+    }
+  },
+  "shops": {
+    "general_shop": {
+      "name": {
+        "ko": "일반 상점",
+        "ja": "よろず屋",
+        "en": "General Shop",
+        "zh": "杂货店"
+      },
+      "map_label": {
+        "ko": "일반상점",
+        "ja": "よろず屋",
+        "en": "General",
+        "zh": "杂货店"
+      },
+      "emote": {
+        "ko": "어서오세요! 🏪",
+        "ja": "いらっしゃいませ！🏪",
+        "en": "Welcome! 🏪",
+        "zh": "欢迎光临！🏪"
+      }
+    },
+    "clothing_shop": {
+      "name": {
+        "ko": "옷가게",
+        "ja": "お洋服屋",
+        "en": "Outfit Shop",
+        "zh": "服装店"
+      },
+      "map_label": {
+        "ko": "옷가게",
+        "ja": "お洋服屋",
+        "en": "Outfits",
+        "zh": "服装店"
+      },
+      "emote": {
+        "ko": "예쁜 옷 구경해요! 👗",
+        "ja": "かわいいお洋服を見てね！👗",
+        "en": "Browse cute outfits! 👗",
+        "zh": "来看看可爱的衣服吧！👗"
+      }
+    },
+    "landscaping_shop": {
+      "name": {
+        "ko": "조경 상점",
+        "ja": "造園ショップ",
+        "en": "Decor Shop",
+        "zh": "园艺店"
+      },
+      "map_label": {
+        "ko": "조경상점",
+        "ja": "造園店",
+        "en": "Decor",
+        "zh": "园艺店"
+      },
+      "emote": {
+        "ko": "마을을 꾸며볼까요? 🏡",
+        "ja": "村を飾ってみようか？🏡",
+        "en": "Let's decorate! 🏡",
+        "zh": "一起来装扮村庄吧？🏡"
+      }
+    },
+    "seed_shop": {
+      "name": {
+        "ko": "씨앗 상점",
+        "ja": "たねショップ",
+        "en": "Seed Shop",
+        "zh": "种子店"
+      },
+      "map_label": {
+        "ko": "씨앗상점",
+        "ja": "たね屋",
+        "en": "Seeds",
+        "zh": "种子店"
+      },
+      "emote": {
+        "ko": "싱싱한 씨앗이 가득! 🌱",
+        "ja": "新鮮なたねがいっぱい！🌱",
+        "en": "Fresh seeds galore! 🌱",
+        "zh": "满满的新鲜种子！🌱"
+      }
+    },
+    "badge_exchange_shop": {
+      "name": {
+        "ko": "증표 교환소",
+        "ja": "討伐証交換所",
+        "en": "Badge Shop",
+        "zh": "讨伐证兑换处"
+      },
+      "map_label": {
+        "ko": "증표교환",
+        "ja": "証交換所",
+        "en": "Badges",
+        "zh": "兑换处"
+      },
+      "emote": {
+        "ko": "토벌 증표로 교환해요! 🎖️",
+        "ja": "討伐証と交換しよう！🎖️",
+        "en": "Exchange badges here! 🎖️",
+        "zh": "来用讨伐证兑换吧！🎖️"
+      }
+    }
+  },
+  "phrases": {
+    "대화하기": {
+      "ja": "話す",
+      "en": "Talk",
+      "zh": "对话"
+    },
+    "선물하기": {
+      "ja": "プレゼントする",
+      "en": "Give Gift",
+      "zh": "赠送礼物"
+    },
+    "같이 다니기": {
+      "ja": "一緒に出かける",
+      "en": "Follow Me",
+      "zh": "一起同行"
+    },
+    "동행 해제": {
+      "ja": "同行を解除",
+      "en": "Stop Following",
+      "zh": "取消同行"
+    },
+    "동행 끝내기": {
+      "ja": "同行を終える",
+      "en": "Stop Following",
+      "zh": "结束同行"
+    },
+    "간식먹기": {
+      "ja": "おやつを食べる",
+      "en": "Eat Snacks",
+      "zh": "吃零食"
+    },
+    "랏코와 특훈": {
+      "ja": "ラッコと特訓",
+      "en": "Train with Rakko",
+      "zh": "和海獭师傅特训"
+    },
+    "특훈 마치기": {
+      "ja": "特訓を終える",
+      "en": "Finish Training",
+      "zh": "结束特训"
+    },
+    "닫기": {
+      "ja": "閉じる",
+      "en": "Close",
+      "zh": "关闭"
+    },
+    "구매하기": {
+      "ja": "購入する",
+      "en": "Buy",
+      "zh": "购买"
+    },
+    "판매하기": {
+      "ja": "売却する",
+      "en": "Sell",
+      "zh": "出售"
+    },
+    "교환하기": {
+      "ja": "交換する",
+      "en": "Exchange",
+      "zh": "兑换"
+    },
+    "이동": {
+      "ja": "移動する",
+      "en": "Go",
+      "zh": "前往"
+    },
+    "이동하기": {
+      "ja": "移動する",
+      "en": "Go",
+      "zh": "前往"
+    },
+    "취소": {
+      "ja": "キャンセル",
+      "en": "Cancel",
+      "zh": "取消"
+    },
+    "수락하기": {
+      "ja": "引き受ける",
+      "en": "Accept",
+      "zh": "接受"
+    },
+    "거절하기": {
+      "ja": "断る",
+      "en": "Decline",
+      "zh": "拒绝"
+    },
+    "나중에": {
+      "ja": "またあとで",
+      "en": "Later",
+      "zh": "稍后再说"
+    },
+    "의뢰 듣기": {
+      "ja": "依頼を聞く",
+      "en": "Hear Quest",
+      "zh": "听取委托"
+    },
+    "완료 보고하기": {
+      "ja": "完了を報告する",
+      "en": "Report Completion",
+      "zh": "汇报完成"
+    },
+    "진행 힌트 듣기": {
+      "ja": "ヒントを聞く",
+      "en": "Ask for Hint",
+      "zh": "听取提示"
+    },
+    "건축 시작하기": {
+      "ja": "建築を始める",
+      "en": "Start Building",
+      "zh": "开始建造"
+    },
+    "들어가기": {
+      "ja": "入る",
+      "en": "Enter",
+      "zh": "进入"
+    },
+    "나가기": {
+      "ja": "出る",
+      "en": "Exit",
+      "zh": "离开"
+    },
+    "안내": {
+      "ja": "案内",
+      "en": "Notice",
+      "zh": "提示"
+    },
+    "구역 이동": {
+      "ja": "エリア移動",
+      "en": "Area Travel",
+      "zh": "区域移动"
+    },
+    "상점 안내": {
+      "ja": "お店案内",
+      "en": "Shop Info",
+      "zh": "商店提示"
+    },
+    "대화 엿듣기": {
+      "ja": "会話を聞く",
+      "en": "Eavesdrop",
+      "zh": "旁听对话"
+    },
+    "북쪽 시장(상점가)으로 갈까?": {
+      "ja": "北の市場（商店街）へ行こうか？",
+      "en": "Head to the North Market?",
+      "zh": "要去北侧集市（商店街）吗？"
+    },
+    "서쪽 밭으로 이동할까?": {
+      "ja": "西の畑へ移動しようか？",
+      "en": "Head to the West Farm?",
+      "zh": "要去西侧农田吗？"
+    },
+    "동쪽 광산으로 갈까?": {
+      "ja": "東の鉱山へ行こうか？",
+      "en": "Head to the East Mine?",
+      "zh": "要去东侧矿山吗？"
+    },
+    "중앙 마을로 돌아갈까?": {
+      "ja": "中央の村へ戻ろうか？",
+      "en": "Return to the Central Village?",
+      "zh": "要返回中央村庄吗？"
+    },
+    "곡괭이를 들어 주세요": {
+      "ja": "つるはしを持ってください",
+      "en": "Please equip a pickaxe",
+      "zh": "请先装备矿镐"
+    },
+    "이전 챕터를 먼저 완료해 주세요!": {
+      "ja": "前のチャプターを先に完了してください！",
+      "en": "Please complete the previous chapter first!",
+      "zh": "请先完成上一章节！"
+    },
+    "📜 마을 건축허가서가 필요해요! 조경 상점·일반 상점에서 구매할 수 있어요.": {
+      "ja": "📜 村の建築許可証が必要です！造園店・よろず屋で購入できます。",
+      "en": "📜 Village Building Permit required! Buy it at the Decor or General Shop.",
+      "zh": "📜 需要村庄建筑许可证！可在园艺店或杂货店购买。"
+    },
+    "가방이 가득 찼어요! 창고에 정리하거나 판매해 보세요.": {
+      "ja": "かばんがいっぱいです！倉庫に整理するか売却してみてください。",
+      "en": "Your bag is full! Store or sell some items.",
+      "zh": "背包已满！请整理到仓库或出售部分物品。"
+    },
+    "코인이 부족해요!": {
+      "ja": "コインが足りません！",
+      "en": "Not enough coins!",
+      "zh": "金币不足！"
+    },
+    "토벌 증표가 부족해요!": {
+      "ja": "討伐証が足りません！",
+      "en": "Not enough Subjugation Badges!",
+      "zh": "讨伐证不足！"
+    },
+    "데이터가 초기화되었어요. 처음부터 다시 시작해요!": {
+      "ja": "データが初期化されました。最初からやり直しましょう！",
+      "en": "Data has been reset. Starting fresh!",
+      "zh": "数据已重置，从头开始吧！"
+    },
+    "무엇을 도와드릴까요?": {
+      "ja": "いらっしゃいませ！ご用件はなんでしょうか？",
+      "en": "Welcome! How can I help you?",
+      "zh": "欢迎光临！有什么可以帮您的？"
+    },
+    "무엇을 할까요?": {
+      "ja": "何をしますか？",
+      "en": "What would you like to do?",
+      "zh": "想做什么呢？"
+    },
+    "북쪽 시장 구경할까? ♪": {
+      "ja": "北の市場を見て回ろうか？♪",
+      "en": "Let's explore the North Market! ♪",
+      "zh": "逛逛北侧集市吧？♪"
+    },
+    "동굴 안이 아늑하지? 냄비에 챠리메라 금방 끓여 줄게!": {
+      "ja": "洞窟の中って落ち着くよね？お鍋でチャリメラすぐ作るよ！",
+      "en": "Cozy inside the cave, right? I'll whip up some Charimera in a pot right away!",
+      "zh": "洞穴里很温馨吧？我马上用锅煮一碗查理梅拉拉面！"
+    },
+    "저번에 산 파란 사스마타를 벽에 예쁘게 세워 뒀어!": {
+      "ja": "この前買った青いさすまたを壁にきれいに立てかけてあるんだ！",
+      "en": "I stood my new blue Sasumata neatly against the wall!",
+      "zh": "我把上次买的蓝色讨伐棒整整齐齐立在墙边啦！"
+    },
+    "치이카와랑 이렇게 도란도란 이야기하는 시간이 제일 좋아!": {
+      "ja": "ちいかわとこうしてのんびりおしゃべりする時間が一番好き！",
+      "en": "Chatting peacefully like this with Chiikawa is my favorite time!",
+      "zh": "最喜欢像这样和吉伊卡哇悠闲地聊天了！"
+    },
+    "어서 오십쇼! 마늘 듬뿍 로우 라멘 한 그릇 대접해 드릴게요!": {
+      "ja": "いらっしゃいませ！ニンニクたっぷりの郎ラーメンを一杯ごちそうしますね！",
+      "en": "Welcome! Let me serve you a hearty bowl of garlic-packed Rou Ramen!",
+      "zh": "欢迎光临！请享用满满蒜香的郎拉面吧！"
+    },
+    "라멘 국물 비법은 정성과 활기찬 인사랍니다!": {
+      "ja": "ラーメンのスープの秘訣は、まごころと元気なあいさつなんです！",
+      "en": "The secret to our ramen broth is heartfelt care and a cheerful greeting!",
+      "zh": "拉面汤底的秘诀是用心和元气满满的问候哦！"
+    },
+    "다음에도 힘드실 때 언제든 라멘 드시러 오세요!": {
+      "ja": "またお疲れのときはいつでもラーメンを食べに来てくださいね！",
+      "en": "Whenever you're tired, drop by anytime for a bowl of ramen!",
+      "zh": "以后累了随时都可以再来吃拉面哦！"
+    },
+    "토벌 접수처에 잘 왔다. 강한 자는 휴식도 철저히 챙기는 법이지.": {
+      "ja": "討伐受付所へよく来たな。強き者は休息も怠らぬものだ。",
+      "en": "Welcome to the Subjugation Guild. The strong know how to rest well too.",
+      "zh": "欢迎来到讨伐受理处。强者也会认真对待休息。"
+    },
+    "수련이 끝나면 함께 달콤한 파르페를 먹으러 가자꾸나.": {
+      "ja": "修練が終わったら、一緒に甘いパフェを食べに行こう。",
+      "en": "Once training is done, let's go eat a sweet parfait together.",
+      "zh": "训练结束后，一起去吃甜甜的芭菲吧。"
+    },
+    "네 용기가 날마다 커지고 있는 게 눈에 보인다!": {
+      "ja": "お前の勇気が日ごとに大きくなっているのがよくわかるぞ！",
+      "en": "I can clearly see your courage growing stronger every day!",
+      "zh": "我看得出你的勇气正在一天天变强！"
+    },
+    "어서 오세요! 조용하고 따뜻한 헌책방에 잘 오셨어요.": {
+      "ja": "いらっしゃいませ！静かで温かい古本屋へようこそ。",
+      "en": "Welcome! Come on in to my quiet, cozy used bookshop.",
+      "zh": "欢迎光临！欢迎来到安静温馨的旧书店。"
+    },
+    "재미있는 그림책을 골라 두었어요. 같이 보실래요?": {
+      "ja": "面白い絵本を選んでおきましたよ。一緒に見ませんか？",
+      "en": "I picked out a fun picture book. Would you like to read it together?",
+      "zh": "我挑了一本有趣的绘本，要一起看看吗？"
+    },
+    "차 한 잔 마시며 잠깐 쉬었다 가세요!": {
+      "ja": "お茶を一杯飲みながら、少し休んでいってくださいね！",
+      "en": "Have a cup of tea and rest for a little while!",
+      "zh": "喝杯茶稍微歇一会儿再走吧！"
+    },
+    "오늘도 만나서 정말 즐거워!": {
+      "ja": "今日も会えてとってもうれしいよ！",
+      "en": "So happy to see you today too!",
+      "zh": "今天见到你也很开心！"
+    },
+    "우리 앞으로도 자주 놀러 오자!": {
+      "ja": "これからもまたたくさん遊びに来ようね！",
+      "en": "Let's hang out together often from now on!",
+      "zh": "以后我们也要经常一起玩哦！"
+    },
+    "마을 복귀": {
+      "ja": "村へ戻る",
+      "en": "Return to Village",
+      "zh": "返回村庄"
+    },
+    "마을로 돌아갈까?": {
+      "ja": "村へ戻ろうか？",
+      "en": "Return to the village?",
+      "zh": "要返回村子吗？"
+    },
+    "구역 잠금 안내": {
+      "ja": "エリアロック案内",
+      "en": "Area Locked",
+      "zh": "区域未开放"
+    },
+    "확인": {
+      "ja": "確認",
+      "en": "OK",
+      "zh": "确定"
+    },
+    "물 주기": {
+      "ja": "水をあげる",
+      "en": "Water",
+      "zh": "浇水"
+    },
+    "수확하기": {
+      "ja": "収穫する",
+      "en": "Harvest",
+      "zh": "收获"
+    },
+    "시든 작물 뽑기": {
+      "ja": "枯れた作物を抜く",
+      "en": "Clear Withered",
+      "zh": "拔除枯萎作物"
+    },
+    "텃밭 안내": {
+      "ja": "畑の案内",
+      "en": "Farm Notice",
+      "zh": "农田提示"
+    },
+    "텃밭 심기 불가": {
+      "ja": "植えられません",
+      "en": "Cannot Plant",
+      "zh": "无法种植"
+    },
+    "물뿌리개를 손에 들어야 물을 줄 수 있어요!": {
+      "ja": "じょうろを手に持たないと水をあげられません！",
+      "en": "Equip a watering can to water crops!",
+      "zh": "请先手持洒水壶再浇水！"
+    },
+    "물뿌리개가 필요해!": {
+      "ja": "じょうろが必要だよ！",
+      "en": "Need a watering can!",
+      "zh": "需要洒水壶！"
+    },
+    "씨앗이 필요해!": {
+      "ja": "たねが必要だよ！",
+      "en": "Need seeds!",
+      "zh": "需要种子！"
+    },
+    "시든 작물을 먼저 뽑아 치운 뒤 물을 줄 수 있어요.": {
+      "ja": "先に枯れた作物を抜いてから水をあげてください。",
+      "en": "Clear the withered crop before watering.",
+      "zh": "请先拔除枯萎作物再浇水。"
+    },
+    "💧 물뿌리개로 물을 주어 수분감이 100%로 촉촉해졌어요!": {
+      "ja": "💧 じょうろで水をあげて水分が100%になりました！",
+      "en": "💧 Watered the plot! Moisture is now 100%!",
+      "zh": "💧 用洒水壶浇完水，水分恢复到100%啦！"
+    },
+    "지금은 물을 줄 수 없어요.": {
+      "ja": "今は水をあげられません。",
+      "en": "Cannot water right now.",
+      "zh": "现在无法浇水。"
+    },
+    "지금은 수확할 수 없어요.": {
+      "ja": "今は収穫できません。",
+      "en": "Cannot harvest right now.",
+      "zh": "现在无法收获。"
+    },
+    "이미 물을 주고 있어요!": {
+      "ja": "すでに水をあげています！",
+      "en": "Already watering!",
+      "zh": "正在浇水中！"
+    },
+    "여기에 심을 수 없어요!": {
+      "ja": "ここには植えられません！",
+      "en": "Cannot plant here!",
+      "zh": "这里无法种植！"
+    },
+    "밭 블럭이 준비되지 않았어요.": {
+      "ja": "畑ブロックの準備ができていません。",
+      "en": "Farm plot is not ready.",
+      "zh": "农田块尚未就绪。"
+    },
+    "인벤토리에 심을 수 있는 씨앗이 없어요!\n마을 씨앗 상점에서 씨앗을 구매한 뒤 빈 밭 블럭을 눌러 심어 보세요.": {
+      "ja": "かばんに植えられるたねがありません！\n村のたねショップでたねを買ってから空き畑をタップして植えてみよう。",
+      "en": "You have no plantable seeds in your bag!\nBuy seeds at the Seed Shop, then tap an empty farm plot to plant.",
+      "zh": "背包里没有可种植的种子！\n请在村庄种子店购买种子后，点击空农田块进行种植。"
+    },
+    "인벤토리에 심을 수 있는 씨앗이 부족해요!\n마을 씨앗 상점에서 씨앗을 구매한 뒤 다시 시도해 주세요.": {
+      "ja": "かばんに植えられるたねが足りません！\n村のたねショップでたねを買ってからもう一度お試しください。",
+      "en": "Not enough seeds in your bag!\nBuy more at the Seed Shop and try again.",
+      "zh": "背包里可种植的种子不足！\n请在村庄种子店购买后再试。"
+    },
+    "북쪽 시장 · 일반 상점": {
+      "ja": "北の市場 · よろず屋",
+      "en": "North Market · General Shop",
+      "zh": "北侧集市 · 杂货店"
+    },
+    "북쪽 시장 · 옷가게": {
+      "ja": "北の市場 · お洋服屋",
+      "en": "North Market · Outfit Shop",
+      "zh": "北侧集市 · 服装店"
+    },
+    "북쪽 시장 · 조경 · 가구 상점": {
+      "ja": "北の市場 · 造園・家具ショップ",
+      "en": "North Market · Decor & Furniture",
+      "zh": "北侧集市 · 园艺·家具店"
+    },
+    "북쪽 시장 · 씨앗 상점": {
+      "ja": "北の市場 · たねショップ",
+      "en": "North Market · Seed Shop",
+      "zh": "北侧集市 · 种子店"
+    },
+    "북쪽 시장 · 토벌 증표 교환소": {
+      "ja": "北の市場 · 討伐証交換所",
+      "en": "North Market · Badge Exchange",
+      "zh": "北侧集市 · 讨伐证兑换处"
+    },
+    "어서 오세요! 간식과 도구를 구매하시겠어요, 아니면 가방 속 물건을 판매하시겠어요?": {
+      "ja": "いらっしゃいませ！おやつや道具を買いますか？それともかばんの物を売りますか？",
+      "en": "Welcome! Would you like to buy snacks & tools, or sell items from your bag?",
+      "zh": "欢迎光临！您想购买零食和工具，还是出售背包里的物品呢？"
+    },
+    "어서 오세요! 예쁜 의상과 모자를 둘러보시겠어요, 아니면 가방 속 물건을 판매하시겠어요?": {
+      "ja": "いらっしゃいませ！かわいい衣装や帽子を見ますか？それともかばんの物を売りますか？",
+      "en": "Welcome! Would you like to browse cute outfits & hats, or sell items from your bag?",
+      "zh": "欢迎光临！您想看看可爱的服装和帽子，还是出售背包里的物品呢？"
+    },
+    "어서 오세요! 마을 조경과 가구를 구매하시겠어요, 아니면 가방 속 물건을 판매하시겠어요?": {
+      "ja": "いらっしゃいませ！村の造園アイテムや家具を買いますか？それともかばんの物を売りますか？",
+      "en": "Welcome! Would you like to buy village decor & furniture, or sell items from your bag?",
+      "zh": "欢迎光临！您想购买村庄园艺和家具，还是出售背包里的物品呢？"
+    },
+    "어서 오세요! 싱싱한 씨앗과 들꽃을 구매하시겠어요, 아니면 가방 속 물건을 판매하시겠어요?": {
+      "ja": "いらっしゃいませ！新鮮なたねや野花を買いますか？それともかばんの物を売りますか？",
+      "en": "Welcome! Would you like to buy fresh seeds & wildflowers, or sell items from your bag?",
+      "zh": "欢迎光临！您想购买新鲜种子和野花，还是出售背包里的物品呢？"
+    },
+    "어서 오세요! 토벌 증표로 보상을 교환하시겠어요, 아니면 가방 속 물건을 판매하시겠어요?": {
+      "ja": "いらっしゃいませ！討伐証で報酬と交換しますか？それともかばんの物を売りますか？",
+      "en": "Welcome! Would you like to trade Subjugation Badges for rewards, or sell items from your bag?",
+      "zh": "欢迎光临！您想用讨伐证兑换奖励，还是出售背包里的物品呢？"
+    },
+    "흙길 (1×1)": {
+      "ja": "土の道 (1×1)",
+      "en": "Dirt Path (1×1)",
+      "zh": "土路 (1×1)"
+    },
+    "잔디밭 (1×1)": {
+      "ja": "芝生 (1×1)",
+      "en": "Grass Tile (1×1)",
+      "zh": "草地 (1×1)"
+    },
+    "맨땅 (1×1)": {
+      "ja": "更地 (1×1)",
+      "en": "Bare Ground (1×1)",
+      "zh": "空地 (1×1)"
+    },
+    "디딤돌": {
+      "ja": "飛び石",
+      "en": "Stepping Stone",
+      "zh": "踏脚石"
+    },
+    "울타리": {
+      "ja": "柵",
+      "en": "Fence",
+      "zh": "栅栏"
+    },
+    "나무": {
+      "ja": "木",
+      "en": "Tree",
+      "zh": "树"
+    },
+    "작은 수풀": {
+      "ja": "小さな茂み",
+      "en": "Small Bush",
+      "zh": "小灌木"
+    },
+    "조경 소품": {
+      "ja": "造園アイテム",
+      "en": "Decor Prop",
+      "zh": "园艺摆件"
+    },
+    "광장 의자": {
+      "ja": "広場のイス",
+      "en": "Plaza Chair",
+      "zh": "广场椅子"
+    },
+    "원목 의자": {
+      "ja": "木製イス",
+      "en": "Wooden Chair",
+      "zh": "原木椅子"
+    },
+    "통나무 벤치": {
+      "ja": "丸太ベンチ",
+      "en": "Log Bench",
+      "zh": "原木长椅"
+    },
+    "피크닉 스툴": {
+      "ja": "ピクニックスツール",
+      "en": "Picnic Stool",
+      "zh": "野餐凳"
+    },
+    "피크닉 테이블": {
+      "ja": "ピクニックテーブル",
+      "en": "Picnic Table",
+      "zh": "野餐桌"
+    },
+    "마을 호수": {
+      "ja": "村の池",
+      "en": "Village Pond",
+      "zh": "村庄池塘"
+    },
+    "제초 검정 접수대": {
+      "ja": "草むしり検定受付台",
+      "en": "Weeding Exam Board",
+      "zh": "除草检定报名处"
+    },
+    "농장 창고": {
+      "ja": "農場の倉庫",
+      "en": "Farm Shed",
+      "zh": "农场仓库"
+    },
+    "광산 카트": {
+      "ja": "鉱山トロッコ",
+      "en": "Mine Cart",
+      "zh": "矿车"
+    },
+    "꾸미기 모드를 종료했어요.": {
+      "ja": "装飾モードを終了しました。",
+      "en": "Exited Decorate Mode.",
+      "zh": "已退出装扮模式。"
+    },
+    "꾸미기 변경 사항을 저장했어요!": {
+      "ja": "装飾の変更を保存しました！",
+      "en": "Decorate changes saved!",
+      "zh": "已保存装扮更改！"
+    },
+    "저장하지 않고 원래 상태로 되돌렸어요.": {
+      "ja": "保存せず元の状態に戻しました。",
+      "en": "Changes discarded and restored.",
+      "zh": "未保存并已恢复原状。"
+    },
+    "✅ 잔디밭 이동 · 기존 [흙길 타일]을 가방에 회수했어요! (저장 시 확정)": {
+      "ja": "✅ 芝生を移動 · 元の［土の道タイル］をかばんに回収しました！（保存で確定）",
+      "en": "✅ Moved grass tile · Returned [Dirt Path Tile] to bag! (Confirmed on Save)",
+      "zh": "✅ 已移动草地 · 原［土路地砖］已收回背包！（保存时确认）"
+    },
+    "📜 건축허가서가 필요해요! 상점에서 [마을 건축허가서]를 구매해 주세요.": {
+      "ja": "📜 建築許可証が必要です！お店で［村の建築許可証］を購入してください。",
+      "en": "📜 Building Permit required! Buy [Village Building Permit] at the shop.",
+      "zh": "📜 需要建筑许可证！请在商店购买［村庄建筑许可证］。"
+    },
+    "📜 마을 건축허가서가 필요해요! 조경 상점·일반 상점에서 구매해 주세요.": {
+      "ja": "📜 村の建築許可証が必要です！造園店・よろず屋で購入してください。",
+      "en": "📜 Village Building Permit required! Buy it at the Decor or General Shop.",
+      "zh": "📜 需要村庄建筑许可证！请在园艺店或杂货店购买。"
+    },
+    "마을 건축허가서(300 G)가 필요해요! 조경 상점·일반 상점에서 구매해 주세요.": {
+      "ja": "村の建築許可証（300 G）が必要です！造園店・よろず屋で購入してください。",
+      "en": "Village Building Permit (300 G) required! Buy it at the Decor or General Shop.",
+      "zh": "需要村庄建筑许可证（300 G）！请在园艺店或杂货店购买。"
+    },
+    "🏗️ 탑뷰 꾸미기 ON! 대상을 꾹 눌러(Hold) 드래그로 옮기거나 탭해 선택해 보세요.": {
+      "ja": "🏗️ トップビュー装飾ON！対象を長押し(Hold)で移動、またはタップして選択できます。",
+      "en": "🏗️ Top-View Decorate ON! Press & hold to drag objects, or tap to select.",
+      "zh": "🏗️ 俯视装扮已开启！长按对象拖动位置，或点击进行选择。"
+    },
+    "🚫 중앙 광장 구조물은 이동·꾸미기 대상에서 제외되어 있어요!": {
+      "ja": "🚫 中央広場の建物は移動・装飾の対象外です！",
+      "en": "🚫 Central plaza structures cannot be moved or edited!",
+      "zh": "🚫 中央广场的建筑不可移动或装扮！"
+    },
+    "🚫 중앙 광장은 꾸미기 및 구조물 이동에서 제외된 보호 구역이에요!": {
+      "ja": "🚫 中央広場は装飾・移動の対象外の保護エリアです！",
+      "en": "🚫 Central plaza is a protected area and cannot be edited!",
+      "zh": "🚫 中央广场为保护区域，不可装扮或移动！"
+    },
+    "가방이 가득 차서 기존 바닥을 회수할 수 없어요!": {
+      "ja": "かばんがいっぱいで元の床を回収できません！",
+      "en": "Bag is full—cannot reclaim the old floor tile!",
+      "zh": "背包已满，无法回收原有地面！"
+    },
+    "가방이 가득 차서 기존 흙길을 회수할 수 없어요!": {
+      "ja": "かばんがいっぱいで元の土の道を回収できません！",
+      "en": "Bag is full—cannot reclaim the old dirt path!",
+      "zh": "背包已满，无法回收原有土路！"
+    },
+    "중앙 광장 안쪽에는 바닥 타일을 깔 수 없어요!": {
+      "ja": "中央広場の内側には床タイルを敷けません！",
+      "en": "Cannot place floor tiles inside the central plaza!",
+      "zh": "中央广场内部无法铺设地砖！"
+    },
+    "호수 위에는 바닥 타일을 깔 수 없어요!": {
+      "ja": "池の上には床タイルを敷けません！",
+      "en": "Cannot place floor tiles over the pond!",
+      "zh": "池塘上方无法铺设地砖！"
+    },
+    "여기로는 옮길 수 없어요!": {
+      "ja": "ここへは移動できません！",
+      "en": "Cannot move here!",
+      "zh": "无法移动到这里！"
+    },
+    "여기에 추가할 수 없어요!": {
+      "ja": "ここには追加できません！",
+      "en": "Cannot add here!",
+      "zh": "无法添加到这里！"
+    },
+    "배치할 수 없어요!": {
+      "ja": "配置できません！",
+      "en": "Cannot place here!",
+      "zh": "无法摆放！"
+    },
+    "이미 같은 바닥이 깔려 있어요!": {
+      "ja": "すでに同じ床が敷かれています！",
+      "en": "The same floor tile is already placed here!",
+      "zh": "这里已经铺设了相同的地面！"
+    },
+    "이미 잔디밭이 깔려 있는 칸이에요!": {
+      "ja": "すでに芝生が敷かれているマスです！",
+      "en": "Grass is already on this tile!",
+      "zh": "这格已经是草地了！"
+    },
+    "이미 흙길이 깔려 있는 칸이에요!": {
+      "ja": "すでに土の道が敷かれているマスです！",
+      "en": "Dirt path is already on this tile!",
+      "zh": "这格已经是土路了！"
+    },
+    "다른 구조물과 겹쳐서 옮길 수 없어요!": {
+      "ja": "他の建物と重なるため移動できません！",
+      "en": "Overlaps another structure—cannot move!",
+      "zh": "与其他建筑重叠，无法移动！"
+    },
+    "건물 출입문 앞은 막을 수 없어요!": {
+      "ja": "建物の出入り口の前はふさげません！",
+      "en": "Cannot block a building doorway!",
+      "zh": "不能挡住建筑门口！"
+    },
+    "구역 이동 입구(포탈) 앞은 막을 수 없어요!": {
+      "ja": "エリア移動の出入り口前はふさげません！",
+      "en": "Cannot block an area exit portal!",
+      "zh": "不能挡住区域出入口！"
+    },
+    "그 방향으로는 출입문이 막혀 회전할 수 없어요!": {
+      "ja": "その向きは出入り口がふさがるため回転できません！",
+      "en": "Cannot rotate that way—the doorway would be blocked!",
+      "zh": "朝该方向会挡住门口，无法旋转！"
+    },
+    "작물이 심겨 있는 밭 블럭은 옮길 수 없어요!": {
+      "ja": "作物が植えられている畑ブロックは移動できません！",
+      "en": "Cannot move a farm plot while a crop is planted!",
+      "zh": "种有作物的农田块无法移动！"
+    },
+    "빈 칸을 탭해 추가하세요!": {
+      "ja": "空きマスをタップして追加してください！",
+      "en": "Tap an empty tile to add!",
+      "zh": "点击空格子进行添加！"
+    },
+    "맨땅·다른 바닥 칸을 탭해 채우거나 교체하세요!": {
+      "ja": "更地や他の床マスをタップして埋めるか交換してください！",
+      "en": "Tap bare ground or another floor tile to fill or replace!",
+      "zh": "点击空地或其他地面格进行铺设或替换！"
+    },
+    "야외 구역(마을·밭·시장·광산)에서 마을 꾸미기를 열 수 있어요!": {
+      "ja": "屋外エリア（村・畑・市場・鉱山）で村の装飾を開けます！",
+      "en": "Open Village Decorate in an outdoor area (Village, Farm, Market, or Mine)!",
+      "zh": "只能在室外区域（村庄、农田、集市、矿山）开启村庄装扮！"
+    },
+    "내 집(치이카와의 집) 안에서만 가구를 편집·배치할 수 있어요!": {
+      "ja": "マイハウス（ちいかわのおうち）の中でのみ家具を編集・配置できます！",
+      "en": "You can only edit and place furniture inside Chiikawa's House!",
+      "zh": "只能在自己家（吉伊卡哇的家）室内编辑和摆放家具！"
+    },
+    "배치·심기 모드를 취소했어요.": {
+      "ja": "配置・植えるモードをキャンセルしました。",
+      "en": "Cancelled placement/planting mode.",
+      "zh": "已取消摆放/种植模式。"
+    },
+    "밭 심기 모드를 취소했어요.": {
+      "ja": "畑の種まきモードをキャンセルしました。",
+      "en": "Cancelled farm planting mode.",
+      "zh": "已取消农田播种模式。"
+    },
+    "⛏️ 곡괭이를 들어 주세요! 가방에서 [광산 곡괭이]를 장착한 뒤 바위를 클릭해 채굴할 수 있어요.": {
+      "ja": "⛏️ つるはしを持ってください！かばんから［鉱山のつるはし］を装備して岩をクリックしましょう。",
+      "en": "⛏️ Please equip a pickaxe! Equip [Mine Pickaxe] from your bag, then tap rocks to mine.",
+      "zh": "⛏️ 请装备矿镐！从背包装备［矿山矿镐］后点击岩石即可开采。"
+    },
+    "어라?! 엉뚱한 아이템이 뽑혔어요!": {
+      "ja": "あれっ！？思わぬアイテムが抜けちゃった！",
+      "en": "Whoa?! You pulled out a quirky item!",
+      "zh": "咦？！拔出了意想不到的东西！"
+    },
+    "어라?! 엉뚱한 아이템이 나왔어요!": {
+      "ja": "あれっ！？思わぬアイテムが出てきたよ！",
+      "en": "Whoa?! A quirky item popped out!",
+      "zh": "咦？！掉出了意想不到的东西！"
+    },
+    "30분이 지나 보자기가 사라졌어요.": {
+      "ja": "30分が経過し、風呂敷が消えました。",
+      "en": "30 minutes passed and the bundle vanished.",
+      "zh": "已过30分钟，包袱消失了。"
+    },
+    "3분이 지나 바닥의 광물이 사라졌어요.": {
+      "ja": "3分が経過し、地面の鉱物が消えました。",
+      "en": "3 minutes passed and the ground mineral vanished.",
+      "zh": "已过3分钟，地上的矿物消失了。"
+    },
+    "조금 더 가까이 다가가서 보자기를 터치해 주세요!": {
+      "ja": "もう少し近づいてから風呂敷をタップしてください！",
+      "en": "Move a little closer and tap the bundle!",
+      "zh": "请再走近一点点击包袱拾取！"
+    },
+    "반짝이는 광석 조각이 가득 실린 아기자기한 미니 광산 카트예요!\n주변의 빛나는 광맥을 클릭해 채광해 보세요 ♪": {
+      "ja": "きらめく鉱石のかけらが詰まった可愛いミニ鉱山トロッコです！\n周りの光る鉱脈をクリックして採掘してみましょう ♪",
+      "en": "A cute mini mine cart packed with sparkling ore shards!\nTap the glowing ore veins nearby to mine ♪",
+      "zh": "一辆装满闪亮矿石碎片的可爱迷你矿车！\n点击周围发光的矿脉开始采矿吧 ♪"
+    },
+    "작은 농장 창고와 도구함이에요!\n물뿌리개, 호미, 여분 씨앗이 알뜰하게 정리되어 있어요.": {
+      "ja": "小さな農場の倉庫と道具箱です！\nじょうろ、クワ、予備のたねがきれいに並んでいます。",
+      "en": "A cozy farm shed and toolbox!\nWatering cans, hoes, and spare seeds are neatly organized inside.",
+      "zh": "小巧的农场仓库和工具箱！\n洒水壶、锄头和备用种子整整齐齐地收纳在里面。"
+    },
+    "시사의 라멘 가게": {
+      "ja": "シーサーのラーメン屋",
+      "en": "Shisa's Ramen Shop",
+      "zh": "狮萨的拉面店"
+    },
+    "🍜 랑(郎) 라멘 주문 (120 G)": {
+      "ja": "🍜 郎ラーメンを注文 (120 G)",
+      "en": "🍜 Order Rou Ramen (120 G)",
+      "zh": "🍜 点一碗郎拉面 (120 G)"
+    },
+    "🍜 로우 라멘 주문 (130 G)": {
+      "ja": "🍜 ロウラーメンを注文 (130 G)",
+      "en": "🍜 Order Special Ramen (130 G)",
+      "zh": "🍜 点一碗特制郎拉面 (130 G)"
+    },
+    "잠시 쉬었다 갈게요": {
+      "ja": "少し休んでいきます",
+      "en": "I'll just rest for a bit",
+      "zh": "我先坐着休息一会儿"
+    },
+    "건축 안내": {
+      "ja": "建築案内",
+      "en": "Build Notice",
+      "zh": "建造提示"
+    },
+    "건축 확인": {
+      "ja": "建築確認",
+      "en": "Build Confirm",
+      "zh": "建造确认"
+    },
+    "부지 안내": {
+      "ja": "土地案内",
+      "en": "Plot Notice",
+      "zh": "空地提示"
+    },
+    "완공 안내": {
+      "ja": "完成案内",
+      "en": "Complete Notice",
+      "zh": "完工提示"
+    },
+    "부재중 안내": {
+      "ja": "お留守案内",
+      "en": "Away Notice",
+      "zh": "外出提示"
+    },
+    "공사 시작하기": {
+      "ja": "工事を始める",
+      "en": "Start Construction",
+      "zh": "开始施工"
+    },
+    "공사 완료 · 무료 완공": {
+      "ja": "工事完了 · 無料完成",
+      "en": "Finish Building (Free)",
+      "zh": "施工完成 · 免费完工"
+    },
+    "나중에 할래요": {
+      "ja": "またあとで",
+      "en": "Maybe later",
+      "zh": "以后再说"
+    },
+    "조금 더 기다릴게요": {
+      "ja": "もう少し待ちます",
+      "en": "Wait a bit longer",
+      "zh": "再等一会儿"
+    },
+    "완공 조건이 아직 부족해요.": {
+      "ja": "まだ完成条件が足りません。",
+      "en": "Completion requirements not met yet.",
+      "zh": "尚未满足完工条件。"
+    },
+    "제초 검정 시험": {
+      "ja": "草むしり検定試験",
+      "en": "Weeding License Exam",
+      "zh": "除草检定考试"
+    },
+    "응시료가 부족해요!": {
+      "ja": "受験料が足りません！",
+      "en": "Not enough gold for the entry fee!",
+      "zh": "报名费不足！"
+    },
+    "데이터가 초기화되었어요! 1챕터부터 새로 시작해 보세요.": {
+      "ja": "データが初期化されました！チャプター1から新しく始めましょう。",
+      "en": "Data reset! Start fresh from Chapter 1.",
+      "zh": "数据已重置！从第1章重新开始吧。"
+    },
+    "⬅ 서쪽 밭": {
+      "ja": "⬅ 西の畑",
+      "en": "⬅ West Farm",
+      "zh": "⬅ 西侧农田"
+    },
+    "➡ 동쪽 광산": {
+      "ja": "➡ 東の鉱山",
+      "en": "➡ East Mine",
+      "zh": "➡ 东侧矿山"
+    },
+    "채광 결과": {
+      "ja": "採掘結果",
+      "en": "Mining Result",
+      "zh": "采矿结果"
+    },
+    "간식 상자": {
+      "ja": "おやつ箱",
+      "en": "Snack Crate",
+      "zh": "零食箱"
+    },
+    "고서 더미": {
+      "ja": "古書の山",
+      "en": "Antique Book Stacks",
+      "zh": "古书堆"
+    },
+    "곰돌이 귀 원목 침대": {
+      "ja": "くま耳ウッドベッド",
+      "en": "Bear-Ear Wood Bed",
+      "zh": "小熊耳原木床"
+    },
+    "곰돌이 인형": {
+      "ja": "くまのぬいぐるみ",
+      "en": "Teddy Bear Plush",
+      "zh": "小熊玩偶"
+    },
+    "과자 소품 테이블": {
+      "ja": "お菓子テーブル",
+      "en": "Sweet Snack Table",
+      "zh": "点心小桌"
+    },
+    "구름 1인 안락의자": {
+      "ja": "雲の1人掛けチェア",
+      "en": "Cloud Armchair",
+      "zh": "云朵单人沙发椅"
+    },
+    "기사풍 검 거치대": {
+      "ja": "騎士風ソードラック",
+      "en": "Knight Sword Rack",
+      "zh": "骑士风剑架"
+    },
+    "냄비와 그릇 선반": {
+      "ja": "鍋と丼の棚",
+      "en": "Pot & Bowl Shelf",
+      "zh": "汤锅与碗架"
+    },
+    "넓은 좌식 원목 상": {
+      "ja": "広いローテーブル",
+      "en": "Low Wood Table",
+      "zh": "宽敞原木矮桌"
+    },
+    "높은 파스텔 책장": {
+      "ja": "背の高いパステル本棚",
+      "en": "Tall Pastel Bookcase",
+      "zh": "高款马卡龙书架"
+    },
+    "달빛 별 플로어 스탠드": {
+      "ja": "月星フロアスタンド",
+      "en": "Moon & Star Floor Lamp",
+      "zh": "月星落地灯"
+    },
+    "달콤한 디저트 테이블": {
+      "ja": "スイーツテーブル",
+      "en": "Sweet Dessert Table",
+      "zh": "甜蜜甜点桌"
+    },
+    "독서 의자": {
+      "ja": "読書チェア",
+      "en": "Reading Chair",
+      "zh": "阅读椅"
+    },
+    "독서 테이블": {
+      "ja": "読書テーブル",
+      "en": "Reading Table",
+      "zh": "阅读桌"
+    },
+    "동굴 이불": {
+      "ja": "洞窟のおふとん",
+      "en": "Cave Futon",
+      "zh": "洞穴被褥"
+    },
+    "동화 버섯 스탠드": {
+      "ja": "童話きのこランプ",
+      "en": "Fairy Mushroom Lamp",
+      "zh": "童话蘑菇台灯"
+    },
+    "라멘 카운터": {
+      "ja": "ラーメンカウンター",
+      "en": "Ramen Counter",
+      "zh": "拉面吧台"
+    },
+    "라멘집 카운터 의자": {
+      "ja": "カウンタースツール",
+      "en": "Ramen Counter Stool",
+      "zh": "拉面店吧台凳"
+    },
+    "라운지 의자": {
+      "ja": "ラウンジチェア",
+      "en": "Lounge Chair",
+      "zh": "休闲椅"
+    },
+    "목도리 눈사람 인형": {
+      "ja": "マフラー雪だるま人形",
+      "en": "Scarf Snowman Doll",
+      "zh": "围巾雪人玩偶"
+    },
+    "몽글 구름 침대": {
+      "ja": "もくもく雲ベッド",
+      "en": "Fluffy Cloud Bed",
+      "zh": "蓬松云朵床"
+    },
+    "미니 나무 책장": {
+      "ja": "ミニ木製本棚",
+      "en": "Mini Wood Bookshelf",
+      "zh": "迷你木书架"
+    },
+    "미니 파스텔 책장": {
+      "ja": "ミニパステル本棚",
+      "en": "Mini Pastel Shelf",
+      "zh": "迷你马卡龙书架"
+    },
+    "민트 미니 서랍장": {
+      "ja": "ミントミニチェスト",
+      "en": "Mint Mini Chest",
+      "zh": "薄荷迷你抽屉柜"
+    },
+    "민트 방석": {
+      "ja": "ミント座布団",
+      "en": "Mint Cushion",
+      "zh": "薄荷坐垫"
+    },
+    "반짝 크리스마스 트리": {
+      "ja": "きらめきクリスマスツリー",
+      "en": "Sparkling Christmas Tree",
+      "zh": "闪耀圣诞树"
+    },
+    "방석": {
+      "ja": "座布団",
+      "en": "Floor Cushion",
+      "zh": "坐垫"
+    },
+    "별 쿠션 방석": {
+      "ja": "星クッション座布団",
+      "en": "Star Plush Cushion",
+      "zh": "星星抱枕坐垫"
+    },
+    "분홍 리본 서랍장": {
+      "ja": "ピンクリボンチェスト",
+      "en": "Pink Ribbon Dresser",
+      "zh": "粉色蝴蝶结抽屉柜"
+    },
+    "술병 선반": {
+      "ja": "お酒ボトル棚",
+      "en": "Bottle Shelf",
+      "zh": "酒瓶架"
+    },
+    "식권·셀프 물 코너": {
+      "ja": "食券・セルフ水コーナー",
+      "en": "Ticket & Self-Water Station",
+      "zh": "餐券与自助饮水区"
+    },
+    "아기자기 원목 책상": {
+      "ja": "かわいい木製デスク",
+      "en": "Cozy Study Desk",
+      "zh": "精致原木书桌"
+    },
+    "안주 상": {
+      "ja": "おつまみ膳",
+      "en": "Snack Tray Table",
+      "zh": "下酒菜矮桌"
+    },
+    "연분홍 구름 침대": {
+      "ja": "薄ピンク雲ベッド",
+      "en": "Pink Cloud Bed",
+      "zh": "浅粉云朵床"
+    },
+    "우사기의 방망이": {
+      "ja": "うさぎの討伐棒",
+      "en": "Usagi's Club",
+      "zh": "乌萨奇的讨伐棒"
+    },
+    "원목 미니 스툴": {
+      "ja": "木製ミニスツール",
+      "en": "Wood Low Stool",
+      "zh": "原木迷你凳"
+    },
+    "원목 서랍장": {
+      "ja": "木製チェスト",
+      "en": "Wood Dresser",
+      "zh": "原木抽屉柜"
+    },
+    "작은 나무 테이블": {
+      "ja": "小さな木製テーブル",
+      "en": "Small Wood Table",
+      "zh": "小木桌"
+    },
+    "작은 난로": {
+      "ja": "小さなストーブ",
+      "en": "Small Stove",
+      "zh": "小暖炉"
+    },
+    "작은 화로": {
+      "ja": "小さな火鉢",
+      "en": "Small Hibachi",
+      "zh": "小火盆"
+    },
+    "주방 조리대": {
+      "ja": "厨房カウンター",
+      "en": "Kitchen Prep Counter",
+      "zh": "厨房料理台"
+    },
+    "책 더미": {
+      "ja": "本の山",
+      "en": "Book Piles",
+      "zh": "书堆"
+    },
+    "카메라": {
+      "ja": "カメラ",
+      "en": "Camera",
+      "zh": "相机"
+    },
+    "캠핑 스툴": {
+      "ja": "キャンプスツール",
+      "en": "Camping Stool",
+      "zh": "露营凳"
+    },
+    "크리스마스 선물 더미": {
+      "ja": "クリスマスプレゼントの山",
+      "en": "Christmas Gift Stack",
+      "zh": "圣诞礼物堆"
+    },
+    "크리스마스 캔들 스탠드": {
+      "ja": "クリスマスキャンドルスタンド",
+      "en": "Christmas Candle Stand",
+      "zh": "圣诞烛台灯"
+    },
+    "크리스마스 케이크 테이블": {
+      "ja": "クリスマスケーキテーブル",
+      "en": "Christmas Cake Table",
+      "zh": "圣诞蛋糕桌"
+    },
+    "크리스마스 포근 침대": {
+      "ja": "クリスマスあったかベッド",
+      "en": "Cozy Christmas Bed",
+      "zh": "圣诞暖绒床"
+    },
+    "클래식 원목 옷장": {
+      "ja": "クラシック木製クローゼット",
+      "en": "Classic Wood Wardrobe",
+      "zh": "经典原木衣橱"
+    },
+    "클로버 원목 스툴": {
+      "ja": "クローバー木製スツール",
+      "en": "Clover Wood Stool",
+      "zh": "四叶草原木凳"
+    },
+    "토끼 귀 쿠션 의자": {
+      "ja": "うさぎ耳クッションチェア",
+      "en": "Bunny-Ear Cushion Chair",
+      "zh": "兔耳坐垫椅"
+    },
+    "트로피 선반": {
+      "ja": "トロフィー棚",
+      "en": "Trophy Shelf",
+      "zh": "奖杯架"
+    },
+    "파란 기타": {
+      "ja": "青いギター",
+      "en": "Blue Guitar",
+      "zh": "蓝色吉他"
+    },
+    "파스텔 옷장": {
+      "ja": "パステルクローゼット",
+      "en": "Pastel Wardrobe",
+      "zh": "马卡龙衣橱"
+    },
+    "파스텔 원목 의자": {
+      "ja": "パステル木製チェア",
+      "en": "Pastel Wood Chair",
+      "zh": "马卡龙原木椅"
+    },
+    "파스텔 장난감 수납함": {
+      "ja": "パステルおもちゃ箱",
+      "en": "Pastel Toy Box",
+      "zh": "马卡龙玩具收纳箱"
+    },
+    "파스텔 조명 스탠드": {
+      "ja": "パステルフロアランプ",
+      "en": "Pastel Floor Lamp",
+      "zh": "马卡龙落地灯"
+    },
+    "파스텔 쿠션 더미": {
+      "ja": "パステルクッションの山",
+      "en": "Pastel Cushion Pile",
+      "zh": "马卡龙抱枕堆"
+    },
+    "파스텔 티타임 테이블": {
+      "ja": "パステルティーテーブル",
+      "en": "Pastel Tea Table",
+      "zh": "马卡龙下午茶桌"
+    },
+    "파스텔 행거 옷걸이": {
+      "ja": "パステルコートハンガー",
+      "en": "Pastel Coat Rack",
+      "zh": "马卡龙衣帽架"
+    },
+    "파스텔 화분": {
+      "ja": "パステル植木鉢",
+      "en": "Pastel Potted Plant",
+      "zh": "马卡龙花盆"
+    },
+    "패치워크 침낭": {
+      "ja": "パッチワーク寝袋",
+      "en": "Patchwork Sleeping Bag",
+      "zh": "拼布睡袋"
+    },
+    "포근 파스텔 2인 소파": {
+      "ja": "ふんわり2人掛けソファ",
+      "en": "Cozy Pastel Sofa",
+      "zh": "柔软马卡龙双人沙发"
+    },
+    "하늘 리본 옷장": {
+      "ja": "空色リボンクローゼット",
+      "en": "Sky Ribbon Wardrobe",
+      "zh": "天蓝蝴蝶结衣橱"
+    },
+    "하늘 리본 침대": {
+      "ja": "空色リボンベッド",
+      "en": "Sky Ribbon Bed",
+      "zh": "天蓝蝴蝶结床"
+    },
+    "하얀 둥근 침대": {
+      "ja": "白い丸ベッド",
+      "en": "Round White Bed",
+      "zh": "白色圆床"
+    },
+    "하트 거울": {
+      "ja": "ハートミラー",
+      "en": "Heart Mirror",
+      "zh": "爱心镜子"
+    },
+    "간식 테이블": {
+      "ja": "おやつテーブル",
+      "en": "Snack Table",
+      "zh": "点心桌"
+    },
+    "곰돌이 침대": {
+      "ja": "くまベッド",
+      "en": "Bear Bed",
+      "zh": "小熊床"
+    },
+    "공부 책 더미": {
+      "ja": "勉強用の本の山",
+      "en": "Study Book Piles",
+      "zh": "学习书堆"
+    },
+    "공부 책상": {
+      "ja": "勉強机",
+      "en": "Study Desk",
+      "zh": "书桌"
+    },
+    "과자 보물상자": {
+      "ja": "お菓子の宝箱",
+      "en": "Sweets Treasure",
+      "zh": "零食宝箱"
+    },
+    "구름 침대": {
+      "ja": "雲のベッド",
+      "en": "Cloud Bed",
+      "zh": "云朵床"
+    },
+    "그릇 선반": {
+      "ja": "食器棚",
+      "en": "Bowl Shelf",
+      "zh": "碗架"
+    },
+    "눈사람 인형": {
+      "ja": "雪だるま人形",
+      "en": "Snowman Doll",
+      "zh": "雪人玩偶"
+    },
+    "디저트 테이블": {
+      "ja": "デザートテーブル",
+      "en": "Dessert Table",
+      "zh": "甜点桌"
+    },
+    "따뜻한 난로": {
+      "ja": "あたたかいストーブ",
+      "en": "Warm Stove",
+      "zh": "温暖暖炉"
+    },
+    "따뜻한 화로": {
+      "ja": "あたたかい火鉢",
+      "en": "Warm Hibachi",
+      "zh": "温暖火盆"
+    },
+    "라멘 가게 안내": {
+      "ja": "ラーメン屋さんの案内",
+      "en": "Ramen Shop Info",
+      "zh": "拉面店指南"
+    },
+    "라멘집 의자": {
+      "ja": "ラーメン屋さんのイス",
+      "en": "Ramen Stool",
+      "zh": "拉面店凳子"
+    },
+    "랏코의 검 거치대": {
+      "ja": "ラッコの剣スタンド",
+      "en": "Rakko's Sword Rack",
+      "zh": "海獭师傅的剑架"
+    },
+    "미니 책장": {
+      "ja": "ミニ本棚",
+      "en": "Mini Bookshelf",
+      "zh": "迷你书架"
+    },
+    "선물 상자": {
+      "ja": "プレゼント箱",
+      "en": "Gift Boxes",
+      "zh": "礼物盒"
+    },
+    "시사의 라멘 카운터": {
+      "ja": "シーサーのラーメンカウンター",
+      "en": "Shisa's Ramen Counter",
+      "zh": "狮萨的拉面吧台"
+    },
+    "시사의 주방": {
+      "ja": "シーサーの厨房",
+      "en": "Shisa's Kitchen",
+      "zh": "狮萨的厨房"
+    },
+    "예쁜 거울": {
+      "ja": "かわいい鏡",
+      "en": "Pretty Mirror",
+      "zh": "漂亮镜子"
+    },
+    "옷걸이 · 창고": {
+      "ja": "ハンガー・倉庫",
+      "en": "Coat Rack · Storage",
+      "zh": "衣帽架 · 仓库"
+    },
+    "옷장 · 창고": {
+      "ja": "クローゼット・倉庫",
+      "en": "Wardrobe · Storage",
+      "zh": "衣橱 · 仓库"
+    },
+    "우사기의 간식 상자": {
+      "ja": "うさぎのおやつ箱",
+      "en": "Usagi's Snack Crate",
+      "zh": "乌萨奇的零食箱"
+    },
+    "우사기의 소품": {
+      "ja": "うさぎの道具",
+      "en": "Usagi's Gear",
+      "zh": "乌萨奇的道具"
+    },
+    "좌식 테이블": {
+      "ja": "ローテーブル",
+      "en": "Low Table",
+      "zh": "矮桌"
+    },
+    "집 조명 스위치": {
+      "ja": "おうちの照明スイッチ",
+      "en": "House Light Switch",
+      "zh": "房间灯光开关"
+    },
+    "창고": {
+      "ja": "倉庫",
+      "en": "Storage",
+      "zh": "仓库"
+    },
+    "책장 · 창고": {
+      "ja": "本棚・倉庫",
+      "en": "Bookcase · Storage",
+      "zh": "书架 · 仓库"
+    },
+    "초록 화분": {
+      "ja": "グリーンの植木鉢",
+      "en": "Green Plant",
+      "zh": "绿植花盆"
+    },
+    "카니의 책장": {
+      "ja": "カニちゃんの書棚",
+      "en": "Kani's Bookshelf",
+      "zh": "古本屋的书架"
+    },
+    "캠핑 침낭": {
+      "ja": "キャンプ寝袋",
+      "en": "Camping Roll",
+      "zh": "露营睡袋"
+    },
+    "케이크 테이블": {
+      "ja": "ケーキテーブル",
+      "en": "Cake Table",
+      "zh": "蛋糕桌"
+    },
+    "쿠리만쥬의 선반": {
+      "ja": "くりまんじゅうの棚",
+      "en": "Kurimanju's Shelf",
+      "zh": "栗子馒头的架子"
+    },
+    "쿠리만쥬의 안주 상": {
+      "ja": "くりまんじゅうのおつまみ膳",
+      "en": "Kurimanju's Snack Table",
+      "zh": "栗子馒头的下酒桌"
+    },
+    "쿠션 더미": {
+      "ja": "クッションの山",
+      "en": "Cushion Pile",
+      "zh": "抱枕堆"
+    },
+    "크리스마스 침대": {
+      "ja": "クリスマスベッド",
+      "en": "Christmas Bed",
+      "zh": "圣诞床"
+    },
+    "크리스마스 트리": {
+      "ja": "クリスマスツリー",
+      "en": "Christmas Tree",
+      "zh": "圣诞树"
+    },
+    "토벌 트로피 선반": {
+      "ja": "討伐トロフィー棚",
+      "en": "Subjugation Trophy Shelf",
+      "zh": "讨伐奖杯架"
+    },
+    "티타임 테이블": {
+      "ja": "ティータイムテーブル",
+      "en": "Tea Table",
+      "zh": "下午茶桌"
+    },
+    "포근한 침대": {
+      "ja": "ふんわりベッド",
+      "en": "Cozy Bed",
+      "zh": "暖绒床"
+    },
+    "하늘 침대": {
+      "ja": "空色ベッド",
+      "en": "Sky Bed",
+      "zh": "天蓝床"
+    },
+    "하치와레의 기타": {
+      "ja": "ハチワレのギター",
+      "en": "Hachiware's Guitar",
+      "zh": "小八的吉他"
+    },
+    "하치와레의 이불": {
+      "ja": "ハチワレのおふとん",
+      "en": "Hachiware's Futon",
+      "zh": "小八的被褥"
+    },
+    "하치와레의 카메라": {
+      "ja": "ハチワレのカメラ",
+      "en": "Hachiware's Camera",
+      "zh": "小八的相机"
+    },
+    "휴식": {
+      "ja": "ひとやすみ",
+      "en": "Rest",
+      "zh": "休息"
+    },
+    "실내 선물": {
+      "ja": "お部屋のプレゼント",
+      "en": "Housewarming Gift",
+      "zh": "室内礼物"
+    },
+    "소품 조사": {
+      "ja": "小物チェック",
+      "en": "Inspect",
+      "zh": "查看小物"
+    },
+    "창고 열기 (넣고 빼기)": {
+      "ja": "倉庫を開く（出し入れ）",
+      "en": "Open Storage (Store/Take)",
+      "zh": "打开仓库（存取物品）"
+    },
+    "옷장 · 간식 꾸미기": {
+      "ja": "クローゼット・おやつ・おしゃれ",
+      "en": "Wardrobe · Snacks · Dress-Up",
+      "zh": "衣橱 · 点心 · 换装打扮"
+    },
+    "방 더 둘러보기": {
+      "ja": "部屋をもっと見て回る",
+      "en": "Keep Looking Around",
+      "zh": "继续参观房间"
+    },
+    "랑(郎) 라멘 주문 (120 G)": {
+      "ja": "郎ラーメンを注文 (120 G)",
+      "en": "Order Rou Ramen (120 G)",
+      "zh": "点一碗郎拉面 (120 G)"
+    },
+    "로우 라멘 주문 (130 G)": {
+      "ja": "特製ロウラーメンを注文 (130 G)",
+      "en": "Order Special Rou Ramen (130 G)",
+      "zh": "点一碗特制郎拉面 (130 G)"
+    },
+    "3단 원목 책장에 책과 소품이 가득해요! 창고(50칸) 보관함으로도 쓸 수 있어요.": {
+      "ja": "3段の木製本棚に本や小物がぎっしり！倉庫（50枠）としても使えるよ。",
+      "en": "A 3-tier wood bookcase full of books and trinkets! Works as 50-slot storage too.",
+      "zh": "三层原木书架上摆满了书籍和小物！也可以当作50格仓库使用哦。"
+    },
+    "곰돌이 귀 헤드보드가 지켜 주는 따뜻한 원목 침대에서 푹 쉬었어요 ♪": {
+      "ja": "くま耳ヘッドボードが見守るあたたかい木製ベッドでぐっすり休んだよ ♪",
+      "en": "Rested soundly on the cozy wood bed guarded by its bear-ear headboard ♪",
+      "zh": "在小熊耳朵床头板守护的温暖原木床上舒舒服服地休息了一会儿 ♪"
+    },
+    "구운 밤과 맛있는 곶감 간식이 정갈하게 차려진 낮은 나무 상이에요!\n쿠리만쥬가 치이카와 몫도 따로 챙겨 두었어요.": {
+      "ja": "焼き栗とおいしい干し柿がきれいに並んだ低い木のお膳だよ！\nくりまんじゅうがちいかわの分もちゃんと取っておいてくれたみたい。",
+      "en": "A tidy low wood table set with roasted chestnuts and sweet dried persimmons!\nKurimanju even set aside a portion just for Chiikawa.",
+      "zh": "整齐摆着烤栗子和美味柿饼的低矮木桌！\n栗子馒头还特意留出了吉伊卡哇的份呢。"
+    },
+    "귀여운 보물과 장난감을 정리하는 파스텔 수납함이에요! 창고(50칸)로 연결됩니다.": {
+      "ja": "かわいい宝物やおもちゃをしまうパステル収納箱だよ！倉庫（50枠）につながるよ。",
+      "en": "A pastel storage chest for cute treasures and toys! Connects to 50-slot storage.",
+      "zh": "用来收纳可爱宝贝和玩具的马卡龙收纳箱！连通50格仓库。"
+    },
+    "눈이 소복이 쌓인 전나무에 도토리 인형과 꽃 가랜드, 표정 있는 노란 별이 반짝이는 크리스마스 트리예요! 방 안이 축제 분위기로 가득해졌어요 ★": {
+      "ja": "雪がこんもり積もったモミの木に、どんぐり人形やお花のガーランド、お顔つきの黄色い星がきらめくクリスマスツリーだよ！お部屋が一気にお祭り気分に ★",
+      "en": "A snow-dusted fir tree twinkling with acorn dolls, flower garlands, and a smiling yellow star! The whole room feels festive ★",
+      "zh": "覆着皑皑白雪的冷杉树上挂着橡果玩偶、花朵挂饰和带表情的金色星星！房间瞬间充满了节日气氛 ★"
+    },
+    "동글동글 버섯 갓에서 따뜻한 불빛이 퍼져요! 집 조명을 켜고 끌 수 있어요.": {
+      "ja": "まるいキノコの傘からやさしい光が広がるよ！おうちの明かりをオン・オフできるよ。",
+      "en": "Warm light glows from beneath the round mushroom cap! Toggle the house lights here.",
+      "zh": "圆滚滚的蘑菇伞下散发出温暖的光芒！可以开关家里的灯光哦。"
+    },
+    "동화책, 그림책, 희귀한 고서들이 깔끔하게 분류되어 꽂혀 있어요!\n카니가 정성껏 손질한 책장이에요 ♪": {
+      "ja": "童話や絵本、珍しい古書まで美しく分類されて並んでいるよ！\nカニちゃんが丁寧に手入れした本棚だよ ♪",
+      "en": "Storybooks, picture books, and rare antiques are neatly organized here!\nA bookshelf lovingly cared for by Kani ♪",
+      "zh": "童话书、绘本和珍稀古书都分类整齐地摆放着！\n这是古本屋用心打理的书架 ♪"
+    },
+    "따뜻한 겨울 촛대 스탠드예요! 터치해 집 조명을 켜고 끌 수 있어요.": {
+      "ja": "あたたかい冬のキャンドルスタンドだよ！タップしておうちの明かりをオン・オフできるよ。",
+      "en": "A cozy winter candle stand! Tap to turn the house lights on or off.",
+      "zh": "温暖的冬日烛台灯！点击即可开关家里的灯光哦。"
+    },
+    "따뜻한 스탠드 불빛 아래 펼쳐진 그림책과 향긋한 홍차가 준비되어 있어요!": {
+      "ja": "あたたかいランプの光の下に、開いた絵本と香り高い紅茶が用意されているよ！",
+      "en": "An open picture book and fragrant black tea await beneath the warm lamp light!",
+      "zh": "温暖的台灯光下摊开着绘本，还准备了香气扑鼻的红茶！"
+    },
+    "따뜻한 원목 감성의 클래식 양문 옷장이에요!\n창고(50칸)를 열어 아이템을 정리할 수 있어요.": {
+      "ja": "温もりある木製のクラシック両開きクローゼットだよ！\n倉庫（50枠）を開いてアイテムを整理できるよ。",
+      "en": "A warm, classic double-door wood wardrobe!\nOpen 50-slot storage to organize your items.",
+      "zh": "充满温暖原木质感的经典双开门衣橱！\n可以打开50格仓库整理物品哦。"
+    },
+    "랏코가 제일 좋아하는 딸기 파르페와 생크림 쇼트케이크가 차려져 있어요!\n\"단것은 훈련 뒤 최고의 보상이란다\" 하며 한 조각 건네주었어요 ♪": {
+      "ja": "ラッコが大好きなイチゴパフェと生クリームショートケーキが並んでいるよ！\n「甘いものは特訓後の最高のご褒美だぞ」と一切れ分けてくれたよ ♪",
+      "en": "Rakko's favorite strawberry parfait and cream shortcake are served here!\n\"Sweets are the finest reward after training,\" he said, sharing a slice ♪",
+      "zh": "桌上摆着海獭师傅最爱的草莓芭菲和奶油草莓蛋糕！\n“甜点是特训后最棒的奖励”说着分了一块过来 ♪"
+    },
+    "리본으로 곱게 묶인 크리스마스 선물 상자가 수북이 쌓여 있어요! 안에 무엇이 들었을까요? 🎁": {
+      "ja": "リボンできれいに結ばれたクリスマスプレゼントが山積みだよ！中には何が入っているのかな？",
+      "en": "Christmas gift boxes tied neatly with ribbons are stacked high! What could be inside?",
+      "zh": "堆满了系着漂亮蝴蝶结的圣诞礼物盒！里面装了什么呢？"
+    },
+    "리본으로 곱게 묶인 크리스마스 선물 상자가 수북이 쌓여 있어요! 안에 무엇이 들었을까요?": {
+      "ja": "リボンできれいに結ばれたクリスマスプレゼントが山積みだよ！中には何が入っているのかな？",
+      "en": "Christmas gift boxes tied neatly with ribbons are stacked high! What could be inside?",
+      "zh": "堆满了系着漂亮蝴蝶结的圣诞礼物盒！里面装了什么呢？"
+    },
+    "모몽가가 몰래 모아 둔 달콤한 마카롱과 쿠키가 수북이 쌓여 있어요!": {
+      "ja": "モモンガがこっそり集めた甘いマカロンやクッキーが山積みだよ！",
+      "en": "Sweet macarons and cookies Momonga secretly stashed are piled high!",
+      "zh": "堆满了飞鼠偷偷攒起来的香甜马卡龙和曲奇饼干！"
+    },
+    "몽글몽글 연분홍 구름 침대에 폭 안겼어요! 구름 위에 둥실 떠 있는 기분이에요 ♥": {
+      "ja": "もこもこの薄ピンク雲ベッドに包まれたよ！雲の上にふわりと浮かんでいる気分 ♥",
+      "en": "Snuggled right into the fluffy pink cloud bed! Feels like floating on a cloud ♥",
+      "zh": "一头扎进软绵绵的浅粉云朵床里！感觉像飘浮在云端一样 ♥"
+    },
+    "몽글몽글 파스텔 구름 침대에 누워 포근하게 쉬었어요 ♥": {
+      "ja": "もこもこのパステル雲ベッドに横になってぽかぽか休んだよ ♥",
+      "en": "Lay down on the fluffy pastel cloud bed for a cozy rest ♥",
+      "zh": "躺在蓬松的马卡龙云朵床上暖暖地休息了一会儿 ♥"
+    },
+    "물건을 깔끔하게 보관할 수 있는 원목 서랍장이에요.": {
+      "ja": "持ち物をすっきりしまえる木製チェストだよ。",
+      "en": "A neat wooden dresser for keeping your items organized.",
+      "zh": "可以整整齐齐收纳物品的原木抽屉柜。"
+    },
+    "반짝반짝 닦인 라멘 그릇들과 커다란 예비 육수 냄비, 깔끔한 행주가 가지런히 정리되어 있어요!": {
+      "ja": "ピカピカに磨かれたラーメン丼と大きな予備の寸胴鍋、清潔なふきんがきちんと並んでいるよ！",
+      "en": "Sparkling clean ramen bowls, a spare stockpot, and tidy kitchen towels are neatly arranged!",
+      "zh": "擦得锃亮的拉面碗、大号备用汤锅和干净抹布都摆放得整整齐齐！"
+    },
+    "반짝반짝 하트 거울에 비친 모습이 정말 귀여워요!\n\"나 귀엽지?!\" 하는 모몽가의 목소리가 들리는 듯해요.": {
+      "ja": "きらきらハートミラーに映る姿がとってもかわいい！\n「かわいいだろ！？」っていうモモンガの声が聞こえてきそう。",
+      "en": "Your reflection in the sparkling heart mirror is adorable!\nYou can almost hear Momonga asking, \"Aren't I cute?!\"",
+      "zh": "闪亮爱心镜子里映出的样子超级可爱！\n仿佛能听到飞鼠“我可爱吧？！”的声音。"
+    },
+    "반짝이는 황금 토벌 트로피와 랭킹 1위 메달이 가득 진열되어 있어요!\n언젠가 치이카와도 멋진 토벌가가 될 수 있겠죠?": {
+      "ja": "輝く黄金の討伐トロフィーとランキング1位メダルがずらりと並んでいるよ！\nいつかちいかわも立派な討伐者になれるかな？",
+      "en": "Gleaming golden subjugation trophies and #1 ranking medals fill the shelf!\nMaybe Chiikawa will become a great hunter someday too?",
+      "zh": "摆满了闪耀的黄金讨伐奖杯和排名第一的勋章！\n总有一天吉伊卡哇也能成为厉害的讨伐者吧？"
+    },
+    "방 안을 싱그럽게 밝혀 주는 동글동글 파스텔 화분이에요 ♪": {
+      "ja": "お部屋をさわやかに彩るまるいパステル植木鉢だよ ♪",
+      "en": "A cute round pastel potted plant that freshens up the room ♪",
+      "zh": "让房间充满生机的圆润马卡龙花盆 ♪"
+    },
+    "보글보글 진한 육수 향이 퍼지는 시사의 라멘 카운터예요!\n의자에 앉으면 시사에게 따뜻한 라멘을 바로 주문할 수 있어요!": {
+      "ja": "ぐつぐつ濃厚スープの香りが広がるシーサーのラーメンカウンターだよ！\nイスに座ればシーサーにアツアツのラーメンをすぐ注文できるよ！",
+      "en": "Shisa's ramen counter filled with rich simmering broth aroma!\nSit on a stool to order hot ramen straight from Shisa!",
+      "zh": "飘散着咕嘟咕嘟浓郁高汤香气的狮萨拉面吧台！\n坐在凳子上就能马上向狮萨点一碗热腾腾的拉面！"
+    },
+    "붉은 숯불이 은은하게 타오르는 작은 화로예요!\n주전자에서 김이 모락모락 피어오르고 있어요.": {
+      "ja": "赤い炭火がじんわり燃える小さな火鉢だよ！\nやかんから湯気がもくもく立ち上っているよ。",
+      "en": "A small hibachi glowing softly with warm charcoal embers!\nSteam curls gently up from the kettle.",
+      "zh": "红彤彤炭火静静燃烧的小火盆！\n水壶里正冒出袅袅热气。"
+    },
+    "빨간 목도리를 두른 동글동글 눈사람 인형이에요! 녹지 않고 방 안을 포근하게 지켜 줘요 ⛄": {
+      "ja": "赤いマフラーを巻いたまるい雪だるま人形だよ！溶けずにお部屋を温かく見守ってくれるよ。",
+      "en": "A round snowman doll in a red scarf! Never melts and keeps the room cozy.",
+      "zh": "围着红围巾的圆滚滚雪人玩偶！不会融化，温暖地守护着房间。"
+    },
+    "빨간 목도리를 두른 동글동글 눈사람 인형이에요! 녹지 않고 방 안을 포근하게 지켜 줘요": {
+      "ja": "赤いマフラーを巻いたまるい雪だるま人形だよ！溶けずにお部屋を温かく見守ってくれるよ。",
+      "en": "A round snowman doll in a red scarf! Never melts and keeps the room cozy.",
+      "zh": "围着红围巾的圆滚滚雪人玩偶！不会融化，温暖地守护着房间。"
+    },
+    "사랑스러운 3단 분홍 서랍장이에요! 창고(50칸)로 연결됩니다.": {
+      "ja": "ラブリーな3段ピンクチェストだよ！倉庫（50枠）につながるよ。",
+      "en": "A lovely 3-drawer pink dresser! Connects to 50-slot storage.",
+      "zh": "可爱的三层粉色抽屉柜！连通50格仓库。"
+    },
+    "산뜻한 하늘색 이불을 덮고 기분 좋게 쉬었어요 ♪": {
+      "ja": "さわやかな空色のお布団をかけて気持ちよく休んだよ ♪",
+      "en": "Pulled up the breezy sky-blue blanket for a refreshing rest ♪",
+      "zh": "盖上清新的天蓝色被子舒心地休息了一会儿 ♪"
+    },
+    "생크림과 새콤달콤 딸기가 올라간 크리스마스 파티 케이크예요! ★": {
+      "ja": "生クリームと甘酸っぱいイチゴがのったクリスマスパーティーケーキだよ！★",
+      "en": "A Christmas party cake topped with whipped cream and sweet-tart strawberries! ★",
+      "zh": "点缀着鲜奶油和酸甜草莓的圣诞派对蛋糕！★"
+    },
+    "시사 라멘 가게 인기 메뉴!\n• 랑(郎) 라멘 120 G · 로우 라멘 130 G\n카운터 의자에 앉으면 시사가 바로 주문을 받아 줘요!": {
+      "ko": "로우 라멘 가게 인기 메뉴!\n• 랑(郎) 라멘 120 G · 로우 라멘 130 G\n카운터 의자에 앉으면 시사가 바로 주문을 받아 줘요!",
+      "ja": "郎ラーメン屋さん人気メニュー！\n・郎ラーメン 120 G・特製ロウラーメン 130 G\nカウンターのイスに座るとシーサーがすぐ注文を聞いてくれるよ！",
+      "en": "Rou Ramen Shop Favorites!\n• Rou Ramen 120 G · Special Rou Ramen 130 G\nTake a counter seat and Shisa will take your order right away!",
+      "zh": "郎拉面店人气菜单！\n• 郎拉面 120 G · 特制郎拉面 130 G\n坐在吧台凳上，狮萨就会立刻来为你点单哦！"
+    },
+    "아담한 2단 민트 서랍장이에요! 창고(50칸)로 연결됩니다.": {
+      "ja": "コンパクトな2段ミントチェストだよ！倉庫（50枠）につながるよ。",
+      "en": "A compact 2-drawer mint chest! Connects to 50-slot storage.",
+      "zh": "小巧精致的两层薄荷抽屉柜！连通50格仓库。"
+    },
+    "알록달록 캠핑 침낭에 쏙 들어가 잠깐 뒹굴거렸어요! 모험가가 된 기분이에요 ♪": {
+      "ja": "カラフルなキャンプ寝袋にすっぽり入ってごろごろしたよ！冒険家になった気分 ♪",
+      "en": "Crawled into the colorful camping sleeping bag for a cozy roll! Feels like an adventure ♪",
+      "zh": "钻进五彩斑斓的露营睡袋里打了个滚！感觉像冒险家一样 ♪"
+    },
+    "야하!! 상자 안이 형형색색 과자와 떡 간식으로 가득 차 있어요!": {
+      "ja": "ヤハ！！箱の中がカラフルなお菓子やお団子でぎっしりいっぱいだよ！",
+      "en": "Yaha!! The crate is stuffed to the brim with colorful snacks and mochi treats!",
+      "zh": "呀哈！！箱子里塞满了五颜六色的零食和糯米点心！"
+    },
+    "양 끝에서 빛이 반짝이는 우사기의 토벌 방망이가 세워져 있어요!\n왠지 에너지가 넘치는 기분이에요!": {
+      "ja": "両端がきらめくうさぎの討伐棒が立てかけてあるよ！\nなんだかエネルギーが湧いてくる気分！",
+      "en": "Usagi's gleaming double-ended hunting club stands proudly here!\nSomehow it makes you feel bursting with energy!",
+      "zh": "立着两端闪闪发光的乌萨奇讨伐棒！\n莫名觉得浑身充满了干劲！"
+    },
+    "은은한 달빛 무드등 스탠드예요! 집 안 조명을 켜고 끌 수 있어요.": {
+      "ja": "ほのかな月明かりのムードランプだよ！おうちの明かりをオン・オフできるよ。",
+      "en": "A gentle moonlight mood lamp! Toggle the house lights on or off.",
+      "zh": "散发柔和月光的氛围落地灯！可以开关家里的灯光哦。"
+    },
+    "은은한 종이 향이 나는 오래된 고서들이 쌓여 있어요!\n카니가 추천하는 책갈피가 끼워져 있네요.": {
+      "ja": "ほのかな紙の香りがする古い古書が積み上がっているよ！\nカニちゃんおすすめのしおりが挟まっているね。",
+      "en": "Stacks of old antique books with a gentle paper scent!\nKani's recommended bookmark is tucked inside.",
+      "zh": "堆着散发淡淡纸香的古老书籍！\n里面还夹着古本屋推荐的书签呢。"
+    },
+    "작은 나무 테이블 위에 달콤한 커스터드 푸딩이 놓여 있어요!": {
+      "ja": "小さな木製テーブルの上に甘いカスタードプリンが置かれているよ！",
+      "en": "A sweet custard pudding is waiting on the small wooden table!",
+      "zh": "小木桌上放着香甜的卡仕达布丁！"
+    },
+    "제초 검정 5급 공부 책과 동화책이 차곡차곡 쌓여 있어요!\n하치와레의 성실한 메모가 빼곡해요.": {
+      "ja": "草むしり検定5級の参考書と童話本がきちんと積まれているよ！\nハチワレのまじめなメモがびっしり書いてあるよ。",
+      "en": "Weeding License Grade 5 study guides and storybooks are neatly stacked!\nFull of Hachiware's diligent handwritten notes.",
+      "zh": "整整齐齐堆着除草检定5级参考书和童话书！\n写满了小八认真做的笔记。"
+    },
+    "제초 검정 참고서와 연필꽂이가 정돈된 원목 책상이에요! 열심히 공부해 볼까요?": {
+      "ja": "草むしり検定の参考書とペン立てが並んだ木製デスクだよ！一生懸命勉強しようか？",
+      "en": "A tidy wooden desk with Weeding License study books and a pencil cup! Ready to study hard?",
+      "zh": "摆着除草检定参考书和笔筒的原木书桌！一起来认真学习吧？"
+    },
+    "치이카와가 아끼는 말랑말랑 곰돌이 인형이에요! 꼬옥 안아 주니 마음이 따뜻해져요 ♥": {
+      "ja": "ちいかわが大切にしているふわふわくまのぬいぐるみだよ！ぎゅっと抱きしめると心がぽかぽかするね ♥",
+      "en": "Chiikawa's beloved soft teddy bear! Giving it a tight hug warms your heart ♥",
+      "zh": "吉伊卡哇最珍爱的软乎乎小熊玩偶！紧紧抱住心里暖暖的 ♥"
+    },
+    "치이카와가 좋아하는 동화책과 작은 인형들이 가지런히 놓여 있어요 ♪": {
+      "ja": "ちいかわの大好きな童話本や小さなぬいぐるみがきれいに並んでいるよ ♪",
+      "en": "Chiikawa's favorite storybooks and tiny plushies are lined up neatly ♪",
+      "zh": "整齐摆放着吉伊卡哇喜欢的童话书和小玩偶 ♪"
+    },
+    "치이카와의 귀여운 의상과 소품이 정리된 옷장이에요!\n창고(50칸)를 열어 아이템을 넣고 빼거나, 옷장 꾸미기를 열어 볼까요?": {
+      "ja": "ちいかわのかわいい衣装や小物がしまわれたクローゼットだよ！\n倉庫（50枠）でアイテムを出し入れするか、衣装・おやつ画面を開いてみようか？",
+      "en": "A wardrobe neatly holding Chiikawa's cute outfits and accessories!\nOpen 50-slot storage, or switch to the 3D wardrobe & dress-up view?",
+      "zh": "收纳着吉伊卡哇可爱服装与配饰的衣橱！\n要打开50格仓库存取物品，还是进入衣橱换装界面呢？"
+    },
+    "치이카와의 집 실내·외부 조명을 켜고 끌 수 있어요.": {
+      "ja": "ちいかわのおうちの室内・外観の明かりをオン・オフできるよ。",
+      "en": "Turn Chiikawa's indoor and exterior house lights on or off.",
+      "zh": "可以开关吉伊卡哇家的室内与室外灯光。"
+    },
+    "친구들과 둘러앉아 다과를 나누기 딱 좋은 넓은 원목 좌식 상이에요 ♪": {
+      "ja": "友だちと囲んでお茶やお菓子を楽しむのにぴったりな広い木製ローテーブルだよ ♪",
+      "en": "A spacious low wood table perfect for sharing tea and snacks with friends ♪",
+      "zh": "非常适合和朋友们围坐一起品茶吃点心的宽敞原木矮桌 ♪"
+    },
+    "커다란 육수 냄비에서 진한 돼지뼈·간장 육수가 보글보글 끓고 있어요!\n시사가 정성껏 면을 삶아 바로 내어 주는 주방이에요.": {
+      "ja": "大きな寸胴鍋で濃厚な豚骨醤油スープがぐつぐつ煮えているよ！\nシーサーが心を込めて麺を茹でて出してくれる厨房だよ。",
+      "en": "Rich tonkotsu-soy broth is bubbling away in giant stockpots!\nShisa boils fresh noodles here with care for every bowl.",
+      "zh": "大号汤锅里浓郁的猪骨酱油高汤正咕嘟咕嘟翻滚！\n狮萨就在这间厨房里用心煮面出餐。"
+    },
+    "쿠리만쥬가 전국에서 모아 온 특별한 음료 병들이 진열되어 있어요!\n은은한 나무 향기가 기분을 차분하게 해 줘요.": {
+      "ja": "くりまんじゅうが全国から集めた特別なボトルがずらりと並んでいるよ！\nほのかな木の香りが気持ちを落ち着かせてくれるね。",
+      "en": "Special bottles Kurimanju collected from all over are on display!\nThe soft scent of wood makes you feel calm and relaxed.",
+      "zh": "陈列着栗子馒头从各地收集来的特别饮品瓶！\n淡淡的木香让人心情格外平静。"
+    },
+    "타닥타닥 따뜻한 온기가 감도는 작은 난로예요.\n동굴 안이 포근하게 데워져 있어요!": {
+      "ja": "パチパチあたたかい温もりが広がる小さなストーブだよ。\n洞窟の中がぽかぽかに暖まっているよ！",
+      "en": "A crackling little stove radiating gentle warmth.\nIt keeps the whole cave snug and toasty!",
+      "zh": "噼啪作响散发着融融暖意的小暖炉。\n把洞穴里烘得暖烘烘的！"
+    },
+    "톱 랭커 랏코가 정성껏 손질한 빛나는 대검이 걸려 있어요!\n보기만 해도 듬직하고 용기가 솟아나요 ★": {
+      "ja": "トップランカーのラッコが丁寧に手入れした輝く大剣が飾られているよ！\n見ているだけで頼もしく勇気が湧いてくるね ★",
+      "en": "Top-ranker Rakko's gleaming greatsword rests here, polished to perfection!\nJust looking at it fills you with courage ★",
+      "zh": "挂着顶尖讨伐者海獭师傅精心保养的闪亮大剑！\n光是看着就觉得可靠又充满勇气 ★"
+    },
+    "파자마와 모자를 걸어 두는 아기자기 행거 옷걸이예요!": {
+      "ja": "パジャマや帽子をかけておけるかわいいコートハンガーだよ！",
+      "en": "A cute coat rack for hanging pajamas and hats!",
+      "zh": "用来挂睡衣和帽子的精致衣帽架！"
+    },
+    "포근한 산타 컬러 이불 속에서 따뜻한 겨울밤 꿈을 꿨어요 ★": {
+      "ja": "あったかいサンタカラーのお布団の中で素敵な冬の夢を見たよ ★",
+      "en": "Had a warm winter-night dream under the cozy Santa-colored blanket ★",
+      "zh": "在暖融融的圣诞配色被窝里做了个温暖的冬夜美梦 ★"
+    },
+    "포근한 하늘색 이불에 잠시 기대어 쉬었어요! 동굴 속이 생각보다 아늑해요 ♪": {
+      "ja": "ふんわり空色のお布団に少しもたれて休んだよ！洞窟の中って意外と落ち着くね ♪",
+      "en": "Rested for a moment on the soft sky-blue futon! The cave is surprisingly cozy ♪",
+      "zh": "靠在蓬松的天蓝色被褥上小憩了一会儿！洞穴里比想象中还要舒适呢 ♪"
+    },
+    "폭신폭신한 하얀 둥근 침대에 누워 잠깐 쉬었어요! 기분이 한결 좋아졌어요 ♪": {
+      "ja": "ふわふわの白い丸ベッドに横になって少し休んだよ！気分がすっきりしたね ♪",
+      "en": "Lay down on the fluffy round white bed for a quick rest! Feeling much better ♪",
+      "zh": "躺在软绵绵的白色圆床上小睡了一会儿！心情舒畅多了 ♪"
+    },
+    "하늘색과 크림색 문짝이 상큼한 파스텔 옷장이에요!\n창고(50칸)를 열어 아이템을 정리할 수 있어요.": {
+      "ja": "空色とクリーム色の扉がさわやかなパステルクローゼットだよ！\n倉庫（50枠）を開いてアイテムを整理できるよ。",
+      "en": "A breezy pastel wardrobe with sky-blue and cream doors!\nOpen 50-slot storage to organize your items.",
+      "zh": "天蓝与奶油色门板清新的马卡龙衣橱！\n可以打开50格仓库整理物品哦。"
+    },
+    "하치와레가 소중히 다루는 파란 어쿠스틱 기타예요!\n줄을 살짝 튕기자 맑은 멜로디가 동굴에 울려 퍼졌어요 ♪": {
+      "ja": "ハチワレが大切にしている青いアコースティックギターだよ！\n弦をそっと弾くと澄んだメロディが洞窟に響いたよ ♪",
+      "en": "Hachiware's treasured blue acoustic guitar!\nA gentle strum fills the cave with a clear melody ♪",
+      "zh": "小八视若珍宝的蓝色木吉他！\n轻轻拨动琴弦，清澈的旋律在洞穴里回荡 ♪"
+    },
+    "하치와레가 치이카와와 우사기의 사진을 찍는 소중한 카메라예요!\n옆 바구니에 나눠 먹을 간식을 챙겨 두었어요.": {
+      "ja": "ハチワレがちいかわとうさぎの写真を撮る大切なカメラだよ！\n横のかごに分け合って食べるおやつを用意してくれているよ。",
+      "en": "Hachiware's precious camera for taking photos of Chiikawa and Usagi!\nSnacks to share are tucked in the basket beside it.",
+      "zh": "小八用来给吉伊卡哇和乌萨奇拍照的珍贵相机！\n旁边的篮子里还准备了可以一起分享的点心。"
+    },
+    "향긋한 홍차와 찻잔이 정갈하게 차려진 티타임 테이블이에요 ♪": {
+      "ja": "香り高い紅茶とティーカップがきれいに並んだティータイムテーブルだよ ♪",
+      "en": "A tea table neatly set with fragrant black tea and teacups ♪",
+      "zh": "整齐摆放着醇香红茶与茶杯的下午茶桌 ♪"
+    },
+    "마을 건축허가서가 필요해요! 조경 상점·일반 상점에서 구매할 수 있어요.": {
+      "ja": "村の建築許可証が必要です！造園店・よろず屋で購入できます。",
+      "en": "Village Building Permit required! Buy it at the Decor or General Shop.",
+      "zh": "需要村庄建筑许可证！可在园艺店或杂货店购买。"
+    },
+    "북쪽 시장 구경할까?": {
+      "ja": "北の市場を見て回ろうか？",
+      "en": "Let's explore the North Market!",
+      "zh": "逛逛北侧集市吧？"
+    },
+    "물뿌리개로 물을 주어 수분감이 100%로 촉촉해졌어요!": {
+      "ja": "じょうろで水をあげて水分が100%になりました！",
+      "en": "Watered the plot! Moisture is now 100%!",
+      "zh": "用洒水壶浇完水，水分恢复到100%啦！"
+    },
+    "잔디밭 이동 · 기존 [흙길 타일]을 가방에 회수했어요! (저장 시 확정)": {
+      "ja": "芝生を移動 · 元の［土の道タイル］をかばんに回収しました！（保存で確定）",
+      "en": "Moved grass tile · Returned [Dirt Path Tile] to bag! (Confirmed on Save)",
+      "zh": "已移动草地 · 原［土路地砖］已收回背包！（保存时确认）"
+    },
+    "건축허가서가 필요해요! 상점에서 [마을 건축허가서]를 구매해 주세요.": {
+      "ja": "建築許可証が必要です！お店で［村の建築許可証］を購入してください。",
+      "en": "Building Permit required! Buy [Village Building Permit] at the shop.",
+      "zh": "需要建筑许可证！请在商店购买［村庄建筑许可证］。"
+    },
+    "마을 건축허가서가 필요해요! 조경 상점·일반 상점에서 구매해 주세요.": {
+      "ja": "村の建築許可証が必要です！造園店・よろず屋で購入してください。",
+      "en": "Village Building Permit required! Buy it at the Decor or General Shop.",
+      "zh": "需要村庄建筑许可证！请在园艺店或杂货店购买。"
+    },
+    "탑뷰 꾸미기 ON! 대상을 꾹 눌러(Hold) 드래그로 옮기거나 탭해 선택해 보세요.": {
+      "ja": "トップビュー装飾ON！対象を長押し(Hold)で移動、またはタップして選択できます。",
+      "en": "Top-View Decorate ON! Press & hold to drag objects, or tap to select.",
+      "zh": "俯视装扮已开启！长按对象拖动位置，或点击进行选择。"
+    },
+    "중앙 광장 구조물은 이동·꾸미기 대상에서 제외되어 있어요!": {
+      "ja": "中央広場の建物は移動・装飾の対象外です！",
+      "en": "Central plaza structures cannot be moved or edited!",
+      "zh": "中央广场的建筑不可移动或装扮！"
+    },
+    "중앙 광장은 꾸미기 및 구조물 이동에서 제외된 보호 구역이에요!": {
+      "ja": "中央広場は装飾・移動の対象外の保護エリアです！",
+      "en": "Central plaza is a protected area and cannot be edited!",
+      "zh": "中央广场为保护区域，不可装扮或移动！"
+    },
+    "곡괭이를 들어 주세요! 가방에서 [광산 곡괭이]를 장착한 뒤 바위를 클릭해 채굴할 수 있어요.": {
+      "ja": "つるはしを持ってください！かばんから［鉱山のつるはし］を装備して岩をクリックしましょう。",
+      "en": "Please equip a pickaxe! Equip [Mine Pickaxe] from your bag, then tap rocks to mine.",
+      "zh": "请装备矿镐！从背包装备［矿山矿镐］后点击岩石即可开采。"
+    },
+    "반짝이는 광석 조각이 가득 실린 아기자기한 미니 광산 카트예요!\n주변의 빛나는 광맥을 클릭해 채광해 보세요": {
+      "ja": "きらめく鉱石のかけらが詰まった可愛いミニ鉱山トロッコです！\n周りの光る鉱脈をクリックして採掘してみましょう",
+      "en": "A cute mini mine cart packed with sparkling ore shards!\nTap the glowing ore veins nearby to mine",
+      "zh": "一辆装满闪亮矿石碎片的可爱迷你矿车！\n点击周围发光的矿脉开始采矿吧"
+    },
+    "서쪽 밭": {
+      "ja": "西の畑",
+      "en": "West Farm",
+      "zh": "西侧农田"
+    },
+    "동쪽 광산": {
+      "ja": "東の鉱山",
+      "en": "East Mine",
+      "zh": "东侧矿山"
+    },
+    "곰돌이 귀 헤드보드가 지켜 주는 따뜻한 원목 침대에서 푹 쉬었어요": {
+      "ja": "くま耳ヘッドボードが見守るあたたかい木製ベッドでぐっすり休んだよ",
+      "en": "Rested soundly on the cozy wood bed guarded by its bear-ear headboard",
+      "zh": "在小熊耳朵床头板守护的温暖原木床上舒舒服服地休息了一会儿"
+    },
+    "눈이 소복이 쌓인 전나무에 도토리 인형과 꽃 가랜드, 표정 있는 노란 별이 반짝이는 크리스마스 트리예요! 방 안이 축제 분위기로 가득해졌어요": {
+      "ja": "雪がこんもり積もったモミの木に、どんぐり人形やお花のガーランド、お顔つきの黄色い星がきらめくクリスマスツリーだよ！お部屋が一気にお祭り気分に",
+      "en": "A snow-dusted fir tree twinkling with acorn dolls, flower garlands, and a smiling yellow star! The whole room feels festive",
+      "zh": "覆着皑皑白雪的冷杉树上挂着橡果玩偶、花朵挂饰和带表情的金色星星！房间瞬间充满了节日气氛"
+    },
+    "동화책, 그림책, 희귀한 고서들이 깔끔하게 분류되어 꽂혀 있어요!\n카니가 정성껏 손질한 책장이에요": {
+      "ja": "童話や絵本、珍しい古書まで美しく分類されて並んでいるよ！\nカニちゃんが丁寧に手入れした本棚だよ",
+      "en": "Storybooks, picture books, and rare antiques are neatly organized here!\nA bookshelf lovingly cared for by Kani",
+      "zh": "童话书、绘本和珍稀古书都分类整齐地摆放着！\n这是古本屋用心打理的书架"
+    },
+    "랏코가 제일 좋아하는 딸기 파르페와 생크림 쇼트케이크가 차려져 있어요!\n\"단것은 훈련 뒤 최고의 보상이란다\" 하며 한 조각 건네주었어요": {
+      "ja": "ラッコが大好きなイチゴパフェと生クリームショートケーキが並んでいるよ！\n「甘いものは特訓後の最高のご褒美だぞ」と一切れ分けてくれたよ",
+      "en": "Rakko's favorite strawberry parfait and cream shortcake are served here!\n\"Sweets are the finest reward after training,\" he said, sharing a slice",
+      "zh": "桌上摆着海獭师傅最爱的草莓芭菲和奶油草莓蛋糕！\n“甜点是特训后最棒的奖励”说着分了一块过来"
+    },
+    "몽글몽글 연분홍 구름 침대에 폭 안겼어요! 구름 위에 둥실 떠 있는 기분이에요": {
+      "ja": "もこもこの薄ピンク雲ベッドに包まれたよ！雲の上にふわりと浮かんでいる気分",
+      "en": "Snuggled right into the fluffy pink cloud bed! Feels like floating on a cloud",
+      "zh": "一头扎进软绵绵的浅粉云朵床里！感觉像飘浮在云端一样"
+    },
+    "몽글몽글 파스텔 구름 침대에 누워 포근하게 쉬었어요": {
+      "ja": "もこもこのパステル雲ベッドに横になってぽかぽか休んだよ",
+      "en": "Lay down on the fluffy pastel cloud bed for a cozy rest",
+      "zh": "躺在蓬松的马卡龙云朵床上暖暖地休息了一会儿"
+    },
+    "방 안을 싱그럽게 밝혀 주는 동글동글 파스텔 화분이에요": {
+      "ja": "お部屋をさわやかに彩るまるいパステル植木鉢だよ",
+      "en": "A cute round pastel potted plant that freshens up the room",
+      "zh": "让房间充满生机的圆润马卡龙花盆"
+    },
+    "산뜻한 하늘색 이불을 덮고 기분 좋게 쉬었어요": {
+      "ja": "さわやかな空色のお布団をかけて気持ちよく休んだよ",
+      "en": "Pulled up the breezy sky-blue blanket for a refreshing rest",
+      "zh": "盖上清新的天蓝色被子舒心地休息了一会儿"
+    },
+    "생크림과 새콤달콤 딸기가 올라간 크리스마스 파티 케이크예요!": {
+      "ja": "生クリームと甘酸っぱいイチゴがのったクリスマスパーティーケーキだよ！",
+      "en": "A Christmas party cake topped with whipped cream and sweet-tart strawberries!",
+      "zh": "点缀着鲜奶油和酸甜草莓的圣诞派对蛋糕！"
+    },
+    "알록달록 캠핑 침낭에 쏙 들어가 잠깐 뒹굴거렸어요! 모험가가 된 기분이에요": {
+      "ja": "カラフルなキャンプ寝袋にすっぽり入ってごろごろしたよ！冒険家になった気分",
+      "en": "Crawled into the colorful camping sleeping bag for a cozy roll! Feels like an adventure",
+      "zh": "钻进五彩斑斓的露营睡袋里打了个滚！感觉像冒险家一样"
+    },
+    "치이카와가 아끼는 말랑말랑 곰돌이 인형이에요! 꼬옥 안아 주니 마음이 따뜻해져요": {
+      "ja": "ちいかわが大切にしているふわふわくまのぬいぐるみだよ！ぎゅっと抱きしめると心がぽかぽかするね",
+      "en": "Chiikawa's beloved soft teddy bear! Giving it a tight hug warms your heart",
+      "zh": "吉伊卡哇最珍爱的软乎乎小熊玩偶！紧紧抱住心里暖暖的"
+    },
+    "치이카와가 좋아하는 동화책과 작은 인형들이 가지런히 놓여 있어요": {
+      "ja": "ちいかわの大好きな童話本や小さなぬいぐるみがきれいに並んでいるよ",
+      "en": "Chiikawa's favorite storybooks and tiny plushies are lined up neatly",
+      "zh": "整齐摆放着吉伊卡哇喜欢的童话书和小玩偶"
+    },
+    "친구들과 둘러앉아 다과를 나누기 딱 좋은 넓은 원목 좌식 상이에요": {
+      "ja": "友だちと囲んでお茶やお菓子を楽しむのにぴったりな広い木製ローテーブルだよ",
+      "en": "A spacious low wood table perfect for sharing tea and snacks with friends",
+      "zh": "非常适合和朋友们围坐一起品茶吃点心的宽敞原木矮桌"
+    },
+    "톱 랭커 랏코가 정성껏 손질한 빛나는 대검이 걸려 있어요!\n보기만 해도 듬직하고 용기가 솟아나요": {
+      "ja": "トップランカーのラッコが丁寧に手入れした輝く大剣が飾られているよ！\n見ているだけで頼もしく勇気が湧いてくるね",
+      "en": "Top-ranker Rakko's gleaming greatsword rests here, polished to perfection!\nJust looking at it fills you with courage",
+      "zh": "挂着顶尖讨伐者海獭师傅精心保养的闪亮大剑！\n光是看着就觉得可靠又充满勇气"
+    },
+    "포근한 산타 컬러 이불 속에서 따뜻한 겨울밤 꿈을 꿨어요": {
+      "ja": "あったかいサンタカラーのお布団の中で素敵な冬の夢を見たよ",
+      "en": "Had a warm winter-night dream under the cozy Santa-colored blanket",
+      "zh": "在暖融融的圣诞配色被窝里做了个温暖的冬夜美梦"
+    },
+    "포근한 하늘색 이불에 잠시 기대어 쉬었어요! 동굴 속이 생각보다 아늑해요": {
+      "ja": "ふんわり空色のお布団に少しもたれて休んだよ！洞窟の中って意外と落ち着くね",
+      "en": "Rested for a moment on the soft sky-blue futon! The cave is surprisingly cozy",
+      "zh": "靠在蓬松的天蓝色被褥上小憩了一会儿！洞穴里比想象中还要舒适呢"
+    },
+    "폭신폭신한 하얀 둥근 침대에 누워 잠깐 쉬었어요! 기분이 한결 좋아졌어요": {
+      "ja": "ふわふわの白い丸ベッドに横になって少し休んだよ！気分がすっきりしたね",
+      "en": "Lay down on the fluffy round white bed for a quick rest! Feeling much better",
+      "zh": "躺在软绵绵的白色圆床上小睡了一会儿！心情舒畅多了"
+    },
+    "하치와레가 소중히 다루는 파란 어쿠스틱 기타예요!\n줄을 살짝 튕기자 맑은 멜로디가 동굴에 울려 퍼졌어요": {
+      "ja": "ハチワレが大切にしている青いアコースティックギターだよ！\n弦をそっと弾くと澄んだメロディが洞窟に響いたよ",
+      "en": "Hachiware's treasured blue acoustic guitar!\nA gentle strum fills the cave with a clear melody",
+      "zh": "小八视若珍宝的蓝色木吉他！\n轻轻拨动琴弦，清澈的旋律在洞穴里回荡"
+    },
+    "향긋한 홍차와 찻잔이 정갈하게 차려진 티타임 테이블이에요": {
+      "ja": "香り高い紅茶とティーカップがきれいに並んだティータイムテーブルだよ",
+      "en": "A tea table neatly set with fragrant black tea and teacups",
+      "zh": "整齐摆放着醇香红茶与茶杯的下午茶桌"
+    }
+  }
+}

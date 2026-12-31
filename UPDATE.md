@@ -2,13 +2,24 @@
 
 [한국어](#ko) | [日本語](#ja) | [English](#en) | [中文](#zh)
 
-> Latest Release: **v1.1.1** — `2026-12-30 18:45 KST (2026-12-30 09:45 UTC)`  
-> Release Page: https://github.com/JoM1njun/ChiikawaDays/releases/tag/v1.1.1
+> Latest Release: **v1.1.2** — `2026-12-31 20:55 KST (2026-12-31 11:55 UTC)`  
+> Release Page: https://github.com/JoM1njun/ChiikawaDays/releases/tag/v1.1.2
 
 ---
 
 <a id="ko"></a>
 ## 한국어
+
+### v1.1.2 — `2026-12-31 20:55 KST (2026-12-31 11:55 UTC)` (핫픽스)
+
+#### 변경 파일
+- `events/new_year_fireworks/new_year_fireworks_event_3d.gd`
+- `data/i18n/ui.json`
+- `UPDATE.md`
+
+#### 요약
+- 12/31 카운트다운 박스 참여 게이트를 23:59부터 개방하도록 조정하고 `_countdown_armed_for_eve` 대기 플래그 및 상태 초기화를 반영했습니다.
+- 23:59:00~23:59:49 클릭 시 카운트다운·카메라 잠금 없이 참여 대기 등록 및 4개국어 토스트(`new_year_fireworks.box_gate.before_window` / `armed`)만 안내하고, 23:59:50(`rem_sec` 1..10) 진입 시 카운트다운을 시작하도록 개선했습니다.
 
 ### v1.1.1 — `2026-12-30 18:45 KST (2026-12-30 09:45 UTC)`
 
@@ -61,6 +72,17 @@
 <a id="ja"></a>
 ## 日本語
 
+### v1.1.2 — `2026-12-31 20:55 KST (2026-12-31 11:55 UTC)`（ホットフィックス）
+
+#### 変更ファイル
+- `events/new_year_fireworks/new_year_fireworks_event_3d.gd`
+- `data/i18n/ui.json`
+- `UPDATE.md`
+
+#### 概要
+- 12/31 カウントダウン箱の参加ゲートを 23:59 から開放するよう調整し、`_countdown_armed_for_eve` 待機フラグと状態初期化を反映しました。
+- 23:59:00〜23:59:49 のクリック時はカウントダウン・カメラ固定なしで参加待機登録および 4 言語トースト（`new_year_fireworks.box_gate.before_window` / `armed`）のみを表示し、23:59:50（`rem_sec` 1..10）到達時にカウントダウンを開始するよう改善しました。
+
 ### v1.1.1 — `2026-12-30 18:45 KST (2026-12-30 09:45 UTC)`
 
 #### 配布ビルド (GitHub Release)
@@ -112,6 +134,17 @@
 <a id="en"></a>
 ## English
 
+### v1.1.2 — `2026-12-31 20:55 KST (2026-12-31 11:55 UTC)` (Hotfix)
+
+#### Changed Files
+- `events/new_year_fireworks/new_year_fireworks_event_3d.gd`
+- `data/i18n/ui.json`
+- `UPDATE.md`
+
+#### Summary
+- Adjusted the Dec 31 countdown box entry gate to open at 23:59 and added the `_countdown_armed_for_eve` waiting flag with proper state resets.
+- Clicking between 23:59:00 and 23:59:49 now registers waiting without locking the camera or movement and shows a 4-language toast (`new_year_fireworks.box_gate.before_window` / `armed`), starting the countdown upon reaching 23:59:50 (`rem_sec` 1..10).
+
 ### v1.1.1 — `2026-12-30 18:45 KST (2026-12-30 09:45 UTC)`
 
 #### Release Builds (GitHub Release)
@@ -162,6 +195,17 @@
 
 <a id="zh"></a>
 ## 中文
+
+### v1.1.2 — `2026-12-31 20:55 KST (2026-12-31 11:55 UTC)`（热修复）
+
+#### 变更文件
+- `events/new_year_fireworks/new_year_fireworks_event_3d.gd`
+- `data/i18n/ui.json`
+- `UPDATE.md`
+
+#### 摘要
+- 将 12/31 倒计时烟花箱参与开放时间调整为 23:59，并新增 `_countdown_armed_for_eve` 等待标志及状态重置逻辑。
+- 在 23:59:00~23:59:49 点击时不锁定视角与移动，仅登记等待并显示 4 语种提示吐司（`new_year_fireworks.box_gate.before_window` / `armed`），进入 23:59:50（`rem_sec` 1..10）时自动开始倒计时。
 
 ### v1.1.1 — `2026-12-30 18:45 KST (2026-12-30 09:45 UTC)`
 
