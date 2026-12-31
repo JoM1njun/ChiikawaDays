@@ -28,7 +28,7 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="https://jom1njun.itch.io/chiikawadays">
+      <a href="https://html-classic.itch.zone/html/21719657-2999943/index.html?v=1798719287">
         <img src="docs/badges/play_web_zh.svg" alt="网页版游玩 (itch.io)" width="270" />
       </a>
       <br />
