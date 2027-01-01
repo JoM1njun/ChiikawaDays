@@ -5,7 +5,8 @@
 <h1 align="center">ChiikawaDays</h1>
 
 <p align="center">
-  A Godot 4–powered 3D Chiikawa Village Life Simulation Fan Game
+  A Godot 4–powered 3D Chiikawa Village Life Simulation Fan Game <br>
+  <sub><b>Latest Version:</b> v1.1.3 · <b>Updated:</b> 2027.01.01</sub>
 </p>
 
 > [!NOTE]
@@ -15,7 +16,7 @@
 > [!WARNING]
 > **Known Issues & Fix Status**
 > - **All Platforms:** Slight, intermittent stuttering may still occur during gameplay.
-> - **Fixed in v1.1.0:** Resolved unresponsive seed planting on empty farm plots, HUD disappearing after talking to Pochette Armor, top-left HUD stacking overlap, and loading-to-start transition hitching; unified app and web icons. See [Update News (UPDATE.md)](./UPDATE.md#en) for details.
+> - **See [Update News (UPDATE.md)](./UPDATE.md#en) for details.**
 
 > [!TIP]
 > **Recommended Way to Play**
